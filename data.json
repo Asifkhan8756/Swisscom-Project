@@ -5232,18 +5232,6 @@
 
   },
   {
-    "id": "swisscom_0402",
-    "category": "troubleshooting_internet",
-    "question": "Why is my Swisscom internet not working?",
-    "answer": "Start by restarting your Internet-Box: unplug the power cable, wait 30 seconds, then plug it back in. Allow up to 3 minutes for it to reconnect. If the problem persists, check the Swisscom Service Status page at swisscom.ch/status for any known outages in your area. You can also call Swisscom support at 0800 800 800 (free, 24/7).",
-    "language": "en",
-    "tags": [
-      "internet",
-      "troubleshooting",
-      "connectivity"
-    ]
-  },
-  {
     "id": "swisscom_0403",
     "category": "troubleshooting_internet",
     "question": "My Internet-Box light is red. What does that mean?",
@@ -8591,6 +8579,7 @@
       "setup"
     ]
   },
+
   {
     "id": "swisscom_0682",
     "category": "troubleshooting_general",
@@ -8602,5 +8591,17 @@
       "roaming",
       "mobile"
     ]
+  },
+  {
+  "id": "swisscom_0683",
+  "category": "troubleshooting_internet",
+  "question": "Why is my Swisscom internet not working?",
+  "answer": "Start by restarting your Internet-Box: unplug the power cable, wait 30 seconds, then plug it back in. Allow up to 3 minutes for it to reconnect. If the problem persists, check the Swisscom Service Status page at swisscom.ch/status for any known outages in your area. You can also call Swisscom support at 0800 800 800 (free, 24/7).",
+  "language": "en",
+  "tags": [
+    "internet",
+    "troubleshooting",
+    "connectivity"
+  ]
   }
 ]
