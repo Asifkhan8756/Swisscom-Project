@@ -10,7 +10,6 @@
       "troubleshooting",
       "connectivity"
     ]
-
   },
   {
     "id": "swisscom_0002",
@@ -23,7 +22,6 @@
       "Internet-Box",
       "troubleshooting"
     ]
-
   },
   {
     "id": "swisscom_0003",
@@ -36,7 +34,6 @@
       "speed",
       "troubleshooting"
     ]
-
   },
   {
     "id": "swisscom_0004",
@@ -49,7 +46,6 @@
       "WiFi",
       "signal"
     ]
-
   },
   {
     "id": "swisscom_0005",
@@ -62,7 +58,6 @@
       "Internet-Box",
       "admin"
     ]
-
   },
   {
     "id": "swisscom_0006",
@@ -75,7 +70,6 @@
       "router",
       "setup"
     ]
-
   },
   {
     "id": "swisscom_0007",
@@ -88,7 +82,6 @@
       "outage",
       "status"
     ]
-
   },
   {
     "id": "swisscom_0008",
@@ -101,7 +94,6 @@
       "IP",
       "business"
     ]
-
   },
   {
     "id": "swisscom_0009",
@@ -114,7 +106,6 @@
       "disconnection",
       "troubleshooting"
     ]
-
   },
   {
     "id": "swisscom_0010",
@@ -127,7 +118,6 @@
       "fiber",
       "FTTH"
     ]
-
   },
   {
     "id": "swisscom_0011",
@@ -140,7 +130,6 @@
       "fiber",
       "availability"
     ]
-
   },
   {
     "id": "swisscom_0012",
@@ -153,7 +142,6 @@
       "WiFi",
       "bands"
     ]
-
   },
   {
     "id": "swisscom_0013",
@@ -166,7 +154,6 @@
       "WiFi",
       "password"
     ]
-
   },
   {
     "id": "swisscom_0014",
@@ -179,7 +166,6 @@
       "WiFi",
       "connection"
     ]
-
   },
   {
     "id": "swisscom_0015",
@@ -192,7 +178,6 @@
       "devices",
       "Internet-Box"
     ]
-
   },
   {
     "id": "swisscom_0016",
@@ -205,7 +190,6 @@
       "firmware",
       "Internet-Box"
     ]
-
   },
   {
     "id": "swisscom_0017",
@@ -218,7 +202,6 @@
       "Internet-Box",
       "hardware"
     ]
-
   },
   {
     "id": "swisscom_0018",
@@ -231,7 +214,6 @@
       "port forwarding",
       "network"
     ]
-
   },
   {
     "id": "swisscom_0019",
@@ -244,7 +226,6 @@
       "speed",
       "throttling"
     ]
-
   },
   {
     "id": "swisscom_0020",
@@ -257,7 +238,6 @@
       "Internet-Box",
       "reset"
     ]
-
   },
   {
     "id": "swisscom_0021",
@@ -270,7 +250,6 @@
       "Internet-Box",
       "repeater"
     ]
-
   },
   {
     "id": "swisscom_0022",
@@ -283,7 +262,6 @@
       "DNS",
       "network"
     ]
-
   },
   {
     "id": "swisscom_0023",
@@ -296,7 +274,6 @@
       "IPv6",
       "network"
     ]
-
   },
   {
     "id": "swisscom_0024",
@@ -309,7 +286,6 @@
       "Internet-Box",
       "troubleshooting"
     ]
-
   },
   {
     "id": "swisscom_0025",
@@ -322,7 +298,6 @@
       "WiFi",
       "guest network"
     ]
-
   },
   {
     "id": "swisscom_0026",
@@ -335,7 +310,6 @@
       "speed",
       "fiber"
     ]
-
   },
   {
     "id": "swisscom_0027",
@@ -348,7 +322,6 @@
       "business",
       "enterprise"
     ]
-
   },
   {
     "id": "swisscom_0028",
@@ -361,7 +334,6 @@
       "usage",
       "data"
     ]
-
   },
   {
     "id": "swisscom_0029",
@@ -374,7 +346,6 @@
       "plans",
       "fiber"
     ]
-
   },
   {
     "id": "swisscom_0030",
@@ -387,7 +358,6 @@
       "installation",
       "setup"
     ]
-
   },
   {
     "id": "swisscom_0031",
@@ -400,7 +370,6 @@
       "gaming",
       "latency"
     ]
-
   },
   {
     "id": "swisscom_0032",
@@ -413,7 +382,6 @@
       "VPN",
       "security"
     ]
-
   },
   {
     "id": "swisscom_0033",
@@ -426,7 +394,6 @@
       "parental controls",
       "security"
     ]
-
   },
   {
     "id": "swisscom_0034",
@@ -439,7 +406,6 @@
       "fiber",
       "upload speed"
     ]
-
   },
   {
     "id": "swisscom_0035",
@@ -452,7 +418,6 @@
       "support",
       "fault reporting"
     ]
-
   },
   {
     "id": "swisscom_0036",
@@ -465,7 +430,6 @@
       "backup",
       "business"
     ]
-
   },
   {
     "id": "swisscom_0037",
@@ -478,7 +442,6 @@
       "Internet-Box",
       "hardware"
     ]
-
   },
   {
     "id": "swisscom_0038",
@@ -491,7 +454,6 @@
       "roaming",
       "travel"
     ]
-
   },
   {
     "id": "swisscom_0039",
@@ -504,7 +466,6 @@
       "QoS",
       "network"
     ]
-
   },
   {
     "id": "swisscom_0040",
@@ -517,7 +478,6 @@
       "moving",
       "address change"
     ]
-
   },
   {
     "id": "swisscom_0041",
@@ -530,7 +490,6 @@
       "WiFi 6",
       "Internet-Box"
     ]
-
   },
   {
     "id": "swisscom_0042",
@@ -543,7 +502,6 @@
       "devices",
       "network"
     ]
-
   },
   {
     "id": "swisscom_0043",
@@ -556,7 +514,6 @@
       "Smart Network",
       "Internet-Box"
     ]
-
   },
   {
     "id": "swisscom_0044",
@@ -569,7 +526,6 @@
       "technician",
       "support"
     ]
-
   },
   {
     "id": "swisscom_0045",
@@ -582,7 +538,6 @@
       "WiFi",
       "Internet-Box"
     ]
-
   },
   {
     "id": "swisscom_0046",
@@ -595,7 +550,6 @@
       "Internet-Box",
       "warranty"
     ]
-
   },
   {
     "id": "swisscom_0047",
@@ -608,7 +562,6 @@
       "mesh WiFi",
       "coverage"
     ]
-
   },
   {
     "id": "swisscom_0048",
@@ -621,7 +574,6 @@
       "setup",
       "new apartment"
     ]
-
   },
   {
     "id": "swisscom_0049",
@@ -634,7 +586,6 @@
       "rural",
       "VDSL"
     ]
-
   },
   {
     "id": "swisscom_0050",
@@ -647,7 +598,6 @@
       "coverage",
       "network map"
     ]
-
   },
   {
     "id": "swisscom_0051",
@@ -660,7 +610,6 @@
       "signal",
       "troubleshooting"
     ]
-
   },
   {
     "id": "swisscom_0052",
@@ -673,7 +622,6 @@
       "SIM",
       "activation"
     ]
-
   },
   {
     "id": "swisscom_0053",
@@ -686,7 +634,6 @@
       "number portability",
       "switching"
     ]
-
   },
   {
     "id": "swisscom_0054",
@@ -699,7 +646,6 @@
       "data",
       "troubleshooting"
     ]
-
   },
   {
     "id": "swisscom_0055",
@@ -712,7 +658,6 @@
       "APN",
       "settings"
     ]
-
   },
   {
     "id": "swisscom_0056",
@@ -725,7 +670,6 @@
       "data balance",
       "usage"
     ]
-
   },
   {
     "id": "swisscom_0057",
@@ -738,7 +682,6 @@
       "SIM unlock",
       "device"
     ]
-
   },
   {
     "id": "swisscom_0058",
@@ -751,7 +694,6 @@
       "eSIM",
       "activation"
     ]
-
   },
   {
     "id": "swisscom_0059",
@@ -764,7 +706,6 @@
       "voicemail",
       "setup"
     ]
-
   },
   {
     "id": "swisscom_0060",
@@ -778,7 +719,6 @@
       "lost",
       "stolen"
     ]
-
   },
   {
     "id": "swisscom_0061",
@@ -791,7 +731,6 @@
       "Wi-Fi calling",
       "VoWiFi"
     ]
-
   },
   {
     "id": "swisscom_0062",
@@ -804,7 +743,6 @@
       "VoLTE",
       "HD calling"
     ]
-
   },
   {
     "id": "swisscom_0063",
@@ -817,7 +755,6 @@
       "call forwarding",
       "settings"
     ]
-
   },
   {
     "id": "swisscom_0064",
@@ -830,7 +767,6 @@
       "call blocking",
       "settings"
     ]
-
   },
   {
     "id": "swisscom_0065",
@@ -843,7 +779,6 @@
       "frequency",
       "network"
     ]
-
   },
   {
     "id": "swisscom_0066",
@@ -856,7 +791,6 @@
       "hotspot",
       "tethering"
     ]
-
   },
   {
     "id": "swisscom_0067",
@@ -869,7 +803,6 @@
       "5G",
       "coverage"
     ]
-
   },
   {
     "id": "swisscom_0068",
@@ -882,7 +815,6 @@
       "prepaid",
       "subscription"
     ]
-
   },
   {
     "id": "swisscom_0069",
@@ -895,7 +827,6 @@
       "prepaid",
       "top-up"
     ]
-
   },
   {
     "id": "swisscom_0070",
@@ -908,7 +839,6 @@
       "data",
       "allowance"
     ]
-
   },
   {
     "id": "swisscom_0071",
@@ -921,7 +851,6 @@
       "SIM",
       "replacement"
     ]
-
   },
   {
     "id": "swisscom_0072",
@@ -934,7 +863,6 @@
       "SIM",
       "roaming"
     ]
-
   },
   {
     "id": "swisscom_0073",
@@ -947,7 +875,6 @@
       "compatibility",
       "network"
     ]
-
   },
   {
     "id": "swisscom_0074",
@@ -960,7 +887,6 @@
       "international calling",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0075",
@@ -973,7 +899,6 @@
       "emergency",
       "safety"
     ]
-
   },
   {
     "id": "swisscom_0076",
@@ -986,7 +911,6 @@
       "account",
       "suspension"
     ]
-
   },
   {
     "id": "swisscom_0077",
@@ -999,7 +923,6 @@
       "contacts",
       "device transfer"
     ]
-
   },
   {
     "id": "swisscom_0078",
@@ -1012,7 +935,6 @@
       "family plan",
       "inOne"
     ]
-
   },
   {
     "id": "swisscom_0079",
@@ -1025,7 +947,6 @@
       "multi-SIM",
       "add-on"
     ]
-
   },
   {
     "id": "swisscom_0080",
@@ -1038,7 +959,6 @@
       "My Swisscom app",
       "account management"
     ]
-
   },
   {
     "id": "swisscom_0081",
@@ -1051,7 +971,6 @@
       "call waiting",
       "settings"
     ]
-
   },
   {
     "id": "swisscom_0082",
@@ -1064,7 +983,6 @@
       "Apple Watch",
       "multi-SIM"
     ]
-
   },
   {
     "id": "swisscom_0083",
@@ -1077,7 +995,6 @@
       "phone number",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0084",
@@ -1090,7 +1007,6 @@
       "caller ID",
       "privacy"
     ]
-
   },
   {
     "id": "swisscom_0085",
@@ -1104,7 +1020,6 @@
       "MNC",
       "network"
     ]
-
   },
   {
     "id": "swisscom_0086",
@@ -1117,7 +1032,6 @@
       "network issue",
       "support"
     ]
-
   },
   {
     "id": "swisscom_0087",
@@ -1130,7 +1044,6 @@
       "international",
       "travel"
     ]
-
   },
   {
     "id": "swisscom_0088",
@@ -1143,7 +1056,6 @@
       "email",
       "setup"
     ]
-
   },
   {
     "id": "swisscom_0089",
@@ -1156,7 +1068,6 @@
       "blue TV",
       "streaming"
     ]
-
   },
   {
     "id": "swisscom_0090",
@@ -1169,7 +1080,6 @@
       "roaming",
       "data"
     ]
-
   },
   {
     "id": "swisscom_0091",
@@ -1182,7 +1092,6 @@
       "eSIM",
       "roaming"
     ]
-
   },
   {
     "id": "swisscom_0092",
@@ -1195,7 +1104,6 @@
       "5G",
       "coverage"
     ]
-
   },
   {
     "id": "swisscom_0093",
@@ -1208,7 +1116,6 @@
       "roaming",
       "incoming calls"
     ]
-
   },
   {
     "id": "swisscom_0094",
@@ -1221,7 +1128,6 @@
       "spending limit",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0095",
@@ -1235,7 +1141,6 @@
       "children",
       "parental controls"
     ]
-
   },
   {
     "id": "swisscom_0096",
@@ -1248,7 +1153,6 @@
       "unlimited data",
       "fair use"
     ]
-
   },
   {
     "id": "swisscom_0097",
@@ -1261,7 +1165,6 @@
       "subscription transfer",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0098",
@@ -1274,7 +1177,6 @@
       "SIM-only",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0099",
@@ -1287,7 +1189,6 @@
       "5G",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0100",
@@ -1300,7 +1201,6 @@
       "SMS",
       "international"
     ]
-
   },
   {
     "id": "swisscom_0101",
@@ -1313,7 +1213,6 @@
       "plans",
       "inOne"
     ]
-
   },
   {
     "id": "swisscom_0102",
@@ -1326,7 +1225,6 @@
       "unlimited data",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0103",
@@ -1339,7 +1237,6 @@
       "inOne",
       "bundle"
     ]
-
   },
   {
     "id": "swisscom_0104",
@@ -1352,7 +1249,6 @@
       "prepaid",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0105",
@@ -1365,7 +1261,6 @@
       "multi-SIM",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0106",
@@ -1378,7 +1273,6 @@
       "5G",
       "coverage"
     ]
-
   },
   {
     "id": "swisscom_0107",
@@ -1391,7 +1285,6 @@
       "plan upgrade",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0108",
@@ -1404,7 +1297,6 @@
       "student discount",
       "youth"
     ]
-
   },
   {
     "id": "swisscom_0109",
@@ -1417,7 +1309,6 @@
       "inOne S",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0110",
@@ -1430,7 +1321,6 @@
       "inOne M",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0111",
@@ -1443,7 +1333,6 @@
       "inOne L",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0112",
@@ -1456,7 +1345,6 @@
       "inOne XL",
       "unlimited"
     ]
-
   },
   {
     "id": "swisscom_0113",
@@ -1469,7 +1357,6 @@
       "pricing",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0114",
@@ -1482,7 +1369,6 @@
       "number portability",
       "switching"
     ]
-
   },
   {
     "id": "swisscom_0115",
@@ -1495,7 +1381,6 @@
       "business",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0116",
@@ -1508,7 +1393,6 @@
       "contract",
       "minimum term"
     ]
-
   },
   {
     "id": "swisscom_0117",
@@ -1521,7 +1405,6 @@
       "roaming",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0118",
@@ -1534,7 +1417,6 @@
       "plan downgrade",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0119",
@@ -1547,7 +1429,6 @@
       "tablet",
       "data plan"
     ]
-
   },
   {
     "id": "swisscom_0120",
@@ -1561,7 +1442,6 @@
       "subscription",
       "comparison"
     ]
-
   },
   {
     "id": "swisscom_0121",
@@ -1575,7 +1455,6 @@
       "business",
       "SIM"
     ]
-
   },
   {
     "id": "swisscom_0122",
@@ -1588,7 +1467,6 @@
       "data add-on",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0123",
@@ -1601,7 +1479,6 @@
       "international calling",
       "add-on"
     ]
-
   },
   {
     "id": "swisscom_0124",
@@ -1614,7 +1491,6 @@
       "prepaid",
       "natel easy"
     ]
-
   },
   {
     "id": "swisscom_0125",
@@ -1627,7 +1503,6 @@
       "device bundle",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0126",
@@ -1640,7 +1515,6 @@
       "cancellation",
       "contract"
     ]
-
   },
   {
     "id": "swisscom_0127",
@@ -1653,7 +1527,6 @@
       "inOne home",
       "bundle"
     ]
-
   },
   {
     "id": "swisscom_0128",
@@ -1666,7 +1539,6 @@
       "senior",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0129",
@@ -1679,7 +1551,6 @@
       "inOne",
       "discount"
     ]
-
   },
   {
     "id": "swisscom_0130",
@@ -1692,7 +1563,6 @@
       "smartwatch",
       "multi-SIM"
     ]
-
   },
   {
     "id": "swisscom_0131",
@@ -1705,7 +1575,6 @@
       "blue",
       "entertainment"
     ]
-
   },
   {
     "id": "swisscom_0132",
@@ -1718,7 +1587,6 @@
       "account",
       "plan details"
     ]
-
   },
   {
     "id": "swisscom_0133",
@@ -1731,7 +1599,6 @@
       "Netflix",
       "bundle"
     ]
-
   },
   {
     "id": "swisscom_0134",
@@ -1744,7 +1611,6 @@
       "network",
       "policy"
     ]
-
   },
   {
     "id": "swisscom_0135",
@@ -1757,7 +1623,6 @@
       "plan switch",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0136",
@@ -1770,7 +1635,6 @@
       "music streaming",
       "bundle"
     ]
-
   },
   {
     "id": "swisscom_0137",
@@ -1783,7 +1647,6 @@
       "blue Sport",
       "streaming"
     ]
-
   },
   {
     "id": "swisscom_0138",
@@ -1796,7 +1659,6 @@
       "roaming",
       "add-on"
     ]
-
   },
   {
     "id": "swisscom_0139",
@@ -1809,7 +1671,6 @@
       "no contract",
       "prepaid"
     ]
-
   },
   {
     "id": "swisscom_0140",
@@ -1822,7 +1683,6 @@
       "youth",
       "inOne"
     ]
-
   },
   {
     "id": "swisscom_0141",
@@ -1835,7 +1695,6 @@
       "plans",
       "inOne home"
     ]
-
   },
   {
     "id": "swisscom_0142",
@@ -1848,7 +1707,6 @@
       "pricing",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0143",
@@ -1861,7 +1719,6 @@
       "Internet-Box",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0144",
@@ -1874,7 +1731,6 @@
       "data cap",
       "unlimited"
     ]
-
   },
   {
     "id": "swisscom_0145",
@@ -1887,7 +1743,6 @@
       "contract",
       "minimum term"
     ]
-
   },
   {
     "id": "swisscom_0146",
@@ -1900,7 +1755,6 @@
       "fastest plan",
       "fiber"
     ]
-
   },
   {
     "id": "swisscom_0147",
@@ -1913,7 +1767,6 @@
       "standalone",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0148",
@@ -1926,7 +1779,6 @@
       "apartment",
       "availability"
     ]
-
   },
   {
     "id": "swisscom_0149",
@@ -1939,7 +1791,6 @@
       "business",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0150",
@@ -1952,7 +1803,6 @@
       "order",
       "online"
     ]
-
   },
   {
     "id": "swisscom_0151",
@@ -1965,7 +1815,6 @@
       "inOne home S",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0152",
@@ -1978,7 +1827,6 @@
       "inOne home L",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0153",
@@ -1991,7 +1839,6 @@
       "trial",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0154",
@@ -2004,7 +1851,6 @@
       "switching provider",
       "setup"
     ]
-
   },
   {
     "id": "swisscom_0155",
@@ -2017,7 +1863,6 @@
       "landline",
       "VoIP"
     ]
-
   },
   {
     "id": "swisscom_0156",
@@ -2030,7 +1875,6 @@
       "upload speed",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0157",
@@ -2043,7 +1887,6 @@
       "temporary",
       "holiday home"
     ]
-
   },
   {
     "id": "swisscom_0158",
@@ -2056,7 +1899,6 @@
       "cancellation",
       "contract"
     ]
-
   },
   {
     "id": "swisscom_0159",
@@ -2069,7 +1911,6 @@
       "discount",
       "pensioner"
     ]
-
   },
   {
     "id": "swisscom_0160",
@@ -2083,7 +1924,6 @@
       "DSL",
       "comparison"
     ]
-
   },
   {
     "id": "swisscom_0161",
@@ -2096,7 +1936,6 @@
       "plan upgrade",
       "speed"
     ]
-
   },
   {
     "id": "swisscom_0162",
@@ -2109,7 +1948,6 @@
       "new building",
       "fiber"
     ]
-
   },
   {
     "id": "swisscom_0163",
@@ -2122,7 +1960,6 @@
       "inOne home XL",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0164",
@@ -2135,7 +1972,6 @@
       "setup fee",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0165",
@@ -2148,7 +1984,6 @@
       "home server",
       "technical"
     ]
-
   },
   {
     "id": "swisscom_0166",
@@ -2161,7 +1996,6 @@
       "comparison",
       "providers"
     ]
-
   },
   {
     "id": "swisscom_0167",
@@ -2174,7 +2008,6 @@
       "student",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0168",
@@ -2187,7 +2020,6 @@
       "Internet-Box 3",
       "hardware"
     ]
-
   },
   {
     "id": "swisscom_0169",
@@ -2200,7 +2032,6 @@
       "hospitality",
       "business"
     ]
-
   },
   {
     "id": "swisscom_0170",
@@ -2213,7 +2044,6 @@
       "deals",
       "discount"
     ]
-
   },
   {
     "id": "swisscom_0171",
@@ -2226,7 +2056,6 @@
       "invoice",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0172",
@@ -2239,7 +2068,6 @@
       "payment",
       "invoice"
     ]
-
   },
   {
     "id": "swisscom_0173",
@@ -2252,7 +2080,6 @@
       "high bill",
       "charges"
     ]
-
   },
   {
     "id": "swisscom_0174",
@@ -2265,7 +2092,6 @@
       "direct debit",
       "LSV"
     ]
-
   },
   {
     "id": "swisscom_0175",
@@ -2278,7 +2104,6 @@
       "refund",
       "dispute"
     ]
-
   },
   {
     "id": "swisscom_0176",
@@ -2291,7 +2116,6 @@
       "e-billing",
       "paperless"
     ]
-
   },
   {
     "id": "swisscom_0177",
@@ -2304,7 +2128,6 @@
       "late payment",
       "suspension"
     ]
-
   },
   {
     "id": "swisscom_0178",
@@ -2317,7 +2140,6 @@
       "dispute",
       "charges"
     ]
-
   },
   {
     "id": "swisscom_0179",
@@ -2330,7 +2152,6 @@
       "billing date",
       "invoice"
     ]
-
   },
   {
     "id": "swisscom_0180",
@@ -2343,7 +2164,6 @@
       "itemized bill",
       "details"
     ]
-
   },
   {
     "id": "swisscom_0181",
@@ -2356,7 +2176,6 @@
       "installments",
       "payment"
     ]
-
   },
   {
     "id": "swisscom_0182",
@@ -2369,7 +2188,6 @@
       "address",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0183",
@@ -2382,7 +2200,6 @@
       "paper bill",
       "fee"
     ]
-
   },
   {
     "id": "swisscom_0184",
@@ -2395,7 +2212,6 @@
       "PDF",
       "download"
     ]
-
   },
   {
     "id": "swisscom_0185",
@@ -2408,7 +2224,6 @@
       "payment methods",
       "invoice"
     ]
-
   },
   {
     "id": "swisscom_0186",
@@ -2421,7 +2236,6 @@
       "automatic payment",
       "direct debit"
     ]
-
   },
   {
     "id": "swisscom_0187",
@@ -2434,7 +2248,6 @@
       "old bill",
       "history"
     ]
-
   },
   {
     "id": "swisscom_0188",
@@ -2447,7 +2260,6 @@
       "reminder",
       "due date"
     ]
-
   },
   {
     "id": "swisscom_0189",
@@ -2460,7 +2272,6 @@
       "split bill",
       "family"
     ]
-
   },
   {
     "id": "swisscom_0190",
@@ -2473,7 +2284,6 @@
       "charges",
       "understanding"
     ]
-
   },
   {
     "id": "swisscom_0191",
@@ -2486,7 +2296,6 @@
       "budget",
       "spending limit"
     ]
-
   },
   {
     "id": "swisscom_0192",
@@ -2499,7 +2308,6 @@
       "Twint",
       "payment"
     ]
-
   },
   {
     "id": "swisscom_0193",
@@ -2512,7 +2320,6 @@
       "billing cycle",
       "monthly"
     ]
-
   },
   {
     "id": "swisscom_0194",
@@ -2525,7 +2332,6 @@
       "post office",
       "payment"
     ]
-
   },
   {
     "id": "swisscom_0195",
@@ -2538,7 +2344,6 @@
       "credit card",
       "payment"
     ]
-
   },
   {
     "id": "swisscom_0196",
@@ -2551,7 +2356,6 @@
       "VAT",
       "tax"
     ]
-
   },
   {
     "id": "swisscom_0197",
@@ -2564,7 +2368,6 @@
       "VAT invoice",
       "business"
     ]
-
   },
   {
     "id": "swisscom_0198",
@@ -2577,7 +2380,6 @@
       "credit note",
       "refund"
     ]
-
   },
   {
     "id": "swisscom_0199",
@@ -2590,7 +2392,6 @@
       "e-bill",
       "banking"
     ]
-
   },
   {
     "id": "swisscom_0200",
@@ -2603,7 +2404,6 @@
       "support",
       "contact"
     ]
-
   },
   {
     "id": "swisscom_0201",
@@ -2616,7 +2416,6 @@
       "loyalty",
       "discount"
     ]
-
   },
   {
     "id": "swisscom_0202",
@@ -2629,7 +2428,6 @@
       "payment method",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0203",
@@ -2642,7 +2440,6 @@
       "late fee",
       "payment"
     ]
-
   },
   {
     "id": "swisscom_0204",
@@ -2655,7 +2452,6 @@
       "receipt",
       "payment"
     ]
-
   },
   {
     "id": "swisscom_0205",
@@ -2668,7 +2464,6 @@
       "annual payment",
       "discount"
     ]
-
   },
   {
     "id": "swisscom_0206",
@@ -2681,7 +2476,6 @@
       "fraud",
       "dispute"
     ]
-
   },
   {
     "id": "swisscom_0207",
@@ -2694,7 +2488,6 @@
       "language",
       "English"
     ]
-
   },
   {
     "id": "swisscom_0208",
@@ -2707,7 +2500,6 @@
       "email",
       "e-billing"
     ]
-
   },
   {
     "id": "swisscom_0209",
@@ -2720,7 +2512,6 @@
       "cancellation",
       "final bill"
     ]
-
   },
   {
     "id": "swisscom_0210",
@@ -2733,7 +2524,6 @@
       "device payment",
       "installments"
     ]
-
   },
   {
     "id": "swisscom_0211",
@@ -2746,7 +2536,6 @@
       "payment history",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0212",
@@ -2759,7 +2548,6 @@
       "international",
       "travel"
     ]
-
   },
   {
     "id": "swisscom_0213",
@@ -2772,7 +2560,6 @@
       "Europe",
       "EU"
     ]
-
   },
   {
     "id": "swisscom_0214",
@@ -2785,7 +2572,6 @@
       "activation",
       "travel"
     ]
-
   },
   {
     "id": "swisscom_0215",
@@ -2798,7 +2584,6 @@
       "packages",
       "international"
     ]
-
   },
   {
     "id": "swisscom_0216",
@@ -2811,7 +2596,6 @@
       "charges",
       "tips"
     ]
-
   },
   {
     "id": "swisscom_0217",
@@ -2824,7 +2608,6 @@
       "day pass",
       "travel"
     ]
-
   },
   {
     "id": "swisscom_0218",
@@ -2837,7 +2620,6 @@
       "EU",
       "incoming calls"
     ]
-
   },
   {
     "id": "swisscom_0219",
@@ -2850,7 +2632,6 @@
       "charges",
       "country"
     ]
-
   },
   {
     "id": "swisscom_0220",
@@ -2863,7 +2644,6 @@
       "USA",
       "international"
     ]
-
   },
   {
     "id": "swisscom_0221",
@@ -2876,7 +2656,6 @@
       "Asia",
       "international"
     ]
-
   },
   {
     "id": "swisscom_0222",
@@ -2889,7 +2668,6 @@
       "spending limit",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0223",
@@ -2902,7 +2680,6 @@
       "data SIM",
       "international"
     ]
-
   },
   {
     "id": "swisscom_0224",
@@ -2915,7 +2692,6 @@
       "disable",
       "settings"
     ]
-
   },
   {
     "id": "swisscom_0225",
@@ -2928,7 +2704,6 @@
       "5G",
       "international"
     ]
-
   },
   {
     "id": "swisscom_0226",
@@ -2941,7 +2716,6 @@
       "data",
       "tips"
     ]
-
   },
   {
     "id": "swisscom_0227",
@@ -2954,7 +2728,6 @@
       "neighboring countries",
       "Europe"
     ]
-
   },
   {
     "id": "swisscom_0228",
@@ -2967,7 +2740,6 @@
       "zones",
       "pricing"
     ]
-
   },
   {
     "id": "swisscom_0229",
@@ -2980,7 +2752,6 @@
       "Wi-Fi calling",
       "tips"
     ]
-
   },
   {
     "id": "swisscom_0230",
@@ -2993,7 +2764,6 @@
       "activation",
       "time"
     ]
-
   },
   {
     "id": "swisscom_0231",
@@ -3006,7 +2776,6 @@
       "cruise ship",
       "maritime"
     ]
-
   },
   {
     "id": "swisscom_0232",
@@ -3019,7 +2788,6 @@
       "invoice",
       "billing"
     ]
-
   },
   {
     "id": "swisscom_0233",
@@ -3032,7 +2800,6 @@
       "business",
       "enterprise"
     ]
-
   },
   {
     "id": "swisscom_0234",
@@ -3045,7 +2812,6 @@
       "connection",
       "troubleshooting"
     ]
-
   },
   {
     "id": "swisscom_0235",
@@ -3058,7 +2824,6 @@
       "global",
       "packages"
     ]
-
   },
   {
     "id": "swisscom_0236",
@@ -3071,7 +2836,6 @@
       "non-EU",
       "international"
     ]
-
   },
   {
     "id": "swisscom_0237",
@@ -3084,7 +2848,6 @@
       "Liechtenstein",
       "neighboring"
     ]
-
   },
   {
     "id": "swisscom_0238",
@@ -3097,7 +2860,6 @@
       "Turkey",
       "international"
     ]
-
   },
   {
     "id": "swisscom_0239",
@@ -3110,7 +2872,6 @@
       "data usage",
       "monitoring"
     ]
-
   },
   {
     "id": "swisscom_0240",
@@ -3123,7 +2884,6 @@
       "Canada",
       "international"
     ]
-
   },
   {
     "id": "swisscom_0241",
@@ -3136,7 +2896,6 @@
       "fair use",
       "EU"
     ]
-
   },
   {
     "id": "swisscom_0242",
@@ -3149,7 +2908,6 @@
       "blue TV",
       "streaming"
     ]
-
   },
   {
     "id": "swisscom_0243",
@@ -3162,7 +2920,6 @@
       "TV-Box",
       "setup"
     ]
-
   },
   {
     "id": "swisscom_0244",
@@ -3175,7 +2932,6 @@
       "replay",
       "feature"
     ]
-
   },
   {
     "id": "swisscom_0245",
@@ -3188,7 +2944,6 @@
       "smartphone",
       "blue TV app"
     ]
-
   },
   {
     "id": "swisscom_0246",
@@ -3201,7 +2956,6 @@
       "recording",
       "feature"
     ]
-
   },
   {
     "id": "swisscom_0247",
@@ -3214,7 +2968,6 @@
       "channels",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0248",
@@ -3227,7 +2980,6 @@
       "Netflix",
       "streaming"
     ]
-
   },
   {
     "id": "swisscom_0249",
@@ -3240,7 +2992,6 @@
       "blue TV",
       "streaming"
     ]
-
   },
   {
     "id": "swisscom_0250",
@@ -3253,7 +3004,6 @@
       "smart TV",
       "blue TV app"
     ]
-
   },
   {
     "id": "swisscom_0251",
@@ -3266,7 +3016,6 @@
       "sports",
       "blue Sport"
     ]
-
   },
   {
     "id": "swisscom_0252",
@@ -3279,7 +3028,6 @@
       "parental controls",
       "settings"
     ]
-
   },
   {
     "id": "swisscom_0253",
@@ -3292,7 +3040,6 @@
       "TV-Box",
       "multiple rooms"
     ]
-
   },
   {
     "id": "swisscom_0254",
@@ -3305,7 +3052,6 @@
       "Internet-Box",
       "requirements"
     ]
-
   },
   {
     "id": "swisscom_0255",
@@ -3318,7 +3064,6 @@
       "TV-Box",
       "Wi-Fi"
     ]
-
   },
   {
     "id": "swisscom_0256",
@@ -3331,7 +3076,6 @@
       "remote control",
       "TV-Box"
     ]
-
   },
   {
     "id": "swisscom_0257",
@@ -3344,7 +3088,6 @@
       "voice search",
       "remote"
     ]
-
   },
   {
     "id": "swisscom_0258",
@@ -3357,7 +3100,6 @@
       "Disney+",
       "streaming"
     ]
-
   },
   {
     "id": "swisscom_0259",
@@ -3370,7 +3112,6 @@
       "plan upgrade",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0260",
@@ -3383,7 +3124,6 @@
       "cloud recording",
       "feature"
     ]
-
   },
   {
     "id": "swisscom_0261",
@@ -3396,7 +3136,6 @@
       "4K",
       "Ultra HD"
     ]
-
   },
   {
     "id": "swisscom_0262",
@@ -3409,7 +3148,6 @@
       "buffering",
       "troubleshooting"
     ]
-
   },
   {
     "id": "swisscom_0263",
@@ -3422,7 +3160,6 @@
       "TV-Box",
       "reset"
     ]
-
   },
   {
     "id": "swisscom_0264",
@@ -3435,7 +3172,6 @@
       "international channels",
       "plans"
     ]
-
   },
   {
     "id": "swisscom_0265",
@@ -3448,7 +3184,6 @@
       "cancellation",
       "contract"
     ]
-
   },
   {
     "id": "swisscom_0266",
@@ -3461,7 +3196,6 @@
       "TV guide",
       "EPG"
     ]
-
   },
   {
     "id": "swisscom_0267",
@@ -3474,7 +3208,6 @@
       "radio",
       "channels"
     ]
-
   },
   {
     "id": "swisscom_0268",
@@ -3487,7 +3220,6 @@
       "streaming",
       "apps"
     ]
-
   },
   {
     "id": "swisscom_0269",
@@ -3500,7 +3232,6 @@
       "internet speed",
       "requirements"
     ]
-
   },
   {
     "id": "swisscom_0270",
@@ -3513,7 +3244,6 @@
       "outage",
       "internet"
     ]
-
   },
   {
     "id": "swisscom_0271",
@@ -3526,7 +3256,6 @@
       "media player",
       "USB"
     ]
-
   },
   {
     "id": "swisscom_0272",
@@ -3539,7 +3268,6 @@
       "registration",
       "My Swisscom"
     ]
-
   },
   {
     "id": "swisscom_0273",
@@ -3552,7 +3280,6 @@
       "password reset",
       "My Swisscom"
     ]
-
   },
   {
     "id": "swisscom_0274",
@@ -3565,7 +3292,6 @@
       "cancellation",
       "contract"
     ]
-
   },
   {
     "id": "swisscom_0275",
@@ -3578,7 +3304,6 @@
       "personal details",
       "profile"
     ]
-
   },
   {
     "id": "swisscom_0276",
@@ -3591,7 +3316,6 @@
       "family",
       "sharing"
     ]
-
   },
   {
     "id": "swisscom_0277",
@@ -3604,7 +3328,6 @@
       "support",
       "contact"
     ]
-
   },
   {
     "id": "swisscom_0278",
@@ -3617,7 +3340,6 @@
       "customer number",
       "My Swisscom"
     ]
-
   },
   {
     "id": "swisscom_0279",
@@ -3630,7 +3352,6 @@
       "address change",
       "moving"
     ]
-
   },
   {
     "id": "swisscom_0280",
@@ -3643,7 +3364,6 @@
       "contracts",
       "My Swisscom"
     ]
-
   },
   {
     "id": "swisscom_0281",
@@ -3656,7 +3376,6 @@
       "2FA",
       "security"
     ]
-
   },
   {
     "id": "swisscom_0282",
@@ -3669,7 +3388,6 @@
       "close account",
       "My Swisscom"
     ]
-
   },
   {
     "id": "swisscom_0283",
@@ -3682,7 +3400,6 @@
       "contract transfer",
       "subscription"
     ]
-
   },
   {
     "id": "swisscom_0284",
@@ -3695,7 +3412,6 @@
       "contract end date",
       "subscription"
     ]
-
   },
   {
     "id": "swisscom_0285",
@@ -3708,7 +3424,6 @@
       "multiple subscriptions",
       "My Swisscom"
     ]
-
   },
   {
     "id": "swisscom_0286",
@@ -3721,7 +3436,6 @@
       "My Swisscom app",
       "setup"
     ]
-
   },
   {
     "id": "swisscom_0287",
@@ -3734,7 +3448,6 @@
       "username",
       "email"
     ]
-
   },
   {
     "id": "swisscom_0288",
@@ -3747,7 +3460,6 @@
       "fault report",
       "support"
     ]
-
   },
   {
     "id": "swisscom_0289",
@@ -3760,7 +3472,6 @@
       "feedback",
       "support"
     ]
-
   },
   {
     "id": "swisscom_0290",
@@ -3773,7 +3484,6 @@
       "store locator",
       "retail"
     ]
-
   },
   {
     "id": "swisscom_0291",
@@ -3786,7 +3496,6 @@
       "store hours",
       "retail"
     ]
-
   },
   {
     "id": "swisscom_0292",
@@ -3799,7 +3508,6 @@
       "technical support",
       "contact"
     ]
-
   },
   {
     "id": "swisscom_0293",
@@ -3812,7 +3520,6 @@
       "payment",
       "billing"
     ]
-
   },
   {
     "id": "swisscom_0294",
@@ -3825,7 +3532,6 @@
       "marketing",
       "opt-out"
     ]
-
   },
   {
     "id": "swisscom_0295",
@@ -3838,7 +3544,6 @@
       "data protection",
       "GDPR"
     ]
-
   },
   {
     "id": "swisscom_0296",
@@ -3851,7 +3556,6 @@
       "data deletion",
       "privacy"
     ]
-
   },
   {
     "id": "swisscom_0297",
@@ -3864,7 +3568,6 @@
       "language",
       "My Swisscom"
     ]
-
   },
   {
     "id": "swisscom_0298",
@@ -3877,7 +3580,6 @@
       "subscriptions",
       "merging"
     ]
-
   },
   {
     "id": "swisscom_0299",
@@ -3890,7 +3592,6 @@
       "self-service",
       "My Swisscom"
     ]
-
   },
   {
     "id": "swisscom_0300",
@@ -3903,7 +3604,6 @@
       "notifications",
       "My Swisscom"
     ]
-
   },
   {
     "id": "swisscom_0301",
@@ -3916,7 +3616,6 @@
       "identity verification",
       "security"
     ]
-
   },
   {
     "id": "swisscom_0302",
@@ -3929,7 +3628,6 @@
       "new customer",
       "registration"
     ]
-
   },
   {
     "id": "swisscom_0303",
@@ -3942,7 +3640,6 @@
       "chat support",
       "contact"
     ]
-
   },
   {
     "id": "swisscom_0304",
@@ -3955,7 +3652,6 @@
       "abroad",
       "My Swisscom"
     ]
-
   },
   {
     "id": "swisscom_0305",
@@ -3968,7 +3664,6 @@
       "invoice",
       "employer"
     ]
-
   },
   {
     "id": "swisscom_0306",
@@ -3981,7 +3676,6 @@
       "auto-renewal",
       "contract"
     ]
-
   },
   {
     "id": "swisscom_0307",
@@ -3994,7 +3688,6 @@
       "order status",
       "delivery"
     ]
-
   },
   {
     "id": "swisscom_0308",
@@ -4007,7 +3700,6 @@
       "bank details",
       "payment"
     ]
-
   },
   {
     "id": "swisscom_0309",
@@ -4020,7 +3712,6 @@
       "loyalty",
       "rewards"
     ]
-
   },
   {
     "id": "swisscom_0310",
@@ -4033,7 +3724,6 @@
       "community forum",
       "support"
     ]
-
   },
   {
     "id": "swisscom_0311",
@@ -4046,7 +3736,6 @@
       "complaint",
       "escalation"
     ]
-
   },
   {
     "id": "swisscom_0312",
@@ -4059,7 +3748,6 @@
       "customers",
       "statistics"
     ]
-
   },
   {
     "id": "swisscom_0313",
@@ -4072,7 +3760,6 @@
       "ownership",
       "government"
     ]
-
   },
   {
     "id": "swisscom_0314",
@@ -4085,7 +3772,6 @@
       "headquarters",
       "location"
     ]
-
   },
   {
     "id": "swisscom_0315",
@@ -4098,7 +3784,6 @@
       "revenue",
       "financials"
     ]
-
   },
   {
     "id": "swisscom_0316",
@@ -4111,7 +3796,6 @@
       "subsidiaries",
       "Fastweb"
     ]
-
   },
   {
     "id": "swisscom_0317",
@@ -4124,7 +3808,6 @@
       "employees",
       "workforce"
     ]
-
   },
   {
     "id": "swisscom_0318",
@@ -4137,7 +3820,6 @@
       "stock",
       "SIX Exchange"
     ]
-
   },
   {
     "id": "swisscom_0319",
@@ -4150,7 +3832,6 @@
       "sustainability",
       "environment"
     ]
-
   },
   {
     "id": "swisscom_0320",
@@ -4163,7 +3844,6 @@
       "history",
       "founded"
     ]
-
   },
   {
     "id": "swisscom_0321",
@@ -4176,7 +3856,6 @@
       "market share",
       "Switzerland"
     ]
-
   },
   {
     "id": "swisscom_0322",
@@ -4189,7 +3868,6 @@
       "Fastweb",
       "Italy"
     ]
-
   },
   {
     "id": "swisscom_0323",
@@ -4202,7 +3880,6 @@
       "stock",
       "SCMN"
     ]
-
   },
   {
     "id": "swisscom_0324",
@@ -4215,7 +3892,6 @@
       "digital transformation",
       "Switzerland"
     ]
-
   },
   {
     "id": "swisscom_0325",
@@ -4228,7 +3904,6 @@
       "CSR",
       "sustainability"
     ]
-
   },
   {
     "id": "swisscom_0326",
@@ -4241,7 +3916,6 @@
       "profit",
       "financials"
     ]
-
   },
   {
     "id": "swisscom_0327",
@@ -4254,7 +3928,6 @@
       "dividend",
       "investors"
     ]
-
   },
   {
     "id": "swisscom_0328",
@@ -4267,7 +3940,6 @@
       "investment",
       "infrastructure"
     ]
-
   },
   {
     "id": "swisscom_0329",
@@ -4280,7 +3952,6 @@
       "international",
       "operations"
     ]
-
   },
   {
     "id": "swisscom_0330",
@@ -4293,7 +3964,6 @@
       "fiber",
       "expansion"
     ]
-
   },
   {
     "id": "swisscom_0331",
@@ -4306,7 +3976,6 @@
       "5G",
       "strategy"
     ]
-
   },
   {
     "id": "swisscom_0332",
@@ -4319,7 +3988,6 @@
       "awards",
       "recognition"
     ]
-
   },
   {
     "id": "swisscom_0333",
@@ -4332,7 +4000,6 @@
       "customer satisfaction",
       "ratings"
     ]
-
   },
   {
     "id": "swisscom_0334",
@@ -4345,7 +4012,6 @@
       "history",
       "PTT"
     ]
-
   },
   {
     "id": "swisscom_0335",
@@ -4358,7 +4024,6 @@
       "brand",
       "values"
     ]
-
   },
   {
     "id": "swisscom_0336",
@@ -4371,7 +4036,6 @@
       "startup",
       "innovation"
     ]
-
   },
   {
     "id": "swisscom_0337",
@@ -4384,7 +4048,6 @@
       "cloud",
       "business"
     ]
-
   },
   {
     "id": "swisscom_0338",
@@ -4397,7 +4060,6 @@
       "cybersecurity",
       "security"
     ]
-
   },
   {
     "id": "swisscom_0339",
@@ -4410,7 +4072,6 @@
       "society",
       "universal service"
     ]
-
   },
   {
     "id": "swisscom_0340",
@@ -4423,7 +4084,6 @@
       "universal service",
       "obligation"
     ]
-
   },
   {
     "id": "swisscom_0341",
@@ -4436,7 +4096,6 @@
       "data privacy",
       "GDPR"
     ]
-
   },
   {
     "id": "swisscom_0342",
@@ -4449,7 +4108,6 @@
       "phishing",
       "fraud"
     ]
-
   },
   {
     "id": "swisscom_0343",
@@ -4462,7 +4120,6 @@
       "2FA",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0344",
@@ -4475,7 +4132,6 @@
       "hacked",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0345",
@@ -4488,7 +4144,6 @@
       "parental controls",
       "family"
     ]
-
   },
   {
     "id": "swisscom_0346",
@@ -4501,7 +4156,6 @@
       "SIM swap",
       "fraud"
     ]
-
   },
   {
     "id": "swisscom_0347",
@@ -4514,7 +4168,6 @@
       "account protection",
       "tips"
     ]
-
   },
   {
     "id": "swisscom_0348",
@@ -4527,7 +4180,6 @@
       "antivirus",
       "software"
     ]
-
   },
   {
     "id": "swisscom_0349",
@@ -4540,7 +4192,6 @@
       "phishing",
       "email"
     ]
-
   },
   {
     "id": "swisscom_0350",
@@ -4553,7 +4204,6 @@
       "fraud",
       "reporting"
     ]
-
   },
   {
     "id": "swisscom_0351",
@@ -4566,7 +4216,6 @@
       "encryption",
       "data protection"
     ]
-
   },
   {
     "id": "swisscom_0352",
@@ -4579,7 +4228,6 @@
       "Wi-Fi",
       "Internet-Box"
     ]
-
   },
   {
     "id": "swisscom_0353",
@@ -4592,7 +4240,6 @@
       "phone fraud",
       "vishing"
     ]
-
   },
   {
     "id": "swisscom_0354",
@@ -4605,7 +4252,6 @@
       "data breach",
       "privacy"
     ]
-
   },
   {
     "id": "swisscom_0355",
@@ -4618,7 +4264,6 @@
       "VPN",
       "privacy"
     ]
-
   },
   {
     "id": "swisscom_0356",
@@ -4631,7 +4276,6 @@
       "password",
       "account"
     ]
-
   },
   {
     "id": "swisscom_0357",
@@ -4644,7 +4288,6 @@
       "privacy",
       "monitoring"
     ]
-
   },
   {
     "id": "swisscom_0358",
@@ -4657,7 +4300,6 @@
       "firewall",
       "Internet-Box"
     ]
-
   },
   {
     "id": "swisscom_0359",
@@ -4670,7 +4312,6 @@
       "privacy policy",
       "data"
     ]
-
   },
   {
     "id": "swisscom_0360",
@@ -4683,7 +4324,6 @@
       "children",
       "parental controls"
     ]
-
   },
   {
     "id": "swisscom_0361",
@@ -4696,7 +4336,6 @@
       "business",
       "cybersecurity"
     ]
-
   },
   {
     "id": "swisscom_0362",
@@ -4709,7 +4348,6 @@
       "vulnerability",
       "disclosure"
     ]
-
   },
   {
     "id": "swisscom_0363",
@@ -4722,7 +4360,6 @@
       "SOC",
       "business"
     ]
-
   },
   {
     "id": "swisscom_0364",
@@ -4735,7 +4372,6 @@
       "content filtering",
       "mobile"
     ]
-
   },
   {
     "id": "swisscom_0365",
@@ -4748,7 +4384,6 @@
       "call records",
       "privacy"
     ]
-
   },
   {
     "id": "swisscom_0366",
@@ -4761,7 +4396,6 @@
       "SIM cloning",
       "fraud"
     ]
-
   },
   {
     "id": "swisscom_0367",
@@ -4774,7 +4408,6 @@
       "network security",
       "infrastructure"
     ]
-
   },
   {
     "id": "swisscom_0368",
@@ -4787,7 +4420,6 @@
       "SIM PIN",
       "mobile"
     ]
-
   },
   {
     "id": "swisscom_0369",
@@ -4800,7 +4432,6 @@
       "identity theft",
       "protection"
     ]
-
   },
   {
     "id": "swisscom_0370",
@@ -4813,7 +4444,6 @@
       "account access",
       "monitoring"
     ]
-
   },
   {
     "id": "swisscom_0371",
@@ -4826,7 +4456,6 @@
       "phishing",
       "incident response"
     ]
-
   },
   {
     "id": "swisscom_0372",
@@ -4839,7 +4468,6 @@
       "smartphone",
       "purchase"
     ]
-
   },
   {
     "id": "swisscom_0373",
@@ -4852,7 +4480,6 @@
       "insurance",
       "protection"
     ]
-
   },
   {
     "id": "swisscom_0374",
@@ -4865,7 +4492,6 @@
       "return",
       "refund"
     ]
-
   },
   {
     "id": "swisscom_0375",
@@ -4878,7 +4504,6 @@
       "iPhone",
       "Apple"
     ]
-
   },
   {
     "id": "swisscom_0376",
@@ -4891,7 +4516,6 @@
       "Samsung",
       "Galaxy"
     ]
-
   },
   {
     "id": "swisscom_0377",
@@ -4904,7 +4528,6 @@
       "trade-in",
       "upgrade"
     ]
-
   },
   {
     "id": "swisscom_0378",
@@ -4917,7 +4540,6 @@
       "insurance claim",
       "protection"
     ]
-
   },
   {
     "id": "swisscom_0379",
@@ -4930,7 +4552,6 @@
       "repair",
       "service"
     ]
-
   },
   {
     "id": "swisscom_0380",
@@ -4943,7 +4564,6 @@
       "setup",
       "new phone"
     ]
-
   },
   {
     "id": "swisscom_0381",
@@ -4956,7 +4576,6 @@
       "tablet",
       "iPad"
     ]
-
   },
   {
     "id": "swisscom_0382",
@@ -4969,7 +4588,6 @@
       "smartwatch",
       "Apple Watch"
     ]
-
   },
   {
     "id": "swisscom_0383",
@@ -4982,7 +4600,6 @@
       "compatibility",
       "network"
     ]
-
   },
   {
     "id": "swisscom_0384",
@@ -4995,7 +4612,6 @@
       "refurbished",
       "purchase"
     ]
-
   },
   {
     "id": "swisscom_0385",
@@ -5008,7 +4624,6 @@
       "financing",
       "installments"
     ]
-
   },
   {
     "id": "swisscom_0386",
@@ -5021,7 +4636,6 @@
       "accessories",
       "purchase"
     ]
-
   },
   {
     "id": "swisscom_0387",
@@ -5034,7 +4648,6 @@
       "unlock",
       "SIM"
     ]
-
   },
   {
     "id": "swisscom_0388",
@@ -5047,7 +4660,6 @@
       "upgrade",
       "program"
     ]
-
   },
   {
     "id": "swisscom_0389",
@@ -5060,7 +4672,6 @@
       "Internet-Box",
       "replacement"
     ]
-
   },
   {
     "id": "swisscom_0390",
@@ -5073,7 +4684,6 @@
       "networking",
       "Wi-Fi"
     ]
-
   },
   {
     "id": "swisscom_0391",
@@ -5086,7 +4696,6 @@
       "TV-Box",
       "setup"
     ]
-
   },
   {
     "id": "swisscom_0392",
@@ -5099,7 +4708,6 @@
       "router",
       "Internet-Box"
     ]
-
   },
   {
     "id": "swisscom_0393",
@@ -5112,7 +4720,6 @@
       "recycling",
       "environment"
     ]
-
   },
   {
     "id": "swisscom_0394",
@@ -5125,7 +4732,6 @@
       "MiFi",
       "mobile broadband"
     ]
-
   },
   {
     "id": "swisscom_0395",
@@ -5138,7 +4744,6 @@
       "warranty",
       "status"
     ]
-
   },
   {
     "id": "swisscom_0396",
@@ -5151,7 +4756,6 @@
       "business",
       "fleet management"
     ]
-
   },
   {
     "id": "swisscom_0397",
@@ -5164,7 +4768,6 @@
       "lost",
       "stolen"
     ]
-
   },
   {
     "id": "swisscom_0398",
@@ -5177,7 +4780,6 @@
       "screen repair",
       "service"
     ]
-
   },
   {
     "id": "swisscom_0399",
@@ -5190,7 +4792,6 @@
       "data transfer",
       "setup"
     ]
-
   },
   {
     "id": "swisscom_0400",
@@ -5203,7 +4804,6 @@
       "IoT",
       "business"
     ]
-
   },
   {
     "id": "swisscom_0401",
@@ -5216,7 +4816,6 @@
       "SIM card",
       "new device"
     ]
-
   },
   {
     "id": "swisscom_0402",
@@ -5229,7 +4828,6 @@
       "leasing",
       "financing"
     ]
-
   },
   {
     "id": "swisscom_0403",
@@ -8579,7 +8177,6 @@
       "setup"
     ]
   },
-
   {
     "id": "swisscom_0682",
     "category": "troubleshooting_general",
@@ -8593,15 +8190,1895 @@
     ]
   },
   {
-  "id": "swisscom_0683",
-  "category": "troubleshooting_internet",
-  "question": "Why is my Swisscom internet not working?",
-  "answer": "Start by restarting your Internet-Box: unplug the power cable, wait 30 seconds, then plug it back in. Allow up to 3 minutes for it to reconnect. If the problem persists, check the Swisscom Service Status page at swisscom.ch/status for any known outages in your area. You can also call Swisscom support at 0800 800 800 (free, 24/7).",
-  "language": "en",
-  "tags": [
-    "internet",
-    "troubleshooting",
-    "connectivity"
-  ]
+    "id": "swisscom_0683",
+    "category": "troubleshooting_internet",
+    "question": "Why is my Swisscom internet not working?",
+    "answer": "Start by restarting your Internet-Box: unplug the power cable, wait 30 seconds, then plug it back in. Allow up to 3 minutes for it to reconnect. If the problem persists, check the Swisscom Service Status page at swisscom.ch/status for any known outages in your area. You can also call Swisscom support at 0800 800 800 (free, 24/7).",
+    "language": "en",
+    "tags": [
+      "internet",
+      "troubleshooting",
+      "connectivity"
+    ]
+  },
+  {
+    "id": "swisscom_0684",
+    "category": "financial_data",
+    "question": "What was Swisscom’s total revenue in 2025?",
+    "answer": "Swisscom’s total revenue in 2025 was CHF 15,048 million.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "revenue"
+    ]
+  },
+  {
+    "id": "swisscom_0685",
+    "category": "financial_data",
+    "question": "How much revenue did Swisscom generate in 2025?",
+    "answer": "Swisscom generated CHF 15,048 million in revenue in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "revenue"
+    ]
+  },
+  {
+    "id": "swisscom_0686",
+    "category": "financial_data",
+    "question": "What was Swisscom’s EBITDAaL in 2025?",
+    "answer": "Swisscom’s EBITDAaL in 2025 was CHF 4,984 million.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "EBITDA"
+    ]
+  },
+  {
+    "id": "swisscom_0687",
+    "category": "financial_data",
+    "question": "What was Swisscom’s net income in 2025?",
+    "answer": "Swisscom’s net income in 2025 was CHF 1,270 million.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "profit"
+    ]
+  },
+  {
+    "id": "swisscom_0688",
+    "category": "financial_data",
+    "question": "What was Swisscom’s EBIT in 2025?",
+    "answer": "Swisscom’s EBIT in 2025 was CHF 1,925 million.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "EBIT"
+    ]
+  },
+  {
+    "id": "swisscom_0689",
+    "category": "financial_data",
+    "question": "What was Swisscom’s capital expenditure in 2025?",
+    "answer": "Swisscom’s capital expenditure in 2025 was CHF 3,064 million.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "capex"
+    ]
+  },
+  {
+    "id": "swisscom_0690",
+    "category": "financial_data",
+    "question": "How much free cash flow did Swisscom generate in 2025?",
+    "answer": "Swisscom generated CHF 1,433 million in free cash flow in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "cash flow"
+    ]
+  },
+  {
+    "id": "swisscom_0691",
+    "category": "financial_data",
+    "question": "What was Swisscom’s operating free cash flow in 2025?",
+    "answer": "Swisscom’s operating free cash flow in 2025 was CHF 1,920 million.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "cash flow"
+    ]
+  },
+  {
+    "id": "swisscom_0692",
+    "category": "financial_data",
+    "question": "What was Swisscom’s earnings per share in 2025?",
+    "answer": "Swisscom’s earnings per share in 2025 was CHF 24.54.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "EPS"
+    ]
+  },
+  {
+    "id": "swisscom_0693",
+    "category": "financial_data",
+    "question": "What dividend per share did Swisscom report in 2025?",
+    "answer": "Swisscom reported a dividend of CHF 26.00 per share in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "dividend"
+    ]
+  },
+  {
+    "id": "swisscom_0694",
+    "category": "financial_data",
+    "question": "What was Swisscom’s revenue growth in 2025?",
+    "answer": "Swisscom’s revenue increased by 36.6% in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "growth"
+    ]
+  },
+  {
+    "id": "swisscom_0695",
+    "category": "financial_data",
+    "question": "What was Swisscom’s EBITDAaL growth in 2025?",
+    "answer": "Swisscom’s EBITDAaL increased by 22.6% in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "growth"
+    ]
+  },
+  {
+    "id": "swisscom_0696",
+    "category": "financial_data",
+    "question": "What happened to Swisscom’s net income in 2025?",
+    "answer": "Swisscom’s net income decreased by 17.6% in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "change"
+    ]
+  },
+  {
+    "id": "swisscom_0697",
+    "category": "financial_data",
+    "question": "Did Swisscom’s revenue increase in 2025?",
+    "answer": "Yes, Swisscom’s revenue increased in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "trend"
+    ]
+  },
+  {
+    "id": "swisscom_0698",
+    "category": "financial_data",
+    "question": "Is Swisscom profitable in 2025?",
+    "answer": "Yes, Swisscom is profitable in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "profitability"
+    ]
+  },
+  {
+    "id": "swisscom_0699",
+    "category": "financial_data",
+    "question": "Which is higher: Swisscom revenue or EBITDAaL in 2025?",
+    "answer": "Swisscom revenue is higher than EBITDAaL in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0700",
+    "category": "financial_data",
+    "question": "Which is higher: EBITDAaL or net income in 2025?",
+    "answer": "EBITDAaL is higher than net income in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0701",
+    "category": "financial_data",
+    "question": "What is the difference between Swisscom’s revenue and net income in 2025?",
+    "answer": "The difference is CHF 13,778 million.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "calculation"
+    ]
+  },
+  {
+    "id": "swisscom_0702",
+    "category": "financial_data",
+    "question": "Does Swisscom generate positive free cash flow?",
+    "answer": "Yes, Swisscom generates positive free cash flow.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "cash flow"
+    ]
+  },
+  {
+    "id": "swisscom_0703",
+    "category": "financial_data",
+    "question": "What was the revenue of Swisscom’s Switzerland segment in 2025?",
+    "answer": "The Switzerland segment revenue in 2025 was CHF 7,868 million.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "segment"
+    ]
+  },
+  {
+    "id": "swisscom_0704",
+    "category": "financial_data",
+    "question": "What was Swisscom’s Italy revenue in 2025?",
+    "answer": "Swisscom’s Italy revenue in 2025 was EUR 7,291 million.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "segment"
+    ]
+  },
+  {
+    "id": "swisscom_0705",
+    "category": "financial_data",
+    "question": "How many mobile postpaid lines did Swisscom have in Switzerland in 2025?",
+    "answer": "Swisscom had 5.645 million mobile postpaid lines in Switzerland in 2025.",
+    "language": "en",
+    "tags": [
+      "customers",
+      "mobile"
+    ]
+  },
+  {
+    "id": "swisscom_0706",
+    "category": "financial_data",
+    "question": "How many broadband lines did Swisscom have in Switzerland in 2025?",
+    "answer": "Swisscom had 1.938 million broadband lines in Switzerland in 2025.",
+    "language": "en",
+    "tags": [
+      "customers",
+      "broadband"
+    ]
+  },
+  {
+    "id": "swisscom_0707",
+    "category": "financial_data",
+    "question": "How many TV lines did Swisscom have in Switzerland in 2025?",
+    "answer": "Swisscom had 1.462 million TV lines in Switzerland in 2025.",
+    "language": "en",
+    "tags": [
+      "customers",
+      "tv"
+    ]
+  },
+  {
+    "id": "swisscom_0708",
+    "category": "financial_data",
+    "question": "What is Swisscom’s expected revenue range for 2026?",
+    "answer": "Swisscom expects revenue between CHF 14.7 billion and CHF 14.9 billion in 2026.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "forecast"
+    ]
+  },
+  {
+    "id": "swisscom_0709",
+    "category": "financial_data",
+    "question": "What is Swisscom’s expected EBITDAaL range for 2026?",
+    "answer": "Swisscom expects EBITDAaL between CHF 5.0 billion and CHF 5.1 billion in 2026.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "forecast"
+    ]
+  },
+  {
+    "id": "swisscom_0710",
+    "category": "financial_data",
+    "question": "What is Swisscom’s expected capital expenditure for 2026?",
+    "answer": "Swisscom expects capital expenditure between CHF 3.0 billion and CHF 3.1 billion in 2026.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "capex",
+      "forecast"
+    ]
+  },
+  {
+    "id": "swisscom_0711",
+    "category": "financial_data",
+    "question": "What is Swisscom’s expected operating free cash flow in 2026?",
+    "answer": "Swisscom expects operating free cash flow of around CHF 2.0 billion in 2026.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "cash flow",
+      "forecast"
+    ]
+  },
+  {
+    "id": "swisscom_0712",
+    "category": "financial_data",
+    "question": "What dividend per share does Swisscom plan for 2026?",
+    "answer": "Swisscom plans a dividend of CHF 27 per share for 2026.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "dividend",
+      "forecast"
+    ]
+  },
+  {
+    "id": "swisscom_0713",
+    "category": "financial_data",
+    "question": "What was the EBITDAaL of Swisscom’s Switzerland segment in 2025?",
+    "answer": "The Switzerland segment EBITDAaL in 2025 was CHF 3,362 million.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "segment"
+    ]
+  },
+  {
+    "id": "swisscom_0714",
+    "category": "financial_data",
+    "question": "What was the capital expenditure of Swisscom’s Switzerland segment in 2025?",
+    "answer": "The Switzerland segment capital expenditure in 2025 was CHF 1,692 million.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "segment",
+      "capex"
+    ]
+  },
+  {
+    "id": "swisscom_0715",
+    "category": "financial_data",
+    "question": "What was the operating free cash flow of the Switzerland segment in 2025?",
+    "answer": "The Switzerland segment operating free cash flow in 2025 was CHF 1,670 million.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "segment",
+      "cash flow"
+    ]
+  },
+  {
+    "id": "swisscom_0716",
+    "category": "financial_data",
+    "question": "What was Swiss telecom services revenue in 2025?",
+    "answer": "Swiss telecom services revenue in 2025 was CHF 5,148 million.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "revenue"
+    ]
+  },
+  {
+    "id": "swisscom_0717",
+    "category": "financial_data",
+    "question": "What was Swisscom’s IT services revenue in 2025?",
+    "answer": "Swisscom’s IT services revenue for business customers in 2025 was CHF 1,215 million.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "IT services"
+    ]
+  },
+  {
+    "id": "swisscom_0718",
+    "category": "financial_data",
+    "question": "How many mobile customers did Swisscom have in Italy in 2025?",
+    "answer": "Swisscom had 20.054 million mobile access lines in Italy in 2025.",
+    "language": "en",
+    "tags": [
+      "customers",
+      "mobile"
+    ]
+  },
+  {
+    "id": "swisscom_0719",
+    "category": "financial_data",
+    "question": "How many retail broadband customers did Swisscom have in Italy in 2025?",
+    "answer": "Swisscom had 5.732 million retail broadband lines in Italy in 2025.",
+    "language": "en",
+    "tags": [
+      "customers",
+      "broadband"
+    ]
+  },
+  {
+    "id": "swisscom_0720",
+    "category": "financial_data",
+    "question": "How many wholesale broadband lines did Swisscom have in Italy in 2025?",
+    "answer": "Swisscom had 1.126 million wholesale broadband lines in Italy in 2025.",
+    "language": "en",
+    "tags": [
+      "customers",
+      "broadband"
+    ]
+  },
+  {
+    "id": "swisscom_0721",
+    "category": "financial_data",
+    "question": "How much synergy did Swisscom gain from Vodafone Italia integration in 2025?",
+    "answer": "Swisscom gained EUR 95 million in synergies from Vodafone Italia integration in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "integration"
+    ]
+  },
+  {
+    "id": "swisscom_0722",
+    "category": "financial_data",
+    "question": "Is Switzerland the core market for Swisscom?",
+    "answer": "Yes, Switzerland is the core market for Swisscom.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "market"
+    ]
+  },
+  {
+    "id": "swisscom_0723",
+    "category": "financial_data",
+    "question": "Does Switzerland contribute a major share of Swisscom’s EBITDAaL?",
+    "answer": "Yes, Switzerland contributes a major share of Swisscom’s EBITDAaL.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "segment"
+    ]
+  },
+  {
+    "id": "swisscom_0724",
+    "category": "financial_data",
+    "question": "Is Italy a secondary market for Swisscom?",
+    "answer": "Yes, Italy is Swisscom’s second major market.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "market"
+    ]
+  },
+  {
+    "id": "swisscom_0725",
+    "category": "financial_data",
+    "question": "Does the Italy segment have lower margins than Switzerland?",
+    "answer": "Yes, the Italy segment has lower margins compared to Switzerland.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0726",
+    "category": "financial_data",
+    "question": "Does Swisscom invest heavily in infrastructure?",
+    "answer": "Yes, Swisscom invests heavily in network infrastructure and fibre deployment.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "investment"
+    ]
+  },
+  {
+    "id": "swisscom_0727",
+    "category": "financial_data",
+    "question": "Is capital expenditure important for telecom companies like Swisscom?",
+    "answer": "Yes, capital expenditure is important due to infrastructure requirements.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "capex"
+    ]
+  },
+  {
+    "id": "swisscom_0728",
+    "category": "financial_data",
+    "question": "Does Swisscom balance investment and shareholder returns?",
+    "answer": "Yes, Swisscom balances investment and shareholder returns.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "strategy"
+    ]
+  },
+  {
+    "id": "swisscom_0729",
+    "category": "financial_data",
+    "question": "Does Swisscom maintain a stable dividend policy?",
+    "answer": "Yes, Swisscom maintains a stable dividend policy.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "dividend"
+    ]
+  },
+  {
+    "id": "swisscom_0730",
+    "category": "financial_data",
+    "question": "Is Swisscom’s revenue above CHF 10 billion?",
+    "answer": "Yes, Swisscom’s revenue is above CHF 10 billion.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "scale"
+    ]
+  },
+  {
+    "id": "swisscom_0731",
+    "category": "financial_data",
+    "question": "Is Swisscom’s EBITDAaL margin around one-third of revenue?",
+    "answer": "Yes, Swisscom’s EBITDAaL margin is approximately one-third of revenue.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "ratio"
+    ]
+  },
+  {
+    "id": "swisscom_0732",
+    "category": "financial_data",
+    "question": "Does Swisscom expect stable revenue in 2026?",
+    "answer": "Yes, Swisscom expects relatively stable revenue in 2026.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "forecast"
+    ]
+  },
+  {
+    "id": "swisscom_0733",
+    "category": "financial_data",
+    "question": "Does Swisscom expect strong EBITDAaL performance in 2026?",
+    "answer": "Yes, Swisscom expects strong EBITDAaL performance in 2026.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "forecast"
+    ]
+  },
+  {
+    "id": "swisscom_0734",
+    "category": "financial_data",
+    "question": "Is Swisscom continuing its investment strategy in 2026?",
+    "answer": "Yes, Swisscom continues its investment strategy in 2026.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "strategy"
+    ]
+  },
+  {
+    "id": "swisscom_0735",
+    "category": "financial_data",
+    "question": "Does Swisscom prioritize dividends for shareholders?",
+    "answer": "Yes, Swisscom prioritizes dividends for shareholders.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "dividend"
+    ]
+  },
+  {
+    "id": "swisscom_0736",
+    "category": "financial_data",
+    "question": "What is Swisscom’s total revenue compared to its net income in 2025?",
+    "answer": "Swisscom’s revenue is significantly higher than its net income in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0737",
+    "category": "financial_data",
+    "question": "Is Swisscom’s EBITDAaL closer to revenue or net income?",
+    "answer": "Swisscom’s EBITDAaL is closer to net income than to total revenue.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0738",
+    "category": "financial_data",
+    "question": "Does Swisscom generate more revenue than EBITDAaL?",
+    "answer": "Yes, Swisscom generates more revenue than EBITDAaL.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0739",
+    "category": "financial_data",
+    "question": "Is Swisscom’s net income lower than its EBIT?",
+    "answer": "Yes, Swisscom’s net income is lower than its EBIT.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0740",
+    "category": "financial_data",
+    "question": "Does Swisscom’s EBITDAaL exceed CHF 4 billion in 2025?",
+    "answer": "Yes, Swisscom’s EBITDAaL exceeds CHF 4 billion in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "threshold"
+    ]
+  },
+  {
+    "id": "swisscom_0741",
+    "category": "financial_data",
+    "question": "Is Swisscom’s revenue above CHF 15 billion in 2025?",
+    "answer": "Yes, Swisscom’s revenue is above CHF 15 billion in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "threshold"
+    ]
+  },
+  {
+    "id": "swisscom_0742",
+    "category": "financial_data",
+    "question": "Is Swisscom’s net income above CHF 1 billion?",
+    "answer": "Yes, Swisscom’s net income is above CHF 1 billion.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "threshold"
+    ]
+  },
+  {
+    "id": "swisscom_0743",
+    "category": "financial_data",
+    "question": "Which is larger: capital expenditure or free cash flow?",
+    "answer": "Capital expenditure is larger than free cash flow.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0744",
+    "category": "financial_data",
+    "question": "Is operating free cash flow higher than free cash flow?",
+    "answer": "Yes, operating free cash flow is higher than free cash flow.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0745",
+    "category": "financial_data",
+    "question": "Does Swisscom generate billions in revenue annually?",
+    "answer": "Yes, Swisscom generates billions in revenue annually.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "scale"
+    ]
+  },
+  {
+    "id": "swisscom_0746",
+    "category": "financial_data",
+    "question": "Is Swisscom considered a large telecom company based on revenue?",
+    "answer": "Yes, Swisscom is considered a large telecom company based on its revenue.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "scale"
+    ]
+  },
+  {
+    "id": "swisscom_0747",
+    "category": "financial_data",
+    "question": "Does Swisscom’s Switzerland segment contribute more EBITDAaL than Italy?",
+    "answer": "Yes, the Switzerland segment contributes more EBITDAaL than Italy.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "segment"
+    ]
+  },
+  {
+    "id": "swisscom_0748",
+    "category": "financial_data",
+    "question": "Is Swisscom’s Italy revenue measured in euros?",
+    "answer": "Yes, Swisscom’s Italy revenue is measured in euros.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "currency"
+    ]
+  },
+  {
+    "id": "swisscom_0749",
+    "category": "financial_data",
+    "question": "Does Swisscom operate in more than one country?",
+    "answer": "Yes, Swisscom operates in Switzerland and Italy.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "operations"
+    ]
+  },
+  {
+    "id": "swisscom_0750",
+    "category": "financial_data",
+    "question": "Is Swisscom’s Switzerland revenue higher than Italy revenue?",
+    "answer": "Yes, Switzerland revenue is higher than Italy revenue.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0751",
+    "category": "financial_data",
+    "question": "Does Swisscom have millions of customers in Switzerland?",
+    "answer": "Yes, Swisscom has millions of customers in Switzerland.",
+    "language": "en",
+    "tags": [
+      "customers"
+    ]
+  },
+  {
+    "id": "swisscom_0752",
+    "category": "financial_data",
+    "question": "Does Swisscom have more mobile customers than broadband customers in Switzerland?",
+    "answer": "Yes, Swisscom has more mobile customers than broadband customers in Switzerland.",
+    "language": "en",
+    "tags": [
+      "customers",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0753",
+    "category": "financial_data",
+    "question": "Is Swisscom’s dividend higher than its EPS in 2025?",
+    "answer": "Yes, Swisscom’s dividend is slightly higher than its EPS in 2025.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0754",
+    "category": "financial_data",
+    "question": "Does Swisscom aim to increase dividends in 2026?",
+    "answer": "Yes, Swisscom plans to increase its dividend in 2026.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "forecast"
+    ]
+  },
+  {
+    "id": "swisscom_0755",
+    "category": "financial_data",
+    "question": "Is Swisscom’s capital expenditure above CHF 3 billion?",
+    "answer": "Yes, Swisscom’s capital expenditure is above CHF 3 billion.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "threshold"
+    ]
+  },
+  {
+    "id": "swisscom_0756",
+    "category": "financial_data",
+    "question": "Does Swisscom invest heavily relative to its revenue?",
+    "answer": "Yes, Swisscom invests heavily relative to its revenue.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "investment"
+    ]
+  },
+  {
+    "id": "swisscom_0757",
+    "category": "financial_data",
+    "question": "Is free cash flow lower than operating free cash flow?",
+    "answer": "Yes, free cash flow is lower than operating free cash flow.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0758",
+    "category": "financial_data",
+    "question": "Does Swisscom maintain strong financial performance overall?",
+    "answer": "Yes, Swisscom maintains strong financial performance overall.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "performance"
+    ]
+  },
+  {
+    "id": "swisscom_0759",
+    "category": "financial_data",
+    "question": "Is Swisscom’s revenue growth higher than its EBITDA growth?",
+    "answer": "Yes, Swisscom’s revenue growth is higher than its EBITDA growth.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0760",
+    "category": "financial_data",
+    "question": "Does Swisscom expect stable or volatile performance in 2026?",
+    "answer": "Swisscom expects relatively stable performance in 2026.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "forecast"
+    ]
+  },
+  {
+    "id": "swisscom_0761",
+    "category": "financial_data",
+    "question": "Is Swisscom’s business model based on recurring revenue?",
+    "answer": "Yes, Swisscom’s business model is based on recurring revenue.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "business_model"
+    ]
+  },
+  {
+    "id": "swisscom_0762",
+    "category": "financial_data",
+    "question": "Does Swisscom operate in the telecommunications sector?",
+    "answer": "Yes, Swisscom operates in the telecommunications sector.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "industry"
+    ]
+  },
+  {
+    "id": "swisscom_0763",
+    "category": "financial_data",
+    "question": "Is Swisscom’s revenue mainly generated from telecom services?",
+    "answer": "Yes, Swisscom’s revenue is mainly generated from telecom services.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "revenue"
+    ]
+  },
+  {
+    "id": "swisscom_0764",
+    "category": "financial_data",
+    "question": "Does Swisscom also generate revenue from IT services?",
+    "answer": "Yes, Swisscom generates revenue from IT services.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "IT services"
+    ]
+  },
+  {
+    "id": "swisscom_0765",
+    "category": "financial_data",
+    "question": "Is Swisscom’s Switzerland segment more profitable than Italy?",
+    "answer": "Yes, the Switzerland segment is more profitable than Italy.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0766",
+    "category": "financial_data",
+    "question": "Does Swisscom expect continued demand for telecom services?",
+    "answer": "Yes, Swisscom expects continued demand for telecom services.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "market"
+    ]
+  },
+  {
+    "id": "swisscom_0767",
+    "category": "financial_data",
+    "question": "Is Swisscom’s financial performance dependent on infrastructure investment?",
+    "answer": "Yes, Swisscom’s performance is dependent on infrastructure investment.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "investment"
+    ]
+  },
+  {
+    "id": "swisscom_0768",
+    "category": "financial_data",
+    "question": "Does Swisscom reinvest part of its revenue into network upgrades?",
+    "answer": "Yes, Swisscom reinvests part of its revenue into network upgrades.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "investment"
+    ]
+  },
+  {
+    "id": "swisscom_0769",
+    "category": "financial_data",
+    "question": "Is Swisscom’s EBITDAaL margin relatively strong?",
+    "answer": "Yes, Swisscom’s EBITDAaL margin is relatively strong.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "ratio"
+    ]
+  },
+  {
+    "id": "swisscom_0770",
+    "category": "financial_data",
+    "question": "Does Swisscom maintain steady cash generation?",
+    "answer": "Yes, Swisscom maintains steady cash generation.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "cash flow"
+    ]
+  },
+  {
+    "id": "swisscom_0771",
+    "category": "financial_data",
+    "question": "Does Swisscom generate consistent revenue every year?",
+    "answer": "Yes, Swisscom generates consistent revenue every year.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "consistency"
+    ]
+  },
+  {
+    "id": "swisscom_0772",
+    "category": "financial_data",
+    "question": "Is Swisscom’s revenue stable compared to many industries?",
+    "answer": "Yes, Swisscom’s revenue is relatively stable compared to many industries.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "stability"
+    ]
+  },
+  {
+    "id": "swisscom_0773",
+    "category": "financial_data",
+    "question": "Does Swisscom rely on subscription-based revenue?",
+    "answer": "Yes, Swisscom relies heavily on subscription-based revenue.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "business_model"
+    ]
+  },
+  {
+    "id": "swisscom_0774",
+    "category": "financial_data",
+    "question": "Is Swisscom’s EBITDAaL a key performance metric?",
+    "answer": "Yes, EBITDAaL is a key performance metric for Swisscom.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "metrics"
+    ]
+  },
+  {
+    "id": "swisscom_0775",
+    "category": "financial_data",
+    "question": "Does Swisscom use EBITDAaL to measure operating performance?",
+    "answer": "Yes, Swisscom uses EBITDAaL to measure operating performance.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "metrics"
+    ]
+  },
+  {
+    "id": "swisscom_0776",
+    "category": "financial_data",
+    "question": "Is Swisscom’s EBIT lower than EBITDAaL?",
+    "answer": "Yes, Swisscom’s EBIT is lower than EBITDAaL.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0777",
+    "category": "financial_data",
+    "question": "Does depreciation affect the difference between EBITDAaL and EBIT?",
+    "answer": "Yes, depreciation and amortization affect the difference between EBITDAaL and EBIT.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "concept"
+    ]
+  },
+  {
+    "id": "swisscom_0778",
+    "category": "financial_data",
+    "question": "Is Swisscom’s net income calculated after taxes and expenses?",
+    "answer": "Yes, net income is calculated after taxes and expenses.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "concept"
+    ]
+  },
+  {
+    "id": "swisscom_0779",
+    "category": "financial_data",
+    "question": "Does Swisscom report financial results annually?",
+    "answer": "Yes, Swisscom reports financial results annually.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "reporting"
+    ]
+  },
+  {
+    "id": "swisscom_0780",
+    "category": "financial_data",
+    "question": "Are Swisscom’s financial statements publicly available?",
+    "answer": "Yes, Swisscom’s financial statements are publicly available.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "reporting"
+    ]
+  },
+  {
+    "id": "swisscom_0781",
+    "category": "financial_data",
+    "question": "Does Swisscom’s financial performance influence its stock value?",
+    "answer": "Yes, Swisscom’s financial performance influences its stock value.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "market"
+    ]
+  },
+  {
+    "id": "swisscom_0782",
+    "category": "financial_data",
+    "question": "Is Swisscom considered financially stable?",
+    "answer": "Yes, Swisscom is considered financially stable.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "stability"
+    ]
+  },
+  {
+    "id": "swisscom_0783",
+    "category": "financial_data",
+    "question": "Does Swisscom maintain strong cash reserves?",
+    "answer": "Yes, Swisscom maintains strong cash reserves.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "cash"
+    ]
+  },
+  {
+    "id": "swisscom_0784",
+    "category": "financial_data",
+    "question": "Is Swisscom’s financial growth supported by its infrastructure investments?",
+    "answer": "Yes, Swisscom’s financial growth is supported by its infrastructure investments.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "investment"
+    ]
+  },
+  {
+    "id": "swisscom_0785",
+    "category": "financial_data",
+    "question": "Does Swisscom aim to sustain long-term financial growth?",
+    "answer": "Yes, Swisscom aims to sustain long-term financial growth.",
+    "language": "en",
+    "tags": [
+      "finance",
+      "strategy"
+    ]
+  },
+  {
+    "id": "swisscom_0786",
+    "category": "pricing",
+    "question": "When did Swisscom implement its latest price changes?",
+    "answer": "Swisscom implemented its latest price changes starting from 1 April 2026.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "date"
+    ]
+  },
+  {
+    "id": "swisscom_0787",
+    "category": "pricing",
+    "question": "Did Swisscom increase its subscription prices in 2026?",
+    "answer": "Yes, Swisscom increased subscription prices in 2026.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0788",
+    "category": "pricing",
+    "question": "Which services were affected by Swisscom’s price increase?",
+    "answer": "Mobile, internet, TV, and fixed-network telephony services were affected.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "services"
+    ]
+  },
+  {
+    "id": "swisscom_0789",
+    "category": "pricing",
+    "question": "How much did Swisscom increase mobile subscription prices?",
+    "answer": "Swisscom increased many mobile subscription prices by CHF 1.90 per month.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "mobile"
+    ]
+  },
+  {
+    "id": "swisscom_0790",
+    "category": "pricing",
+    "question": "How much did Swisscom increase internet subscription prices?",
+    "answer": "Swisscom increased many internet subscription prices by CHF 1.90 per month.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "internet"
+    ]
+  },
+  {
+    "id": "swisscom_0791",
+    "category": "pricing",
+    "question": "What was the price increase for TV subscriptions?",
+    "answer": "Swisscom increased many TV subscription prices by CHF 0.90 per month.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "tv"
+    ]
+  },
+  {
+    "id": "swisscom_0792",
+    "category": "pricing",
+    "question": "What was the price increase for fixed-network telephony?",
+    "answer": "Swisscom increased fixed-network telephony prices by CHF 0.90 per month.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "telephony"
+    ]
+  },
+  {
+    "id": "swisscom_0793",
+    "category": "pricing",
+    "question": "Are Swisscom price increases one-time or recurring?",
+    "answer": "Swisscom price increases are recurring monthly adjustments.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "billing"
+    ]
+  },
+  {
+    "id": "swisscom_0794",
+    "category": "pricing",
+    "question": "Are Swisscom price changes applied monthly?",
+    "answer": "Yes, price changes are applied monthly.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "billing"
+    ]
+  },
+  {
+    "id": "swisscom_0795",
+    "category": "pricing",
+    "question": "Do Swisscom price changes affect multiple subscriptions?",
+    "answer": "Yes, Swisscom price changes affect multiple subscription categories.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0796",
+    "category": "pricing",
+    "question": "Do Swisscom price changes apply to all customers?",
+    "answer": "Price changes apply to many customers depending on their subscription.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "customers"
+    ]
+  },
+  {
+    "id": "swisscom_0797",
+    "category": "pricing",
+    "question": "Will customers pay more after April 2026?",
+    "answer": "Yes, customers will pay slightly more after April 2026.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "billing"
+    ]
+  },
+  {
+    "id": "swisscom_0798",
+    "category": "pricing",
+    "question": "Are Swisscom price increases large or small?",
+    "answer": "Swisscom price increases are relatively small incremental changes.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0799",
+    "category": "pricing",
+    "question": "Which subscriptions saw a CHF 1.90 increase?",
+    "answer": "Mobile and internet subscriptions saw a CHF 1.90 increase.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0800",
+    "category": "pricing",
+    "question": "Which subscriptions saw a CHF 0.90 increase?",
+    "answer": "TV and fixed-network subscriptions saw a CHF 0.90 increase.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0801",
+    "category": "pricing",
+    "question": "Does Swisscom offer bundle discounts?",
+    "answer": "Yes, Swisscom offers bundle discounts for multiple services.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "discount"
+    ]
+  },
+  {
+    "id": "swisscom_0802",
+    "category": "pricing",
+    "question": "Can bundle discounts reduce overall costs?",
+    "answer": "Yes, bundle discounts can reduce overall costs.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "discount"
+    ]
+  },
+  {
+    "id": "swisscom_0803",
+    "category": "pricing",
+    "question": "Does Swisscom offer family discounts?",
+    "answer": "Yes, Swisscom offers family discounts such as 'We are Family!'.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "discount"
+    ]
+  },
+  {
+    "id": "swisscom_0804",
+    "category": "pricing",
+    "question": "What is the 'We are Family!' discount?",
+    "answer": "It provides discounted additional mobile subscriptions within a household.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "discount"
+    ]
+  },
+  {
+    "id": "swisscom_0805",
+    "category": "pricing",
+    "question": "Does Swisscom pricing depend on subscription type?",
+    "answer": "Yes, pricing depends on the type of subscription.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0806",
+    "category": "pricing",
+    "question": "Are Swisscom prices subscription-based?",
+    "answer": "Yes, Swisscom pricing is subscription-based.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0807",
+    "category": "pricing",
+    "question": "Do telecom companies regularly adjust prices?",
+    "answer": "Yes, telecom companies regularly adjust prices.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "market"
+    ]
+  },
+  {
+    "id": "swisscom_0808",
+    "category": "pricing",
+    "question": "Why do telecom companies increase prices?",
+    "answer": "They increase prices due to inflation, costs, and infrastructure investments.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "market"
+    ]
+  },
+  {
+    "id": "swisscom_0809",
+    "category": "pricing",
+    "question": "Does inflation influence telecom pricing?",
+    "answer": "Yes, inflation influences telecom pricing.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0810",
+    "category": "pricing",
+    "question": "Does network investment affect pricing?",
+    "answer": "Yes, network investment affects pricing.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0811",
+    "category": "pricing",
+    "question": "Is Swisscom considered a premium provider?",
+    "answer": "Yes, Swisscom is considered a premium provider.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "market"
+    ]
+  },
+  {
+    "id": "swisscom_0812",
+    "category": "pricing",
+    "question": "Are Swisscom prices higher than some competitors?",
+    "answer": "Yes, Swisscom prices are generally higher than some competitors.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0813",
+    "category": "pricing",
+    "question": "Do customers need to pay monthly for Swisscom services?",
+    "answer": "Yes, customers pay monthly for Swisscom services.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "billing"
+    ]
+  },
+  {
+    "id": "swisscom_0814",
+    "category": "pricing",
+    "question": "Do price changes affect monthly bills?",
+    "answer": "Yes, price changes directly affect monthly bills.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "billing"
+    ]
+  },
+  {
+    "id": "swisscom_0815",
+    "category": "pricing",
+    "question": "Do Swisscom subscriptions have contract durations?",
+    "answer": "Yes, many Swisscom subscriptions have minimum contract durations.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "contract"
+    ]
+  },
+  {
+    "id": "swisscom_0816",
+    "category": "pricing",
+    "question": "Do Swisscom price changes apply automatically?",
+    "answer": "Yes, Swisscom price changes are applied automatically to applicable subscriptions.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "billing"
+    ]
+  },
+  {
+    "id": "swisscom_0817",
+    "category": "pricing",
+    "question": "Can customers avoid Swisscom price increases?",
+    "answer": "Customers may avoid price increases by changing or cancelling their subscription according to contract terms.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "customers"
+    ]
+  },
+  {
+    "id": "swisscom_0818",
+    "category": "pricing",
+    "question": "Do Swisscom price increases affect existing contracts?",
+    "answer": "Yes, price increases can affect existing contracts depending on their terms.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "contract"
+    ]
+  },
+  {
+    "id": "swisscom_0819",
+    "category": "pricing",
+    "question": "Do Swisscom customers need to be notified about price changes?",
+    "answer": "Yes, customers are typically informed about price changes in advance.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "communication"
+    ]
+  },
+  {
+    "id": "swisscom_0820",
+    "category": "pricing",
+    "question": "Are Swisscom price changes linked to inflation?",
+    "answer": "Yes, price changes can be linked to inflation and cost increases.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "economics"
+    ]
+  },
+  {
+    "id": "swisscom_0821",
+    "category": "pricing",
+    "question": "Do rising costs influence Swisscom pricing decisions?",
+    "answer": "Yes, rising costs influence Swisscom pricing decisions.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "economics"
+    ]
+  },
+  {
+    "id": "swisscom_0822",
+    "category": "pricing",
+    "question": "Is Swisscom pricing adjusted across all product tiers?",
+    "answer": "Yes, pricing adjustments can apply across multiple product tiers.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0823",
+    "category": "pricing",
+    "question": "Do premium plans also experience price increases?",
+    "answer": "Yes, premium plans can also experience price increases.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0824",
+    "category": "pricing",
+    "question": "Are Swisscom price increases the same for all services?",
+    "answer": "No, price increases vary depending on the service type.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0825",
+    "category": "pricing",
+    "question": "Do mobile services have higher price increases than TV services?",
+    "answer": "Yes, mobile services generally have higher price increases than TV services.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0826",
+    "category": "pricing",
+    "question": "Does Swisscom differentiate pricing between services?",
+    "answer": "Yes, Swisscom differentiates pricing between different services.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0827",
+    "category": "pricing",
+    "question": "Do customers pay more for higher-tier plans?",
+    "answer": "Yes, higher-tier plans generally cost more.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0828",
+    "category": "pricing",
+    "question": "Is pricing influenced by service features?",
+    "answer": "Yes, pricing is influenced by the features included in the service.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0829",
+    "category": "pricing",
+    "question": "Do bundled services provide cost advantages?",
+    "answer": "Yes, bundled services can provide cost advantages.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "discount"
+    ]
+  },
+  {
+    "id": "swisscom_0830",
+    "category": "pricing",
+    "question": "Are bundled services cheaper than individual services?",
+    "answer": "Yes, bundled services are often cheaper than individual subscriptions.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "comparison"
+    ]
+  },
+  {
+    "id": "swisscom_0831",
+    "category": "pricing",
+    "question": "Do Swisscom discounts apply to multiple services?",
+    "answer": "Yes, discounts can apply when customers use multiple services.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "discount"
+    ]
+  },
+  {
+    "id": "swisscom_0832",
+    "category": "pricing",
+    "question": "Can discounts offset price increases?",
+    "answer": "Yes, discounts can offset some of the impact of price increases.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "discount"
+    ]
+  },
+  {
+    "id": "swisscom_0833",
+    "category": "pricing",
+    "question": "Do long-term customers receive pricing benefits?",
+    "answer": "Some long-term customers may receive pricing benefits or offers.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "customers"
+    ]
+  },
+  {
+    "id": "swisscom_0834",
+    "category": "pricing",
+    "question": "Do new customers get promotional pricing?",
+    "answer": "Yes, new customers often receive promotional pricing.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "promotion"
+    ]
+  },
+  {
+    "id": "swisscom_0835",
+    "category": "pricing",
+    "question": "Do promotional prices change after a certain period?",
+    "answer": "Yes, promotional prices usually change after the initial period.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "promotion"
+    ]
+  },
+  {
+    "id": "swisscom_0836",
+    "category": "pricing",
+    "question": "Is Swisscom pricing transparent to customers?",
+    "answer": "Yes, Swisscom provides pricing details to customers.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0837",
+    "category": "pricing",
+    "question": "Do customers receive billing statements showing price changes?",
+    "answer": "Yes, billing statements reflect any price changes.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "billing"
+    ]
+  },
+  {
+    "id": "swisscom_0838",
+    "category": "pricing",
+    "question": "Can customers switch plans to manage costs?",
+    "answer": "Yes, customers can switch plans to manage costs.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "customers"
+    ]
+  },
+  {
+    "id": "swisscom_0839",
+    "category": "pricing",
+    "question": "Do price changes impact customer retention?",
+    "answer": "Yes, price changes can impact customer retention.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "business"
+    ]
+  },
+  {
+    "id": "swisscom_0840",
+    "category": "pricing",
+    "question": "Do telecom companies consider competition when pricing?",
+    "answer": "Yes, telecom companies consider competition when setting prices.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "market"
+    ]
+  },
+  {
+    "id": "swisscom_0841",
+    "category": "pricing",
+    "question": "Is Swisscom pricing influenced by competitors?",
+    "answer": "Yes, competitor pricing influences Swisscom pricing decisions.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "competition"
+    ]
+  },
+  {
+    "id": "swisscom_0842",
+    "category": "pricing",
+    "question": "Do customers compare Swisscom prices with competitors?",
+    "answer": "Yes, customers often compare Swisscom prices with competitors.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "customers"
+    ]
+  },
+  {
+    "id": "swisscom_0843",
+    "category": "pricing",
+    "question": "Does pricing affect customer choice?",
+    "answer": "Yes, pricing significantly affects customer choice.",
+    "language": "en",
+    "tags": [
+      "pricing"
+    ]
+  },
+  {
+    "id": "swisscom_0844",
+    "category": "pricing",
+    "question": "Are telecom prices regulated in some markets?",
+    "answer": "Yes, telecom prices may be regulated in some markets.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "regulation"
+    ]
+  },
+  {
+    "id": "swisscom_0845",
+    "category": "pricing",
+    "question": "Does Swisscom follow regulatory guidelines for pricing?",
+    "answer": "Yes, Swisscom follows regulatory guidelines for pricing.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "regulation"
+    ]
+  },
+  {
+    "id": "swisscom_0846",
+    "category": "pricing",
+    "question": "Do price increases reflect investment in network quality?",
+    "answer": "Yes, price increases can reflect investment in network quality.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "investment"
+    ]
+  },
+  {
+    "id": "swisscom_0847",
+    "category": "pricing",
+    "question": "Does Swisscom invest in improving service quality?",
+    "answer": "Yes, Swisscom invests in improving service quality.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "quality"
+    ]
+  },
+  {
+    "id": "swisscom_0848",
+    "category": "pricing",
+    "question": "Can better service justify higher prices?",
+    "answer": "Yes, better service can justify higher prices.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "value"
+    ]
+  },
+  {
+    "id": "swisscom_0849",
+    "category": "pricing",
+    "question": "Does Swisscom position itself as a high-quality provider?",
+    "answer": "Yes, Swisscom positions itself as a high-quality provider.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "market"
+    ]
+  },
+  {
+    "id": "swisscom_0850",
+    "category": "pricing",
+    "question": "Is pricing linked to perceived value?",
+    "answer": "Yes, pricing is linked to perceived value.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "value"
+    ]
+  },
+  {
+    "id": "swisscom_0851",
+    "category": "pricing",
+    "question": "Do customers evaluate price versus quality?",
+    "answer": "Yes, customers evaluate price versus quality.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "customers"
+    ]
+  },
+  {
+    "id": "swisscom_0852",
+    "category": "pricing",
+    "question": "Does Swisscom aim to maintain premium pricing?",
+    "answer": "Yes, Swisscom aims to maintain premium pricing.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "strategy"
+    ]
+  },
+  {
+    "id": "swisscom_0853",
+    "category": "pricing",
+    "question": "Is Swisscom pricing strategy long-term focused?",
+    "answer": "Yes, Swisscom’s pricing strategy is long-term focused.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "strategy"
+    ]
+  },
+  {
+    "id": "swisscom_0854",
+    "category": "pricing",
+    "question": "Do pricing strategies impact revenue growth?",
+    "answer": "Yes, pricing strategies impact revenue growth.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "business"
+    ]
+  },
+  {
+    "id": "swisscom_0855",
+    "category": "pricing",
+    "question": "Is pricing a key factor in telecom business success?",
+    "answer": "Yes, pricing is a key factor in telecom business success.",
+    "language": "en",
+    "tags": [
+      "pricing",
+      "business"
+    ]
   }
 ]
