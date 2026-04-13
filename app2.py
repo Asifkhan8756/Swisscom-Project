@@ -24,8 +24,8 @@ from transformers import AutoTokenizer, AutoModel
 # =========================================
 EMBEDDING_MODEL      = "sentence-transformers/all-MiniLM-L6-v2"
 SIMILARITY_THRESHOLD = 0.75
-FAQ_PATH             = "data.json"
-INFO_PATH            = "com_data.json"
+FAQ_PATH             = "data/qna_data.json"
+INFO_PATH            = "data/com_data.json"
 TOP_K                = 3
 BATCH_SIZE           = 64
 EMBEDDING_CACHE_FILE = "embeddings_cache.pkl"
