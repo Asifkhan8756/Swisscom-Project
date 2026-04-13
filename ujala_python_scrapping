@@ -1,0 +1,84 @@
+import json
+import time
+from datetime import datetime
+from playwright.sync_api import sync_playwright
+
+#  specific URLs for Section 2 (Core Business Activities) and Section 6 (Network and Infrastucture)
+urls = [
+    "https://community.swisscom.ch/t/business",
+    "https://www.swisscom.ch/en/business/sme/internet-fixednetwork-television/internet.html",
+    "https://www.swisscom.ch/en/business/enterprise/offer/cloud.html",
+    "https://community.swisscom.ch/t/apps-services",
+    "https://community.swisscom.ch/t/internet",
+    "https://community.swisscom.ch/t/insurance",
+    "https://www.swisscom.ch/en/about/investors.html",
+    "https://www.swisscom.ch/en/about/company/purpose-vision-values-and-goals.html",
+    "https://en.wikipedia.org/wiki/Swisscom#Business_figures",
+    "https://www.swisscom.ch/en/business/enterprise/offer/platforms-applications/core-business-applications-service.html?srsltid=AfmBOopVTkGHgKZeA61UVkwi9nY_5WNnyYMrIf2PWKY7q8mAOUvw-lkU",
+    "https://prospeo.io/c/swisscom-business"
+    
+    "https://community.swisscom.ch/knowledgebase/t/internet",
+    "https://community.swisscom.ch/knowledgebase/t/apps-services",
+    "https://www.swisscom.ch/en/residential/help/internet/glasfaser-ausbau.html",
+    "https://www.swisscom.ch/en/residential/help/device/internet.html",
+    "https://www.swisscom.ch/en/residential/help/downloads.html#tabs-ceed665e3b%5Bselected%5D=tab_1647593473144&acc-54Q1KQ%5Bselected%5D%5B%5D=0&acc-_2uU9A%5Bselected%5D%5B%5D=3",
+    "https://www.swisscom.ch/en/residential/help/downloads.html#tabs-ceed665e3b%5Bselected%5D=tab_1647593540992&acc-54Q1KQ%5Bselected%5D%5B%5D=0&acc-_2uU9A%5Bselected%5D%5B%5D=3",
+    "https://www.swisscom.ch/en/residential/help/network-and-service-status.html",
+    "https://www.swisscom.ch/en/about/network/the-best-network-in-switzerland.html",
+    "https://www.swisscom.ch/en/about/network/5g.html",
+    "https://www.swisscom.ch/en/about/network.html",
+    "https://www.swisscom.ch/en/about/network/fibre-optics-network-expansion-map.html",
+    "https://en.wikipedia.org/wiki/Swisscom#IT,_network_&_infrastructure",
+    "https://www.netify.ai/resources/telco/swisscom",
+    "https://trustservices.swisscom.com/en/support/help-center",
+    "https://www.cisco.com/site/us/en/about/case-studies-customer-stories/swisscom.html",
+
+    ]
+
+def scrape_swisscom_sections(urls):
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        )
+        page = context.new_page()
+
+        # Abort images/css to make it faster
+        page.route("**/*.{png,jpg,jpeg,svg,css,woff,woff2}", lambda route: route.abort())
+
+        results = []
+
+        for url in urls:
+            print(f"Scraping: {url}")
+            try:
+                page.goto(url, wait_until="domcontentloaded", timeout=60000)
+                time.sleep(2)
+
+                # Get the whole page text
+                raw_text = page.evaluate("() => document.body.innerText")
+
+                # Cleaning the text just like Muhammad's script
+                lines = [line.strip() for line in raw_text.splitlines() if line.strip()]
+                clean_text = "\n".join(lines)
+
+                results.append({
+                    "url": url,
+                    "content": clean_text
+                })
+                print(f"Done. Collected {len(clean_text)} characters.")
+
+            except Exception as e:
+                print(f"Error scraping {url}: {e}")
+
+        browser.close()
+        return results
+
+# Execute and Save
+scraped_data = scrape_swisscom_sections(urls)
+timestamp = datetime.now().strftime("%Y%m%d%H%M%S")
+filename = f"ujala_data_{timestamp}.json"
+
+with open(filename, "w", encoding="utf-8") as f:
+    json.dump(scraped_data, f, indent=4, ensure_ascii=False)
+
+print(f"All data saved to {filename}")
