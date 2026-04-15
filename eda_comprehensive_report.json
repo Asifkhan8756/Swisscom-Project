@@ -1,0 +1,90 @@
+{
+  "data_quality": {
+    "missing_data": {
+      "id": 0,
+      "category": 0,
+      "question": 0,
+      "answer": 0,
+      "language": 0
+    },
+    "duplicates": {
+      "exact_duplicates": 0,
+      "duplicate_questions": 317,
+      "duplicate_answers": 280
+    },
+    "empty_strings": {
+      "empty_questions": 0,
+      "empty_answers": 0
+    }
+  },
+  "basic_stats": {
+    "total_samples": 337,
+    "categories": 3,
+    "unique_questions": 20,
+    "unique_answers": 57,
+    "answer_length_stats": {
+      "min": 40,
+      "max": 368,
+      "mean": 136.89910979228486,
+      "std": 95.07178631316759
+    },
+    "word_count_stats": {
+      "min": 5,
+      "max": 60,
+      "mean": 20.816023738872403,
+      "std": 14.711571558257141
+    }
+  },
+  "category_distribution": {
+    "products": 199,
+    "company_overview": 134,
+    "summary": 4
+  },
+  "top_words": {
+    "swisscom": 179,
+    "internet": 135,
+    "business": 70,
+    "digital": 68,
+    "switzerland": 66,
+    "subscription": 60,
+    "most": 42,
+    "subscriptions": 40,
+    "market": 39,
+    "company": 38,
+    "best": 38,
+    "services": 37,
+    "offers": 35,
+    "customers": 35,
+    "fastweb": 32
+  },
+  "complexity_distribution": {
+    "Simple": 201,
+    "Moderate": 84,
+    "Complex": 52
+  },
+  "sample_questions": [
+    "What is Swisscom?",
+    "Tell me about Swisscom.",
+    "Give an overview of Swisscom.",
+    "What does Swisscom do?",
+    "Describe Swisscom as a company.",
+    "What kind of company is Swisscom?",
+    "Can you explain Swisscom's business?",
+    "How do I get help from Swisscom?",
+    "What is Swisscom customer support like?",
+    "Is Swisscom a good investment?"
+  ],
+  "sample_answers": [
+    "Swisscom is the leading ICT company in Switzerland and, with Fastweb + Vodafone, the strong #2 in the Italian market. The company offers mobile, Internet and TV, as well as comprehensive IT and digital services to private and business customers. Swisscom is the most sustainable telecommunications company in the world and is 51% owned by the Swiss Confederation.",
+    "Revenue, EBITDAaL, investments and employees: Discover the key figures on Swisscom's market performance.",
+    "With the best network and a variety of secure, reliable and innovative products and services, Swisscom offers its private and business customers comprehensive support and enables them to optimise their digital life or their digital business.",
+    "The Swisscom Group\u2019s main market is Switzerland. With Fastweb + Vodafone, Swisscom is also a leading provider and a strong No. 2 on the Italian telecommunications market.",
+    "Swisscom is the market leader in the Swiss mobile, Internet and digital TV markets. We are also one of the leading providers of IT solutions in the Swiss corporate business segment. With Fastweb + Vodafone, we are the strong number two in Italy."
+  ],
+  "readiness_score": {
+    "data_quality": "Excellent",
+    "size_adequacy": "Good",
+    "question_variety": "Needs Improvement",
+    "answer_quality": "Excellent"
+  }
+}
