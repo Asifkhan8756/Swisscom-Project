@@ -10,15 +10,7 @@ The training data is a Swisscom Q&A dataset stored as JSON records with fields s
 
 ---
 
-## Folder name
-
-You can rename your folder to:
-
-```bash
-swisscom_finetune_chat
-```
-
-Example final structure:
+## Final structure:
 
 ```text
 swisscom_finetune_chat/
