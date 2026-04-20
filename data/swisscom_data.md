@@ -100,49 +100,102 @@ Swisscom’s official 2025 five-year summary reports:
 - **Earnings per share:** CHF **24.54**
 - **Dividend per share:** CHF **26.00**
 
-Swisscom’s 2025 results release says the reported year-on-year change was:
+Swisscom’s 2025 results release reports the following year-on-year changes:
 
 - **+36.6% revenue**
 - **+22.6% EBITDAaL**
 - **+9.6% operating free cash flow**
 - **-17.6% net income**
 
+---
+
 ### Switzerland segment (2025)
 
 - **Revenue:** CHF **7,868 million**
 - **EBITDAaL:** CHF **3,362 million**
-- **Capex:** CHF **1,692 million**
+- **Capital expenditure:** CHF **1,692 million**
 - **Operating free cash flow:** CHF **1,670 million**
+
+Operational figures:
+
 - **Mobile postpaid lines:** **5.645 million**
 - **Retail broadband lines:** **1.938 million**
 - **TV lines:** **1.462 million**
+
+Revenue breakdown:
+
 - **Swiss telecom services revenue:** CHF **5,148 million**
 - **IT services revenue for business customers:** CHF **1,215 million**
+
+---
 
 ### Italy segment (2025)
 
 - **Revenue:** EUR **7,291 million**
 - **EBITDAaL:** EUR **1,687 million**
+
+Operational figures:
+
 - **Mobile access lines:** **20.054 million**
 - **Retail broadband lines:** **5.732 million**
 - **Wholesale broadband lines:** **1.126 million**
-- Swisscom also says it realized **EUR 95 million** of first synergy effects in 2025 from the Vodafone Italia integration.
+
+Additional information:
+
+- Swisscom realized **EUR 95 million** in first synergy effects from Vodafone Italia integration.
+
+---
 
 ### 2026 outlook
 
-Swisscom’s official 2026 guidance:
+Swisscom’s official guidance for 2026:
 
 - **Revenue:** CHF **14.7–14.9 billion**
 - **EBITDAaL:** CHF **5.0–5.1 billion**
-- **Capex:** CHF **3.0–3.1 billion**
+- **Capital expenditure:** CHF **3.0–3.1 billion**
 - **Operating free cash flow:** around CHF **2.0 billion**
-- Planned proposed dividend for FY2026: **CHF 27 per share**
+- Planned dividend: **CHF 27 per share**
+
+---
+
+### Financial interpretation and key insights
+
+- Swisscom operates at a **large scale**, with revenue exceeding CHF 15 billion.
+- The company maintains a **strong EBITDAaL margin (around 33%)**, indicating solid operational profitability.
+- Net income is significantly lower than revenue due to **operating costs, depreciation, and taxes**.
+- Capital expenditure reflects **heavy investment in telecom infrastructure**, which is typical for the industry.
+- Swisscom generates **stable and positive free cash flow**, supporting both dividends and long-term investments.
+- The Switzerland segment contributes the **major share of profitability**.
+- The Italy segment provides **scale and growth potential**, but operates with lower margins.
+- Revenue growth in 2025 was strong, while **net income declined**, indicating cost pressures or integration effects.
+- Swisscom follows a **high dividend payout strategy**, with dividends slightly exceeding earnings per share.
+
+---
+
+### Financial structure and ratios
+
+- **EBITDAaL margin:** approximately **33% of revenue**
+- **Net profit margin:** approximately **8–9%**
+- **Capital expenditure:** approximately **20% of revenue**
+- **Free cash flow margin:** approximately **9–10%**
+
+---
+
+### Financial characteristics
+
+- Swisscom operates in a **capital-intensive industry** requiring continuous infrastructure investment.
+- A large portion of revenue is **recurring**, driven by subscription-based services.
+- The company balances **network investment and shareholder returns**.
+- Financial performance is influenced by **competition, regulation, and infrastructure costs**.
+
+---
 
 ### Sources
+
 - Swisscom Five-Year Summary: https://www.swisscom.ch/en/about/investors/key-figures/five-year-summary.html
 - Swisscom Results 2025 release: https://www.swisscom.ch/en/about/news/2026/02/12-results-2025.html
 - Swisscom Shares / dividend history: https://www.swisscom.ch/en/about/investors/shares.html
-
+- Reuters company financials: https://www.reuters.com/markets/companies/SCMN.S/
 ---
 
 ## 6) Network and infrastructure
@@ -284,15 +337,56 @@ Swisscom’s TV offer is **blue TV**.
 
 ---
 
-## 11) Price changes and commercial notes
+## 11) Price changes and commercial strategy
 
-- Swisscom announced **price adjustments from 1 April 2026** for some residential subscriptions:
+### Official price changes (2026)
+
+- Swisscom announced **price adjustments effective from 1 April 2026**.
+- Changes include:
   - **+CHF 1.90/month** for many Internet and mobile subscriptions
   - **+CHF 0.90/month** for many TV and fixed-network telephony subscriptions
+- These are **recurring monthly increases**, not one-time fees.
 
-### Source
+### Pricing structure
+
+- Swisscom uses a **subscription-based pricing model**.
+- Pricing varies depending on:
+  - service type (mobile, internet, TV)
+  - speed, data allowance, and features
+  - bundled services
+- Higher-tier plans provide **more features and higher performance**.
+
+### Discounts and offers
+
+- **Combi Discount** applies when customers bundle multiple services.
+- **“We are Family!” discount** provides **50% off additional mobile subscriptions**.
+- Swisscom may cover **switching costs up to CHF 500** in selected cases.
+- Promotions can **reduce the effective monthly cost**.
+
+### Business and market perspective
+
+- Price increases are influenced by:
+  - inflation
+  - rising operational costs
+  - infrastructure investment needs
+- Swisscom is positioned as a **premium provider**.
+- Pricing reflects **quality, reliability, and network coverage**.
+- Pricing plays a key role in **competition and customer retention**.
+
+### Customer impact
+
+- Customers may experience **small increases in monthly bills**.
+- Price changes affect **multiple subscription categories**.
+- Customers can:
+  - switch plans
+  - use bundles
+  - apply discounts to reduce costs
+
+### Additional sources
+
 - Swisscom price adjustment notice: https://www.swisscom.ch/en/about/news/2026/01/27-preisanpassungen.html
-
+- Mobile pricing: https://www.swisscom.ch/en/residential/mobile-subscription.html
+- Internet pricing: https://www.swisscom.ch/en/residential/internet-subscription.html
 ---
 
 ## 12) Brands, subsidiaries, and related entities
