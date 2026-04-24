@@ -1,0 +1,186 @@
+[
+  {
+    "id": "swisscom_info_001",
+    "type": "company_info",
+    "title": "Swisscom Overview – Residential Services",
+    "content": "Swisscom is Switzerland's leading telecommunications company, offering a full range of residential services including mobile, internet, TV, and landline subscriptions. All products are marketed under the 'blue' brand (e.g., blue Internet, blue TV, blue Mobile). Swisscom operates Switzerland's best and largest fibre-optic and mobile network, consistently winning independent network and service tests. Residential customers can manage all services via the My Swisscom app, which is available 24/7. Customer support is reachable via phone on 0800 555 155 (Monday–Saturday, 8:00–20:00) or via online chat and community forums.",
+    "source": "https://www.swisscom.ch/en/residential.html",
+    "tags": ["residential", "overview", "blue", "network", "customer support"]
+  },
+  {
+    "id": "swisscom_info_002",
+    "type": "product",
+    "title": "blue Internet Subscriptions – Overview",
+    "content": "Swisscom offers three home Internet subscriptions under the 'blue Internet' brand, all starting from CHF 59.90/month. The plans differ only in speed: blue Internet S (100 Mbit/s upload & download), blue Internet M (1 Gbit/s upload & download), and blue Internet L (10 Gbit/s upload & download). All plans include a free Wi-Fi 7 router, Internet Guard surf protection, 10 GB myCloud storage, Bluewin email, Swisscom Public WLAN access, and a climate contribution that offsets CO2 from data usage. Online orders receive free activation (worth CHF 99.90). Swisscom also manages the subscription switch from other providers.",
+    "source": "https://www.swisscom.ch/en/residential/internet-subscription.html",
+    "tags": ["internet", "blue Internet", "subscription", "Wi-Fi 7", "fibre optic", "pricing"]
+  },
+  {
+    "id": "swisscom_info_003",
+    "type": "product",
+    "title": "blue TV Subscription – Overview",
+    "content": "Swisscom's blue TV subscription is Switzerland's most popular TV service, offering over 330 live channels, streaming integrations (Netflix, Disney+, HBO Max, Paramount+, Sky, Canal+), and a video-on-demand library of over 10,000 films and series. A free TV-Box 5 is included. Sports fans benefit from blue Sport with around 2,500 live events per year, covering Champions League, Super League, LALIGA, and more. The blue TV app allows watching on the go on any device. Online exclusive: free activation worth CHF 99.90. Current promotions include a free PS5 or Nintendo Switch 2 with select new subscriptions.",
+    "source": "https://www.swisscom.ch/en/residential/tv-subscription.html",
+    "tags": ["TV", "blue TV", "streaming", "Netflix", "Disney+", "sports", "subscription"]
+  },
+  {
+    "id": "swisscom_info_004",
+    "type": "product",
+    "title": "Residential Product Portfolio – Full Range",
+    "content": "Swisscom's residential product range covers: Mobile subscriptions (blue Mobile, including children's and prepaid options), Internet subscriptions (blue Internet S/M/L), TV subscriptions (blue TV), Combo subscriptions (Internet + TV), Fixed network/landline subscriptions, and Security subscriptions (Easy Cyber, Internet Guard). In addition, Swisscom offers device sales (smartphones, smartwatches, tablets, routers, TV boxes, smart home products, accessories), as well as insurance products (household, legal protection, travel, leisure, rental guarantee, bicycle, and Easy Protection).",
+    "source": "https://www.swisscom.ch/en/residential.html",
+    "tags": ["residential", "product portfolio", "mobile", "internet", "TV", "insurance", "devices"]
+  },
+  {
+    "id": "swisscom_info_005",
+    "type": "product",
+    "title": "Combo Subscription – Internet and TV Bundle",
+    "content": "Swisscom offers combined Internet and TV subscriptions (Combo/bundle) starting at CHF 59.90/month for 1 year (promotional pricing). Bundling Internet and TV provides savings versus purchasing individually. The combo includes all benefits of the individual blue Internet and blue TV subscriptions: Wi-Fi 7 router, TV-Box 5, Internet Guard, myCloud storage, streaming integrations, and climate contribution. Online exclusives include free activation worth CHF 99.90. Current limited offers include a free PS5 with EA Sports FC 26 or a Nintendo Switch 2 when ordering blue Internet M or L with a TV subscription.",
+    "source": "https://www.swisscom.ch/en/residential/combi-subscription.html",
+    "tags": ["combo", "bundle", "internet", "TV", "blue Internet", "blue TV", "promotion"]
+  },
+  {
+    "id": "swisscom_info_006",
+    "type": "sustainability",
+    "title": "Swisscom Sustainability Strategy 2030 – Overview",
+    "content": "Swisscom's Group Sustainability Strategy 2030 is guided by the 17 UN Sustainable Development Goals (SDGs) and covers three ESG pillars: Environment (Net-Zero by 2035, circular economy, renewable energy), Social (digital inclusion, media literacy, diversity, child protection, health & safety), and Governance (ethics, data protection, AI governance, fair supply chains, anti-corruption). The strategy applies across the entire Swisscom Group, including its Italian operations through Fastweb+Vodafone. Swisscom achieves top scores in independent ESG ratings and publishes annual Sustainability Statements.",
+    "source": "https://www.swisscom.ch/en/about/sustainability.html",
+    "tags": ["sustainability", "ESG", "SDGs", "strategy 2030", "environment", "social", "governance"]
+  },
+  {
+    "id": "swisscom_info_007",
+    "type": "sustainability",
+    "title": "Swisscom Climate & Environmental Commitment",
+    "content": "Swisscom is committed to achieving Net-Zero emissions across its entire value chain by 2035, aligned with the Science Based Targets initiative (SBTi) and the Paris Agreement's 1.5°C pathway. Key emissions breakdown: Scope 1 (direct, ~2.6%) from fossil fuel use in vehicles and heating; Scope 2 (indirect from purchased energy) = 0%, as Swisscom has used 100% certified CO2-free renewable electricity since 2010 in Switzerland and since 2015 in Italy; Scope 3 (~97.4%) primarily from purchased goods. Swisscom aims to reduce Scope 3 emissions by 90% vs. 2018 baseline by 2035. The company has already reduced Switzerland's Scope 1 and 2 emissions by more than 91% since 1990. In 2025, Swisscom purchased 1,200 electric vehicles, halving fleet emissions.",
+    "source": "https://www.swisscom.ch/en/about/sustainability/environment.html",
+    "tags": ["climate", "Net-Zero", "emissions", "Scope 1", "Scope 2", "Scope 3", "SBTi", "renewable energy", "electric vehicles"]
+  },
+  {
+    "id": "swisscom_info_008",
+    "type": "sustainability",
+    "title": "Swisscom Renewable Energy Usage",
+    "content": "Electricity accounts for over 90% of Swisscom's total energy consumption. Swisscom has been sourcing 100% certified CO2-free electricity from renewable sources in Switzerland since 2010, and in Italy since 2015. The company's Scope 2 greenhouse gas emissions (from purchased energy) have therefore been reduced to zero. All Swisscom Internet and mobile subscriptions include a climate contribution which offsets the CO2 emissions associated with each customer's data usage through investment in certified international climate protection projects.",
+    "source": "https://www.swisscom.ch/en/about/sustainability/environment.html",
+    "tags": ["renewable energy", "electricity", "climate contribution", "CO2-free", "Scope 2", "sustainability"]
+  },
+  {
+    "id": "swisscom_info_009",
+    "type": "sustainability",
+    "title": "Swisscom Circular Economy & Device Reuse",
+    "content": "Swisscom actively promotes the circular economy through device reuse and recycling initiatives. In Switzerland, 95% of electrical devices are recycled via Swico Recycling, a voluntary cooperative take-back system. Swisscom's device reuse programme allows customers to return or recycle old smartphones and devices. The company also sells refurbished devices and offers trade-in options. Swisscom's TV-Box 5 is described as the company's smallest, most versatile and most sustainable TV-Box to date. These efforts reduce demand for raw materials and lower Scope 3 emissions from purchased goods.",
+    "source": "https://www.swisscom.ch/en/about/sustainability/sustainable-products-and-services.html",
+    "tags": ["circular economy", "recycling", "device reuse", "Swico", "sustainability", "TV-Box"]
+  },
+  {
+    "id": "swisscom_info_010",
+    "type": "sustainability",
+    "title": "Swisscom ESG Governance & Corporate Responsibility Framework",
+    "content": "Swisscom's Corporate Responsibility (CR) governance, revised in 2022, integrates ESG standards into all company decisions. The ESG framework is structured across three pillars: Environment (environmental policy, water use, renewable energy sourcing, circular economy, biodiversity), Social (human rights, diversity and inclusion, child protection, digital responsibility, data governance, AI ethics, accessibility, radiation), and Governance (strategic objectives, code of conduct, anti-corruption, anti-money laundering, whistleblowing, risk management, compliance, ISO/IEC management, safety, sustainable procurement, fiscal policy). Swisscom was the first Swiss telecom to receive ISO 27001 security certification. ESG performance is independently rated and publicly reported.",
+    "source": "https://www.swisscom.ch/en/about/sustainability/ethics-corporate-responsibility-governance.html",
+    "tags": ["ESG", "governance", "corporate responsibility", "ISO 27001", "compliance", "anti-corruption", "data protection"]
+  },
+  {
+    "id": "swisscom_info_011",
+    "type": "sustainability",
+    "title": "Swisscom AI Governance & Data Ethics",
+    "content": "Swisscom assesses all AI systems through a risk-based AI governance process covering compliance, security, transparency, quality, and fairness. The Data Ethics Board reviews high-risk AI use cases against Swisscom's ethical guidelines, ensuring adherence to the AI fairness principle. Swisscom has published a white paper on AI Regulation and Governance and defined principles for responsible AI development. The company also applies a data governance framework promoting a data culture with appropriate processes, and adheres to internationally recognised data protection standards.",
+    "source": "https://www.swisscom.ch/en/about/sustainability/ethics-corporate-responsibility-governance.html",
+    "tags": ["AI", "data ethics", "AI governance", "Data Ethics Board", "fairness", "data protection", "transparency"]
+  },
+  {
+    "id": "swisscom_info_012",
+    "type": "sustainability",
+    "title": "Swisscom Cybersecurity & Data Protection",
+    "content": "Swisscom employs over 200 experts dedicated to information security, data protection, and network availability. The company is certified to the ISO 27001 information security standard – the first Swiss telecom to achieve this – and maintains an in-house Computer Security Incident Response Team (CSIRT). Swisscom's Internet Guard feature automatically blocks dangerous websites for all Internet customers without the need to install additional software. Swisscom's management system for data protection and confidentiality is based on internationally recognised standards, and the company engages in public debate on data privacy developments.",
+    "source": "https://www.swisscom.ch/en/about/sustainability/action.html",
+    "tags": ["cybersecurity", "data protection", "ISO 27001", "CSIRT", "Internet Guard", "information security"]
+  },
+  {
+    "id": "swisscom_info_013",
+    "type": "sustainability",
+    "title": "Swisscom Fair Supply Chains & Supplier Code of Conduct",
+    "content": "With annual purchases exceeding CHF 3 billion, Swisscom holds significant responsibility for sustainable and fair supply chains. The ESG Supplier Code of Conduct defines binding standards for Swisscom and its suppliers covering environmental, social, and governance expectations. As a member of the Joint Alliance for Corporate Social Responsibility (JAC) – a coalition of 30+ global telecom providers – Swisscom conducts independent audits of supplier factories worldwide. In 2025, JAC conducted 151 audits across 31 countries, covering 230,000 employees, with 890 corrective action plans raised.",
+    "source": "https://www.swisscom.ch/en/about/sustainability/action.html",
+    "tags": ["supply chain", "ESG", "supplier code of conduct", "JAC", "human rights", "audits", "fair procurement"]
+  },
+  {
+    "id": "swisscom_info_014",
+    "type": "sustainability",
+    "title": "Swisscom Digital Inclusion & Media Literacy",
+    "content": "Swisscom is committed to making digital skills accessible to all. The Swisscom Campus provides free tips, tutorials, instructions, and media courses for children, adults, and seniors, covering topics from first smartphones to online safety. Swisscom was the first signatory of the Industry Initiative for Improved Youth Media Protection in Switzerland. The company offers the 'blue Kids' subscription for children, designed with child safety standards. Swisscom also supports cultural, sporting, and business communities through sponsorship, enabling unique shared experiences across Switzerland.",
+    "source": "https://www.swisscom.ch/en/about/sustainability/sustainable-products-and-services.html",
+    "tags": ["digital inclusion", "media literacy", "Swisscom Campus", "youth protection", "blue Kids", "education", "community"]
+  },
+  {
+    "id": "swisscom_info_015",
+    "type": "sustainability",
+    "title": "Swisscom Climate Contribution with Every Subscription",
+    "content": "Every Swisscom Internet and mobile subscription includes a climate contribution. Swisscom offsets the CO2 emissions associated with each customer's data usage by investing in certified international climate protection projects. This means customers are contributing to climate action simply by using their Swisscom subscription, at no additional cost. The initiative is part of Swisscom's broader commitment to reaching Net-Zero by 2035 and supporting customers in reducing their own environmental footprint.",
+    "source": "https://www.swisscom.ch/en/about/sustainability/sustainable-products-and-services.html",
+    "tags": ["climate contribution", "CO2 offset", "subscription", "Net-Zero", "sustainability", "residential"]
+  },
+  {
+    "id": "swisscom_info_016",
+    "type": "product",
+    "title": "Swisscom Network – Best in Switzerland",
+    "content": "Swisscom operates Switzerland's largest and fastest fibre-optic network, supporting upload and download speeds of up to 10 Gbit/s. The mobile network has won multiple independent tests for coverage and quality, including Connect and Chip awards. The network supports 5G coverage across Switzerland and continues to expand its fibre-optic footprint nationwide. Swisscom Public WLAN is available in many locations across Switzerland, included free with all Internet subscriptions. Customers can check real-time network and service status at swisscom.ch/en/residential/help/network-and-service-status.html.",
+    "source": "https://www.swisscom.ch/en/residential.html",
+    "tags": ["network", "5G", "fibre optic", "coverage", "speed", "WLAN", "service status"]
+  },
+  {
+    "id": "swisscom_info_017",
+    "type": "product",
+    "title": "Internet Guard – Built-in Surf Protection",
+    "content": "Internet Guard is a security feature included free with all Swisscom Internet subscriptions. It automatically blocks access to dangerous websites (phishing, malware, and other threats) without requiring customers to install any additional software. Parents can use parental controls to protect children from inappropriate online content. Internet Guard works on all devices connected to the Swisscom home network. For additional protection, Swisscom offers extra security subscriptions and Easy Cyber packages.",
+    "source": "https://www.swisscom.ch/en/residential/internet-subscription.html",
+    "tags": ["Internet Guard", "security", "parental controls", "surf protection", "internet", "safety"]
+  },
+  {
+    "id": "swisscom_info_018",
+    "type": "product",
+    "title": "myCloud – Free Cloud Storage with Internet Subscription",
+    "content": "Every Swisscom Internet subscription includes 10 GB of free myCloud storage for photos, videos, and files. myCloud is accessible from any device – smartphones, tablets, and computers. Customers can automatically back up photos from their mobile devices to myCloud. Additional storage capacity can be purchased if needed. myCloud is integrated with the My Swisscom app for easy access and management.",
+    "source": "https://www.swisscom.ch/en/residential/internet-subscription.html",
+    "tags": ["myCloud", "cloud storage", "photos", "backup", "internet subscription", "free storage"]
+  },
+  {
+    "id": "swisscom_info_019",
+    "type": "product",
+    "title": "My Swisscom App – Service & Account Management",
+    "content": "The My Swisscom app is an award-winning service app that gives customers full control over their subscriptions, bills, and services. It allows users to view and pay invoices, manage data usage, check network status, contact support via chat, and configure settings for Internet, TV, and mobile subscriptions. The app is available on iOS and Android and has been rated a Connect Test Winner for service apps. It can be downloaded via the App Store or Google Play. All residential customers are encouraged to use it for 24/7 self-service access.",
+    "source": "https://www.swisscom.ch/en/residential.html",
+    "tags": ["My Swisscom app", "account management", "invoices", "self-service", "iOS", "Android", "customer support"]
+  },
+  {
+    "id": "swisscom_info_020",
+    "type": "product",
+    "title": "Swisscom Prepaid Mobile – Flexible Option with No Contract",
+    "content": "Swisscom offers prepaid mobile options for customers who prefer flexibility without a long-term contract. Prepaid SIM cards can be used on Swisscom's best-in-class Swiss network with no monthly commitment. Customers can top up credit as needed and choose from available data and call options. Prepaid is ideal for occasional users, travellers, and younger customers. It is available online and at Swisscom shops across Switzerland.",
+    "source": "https://www.swisscom.ch/en/residential/mobile-subscription/prepaid.html",
+    "tags": ["prepaid", "mobile", "no contract", "SIM card", "flexible", "residential"]
+  },
+  {
+    "id": "swisscom_info_021",
+    "type": "product",
+    "title": "Swisscom Residential Insurances",
+    "content": "Beyond telecommunications, Swisscom provides a range of insurance products for residential customers. These include: Household insurance, Legal protection insurance, Travel insurance, Leisure insurance, Rental guarantee insurance, Bicycle insurance, Easy Protection (general device/personal protection), and Easy Cyber (online security). These products can be added to existing Swisscom subscriptions for comprehensive protection.",
+    "source": "https://www.swisscom.ch/en/residential.html",
+    "tags": ["insurance", "household", "legal protection", "travel", "Easy Cyber", "Easy Protection", "residential"]
+  },
+  {
+    "id": "swisscom_info_022",
+    "type": "sustainability",
+    "title": "Swisscom Diversity, Equity & Inclusion Policy",
+    "content": "Swisscom is committed to valuing differences and rejecting discrimination. The company actively promotes diversity across gender, sexual orientation, age, origin, language, and disability. Swisscom's Diversity, Equity & Inclusion (DE&I) strategy is backed by a formal policy protecting personal integrity. Swisscom publishes an annual DE&I report. As an employer, Swisscom aims to be an employer of choice where talent from all backgrounds can thrive. These values are embedded across hiring, career development, and workplace culture.",
+    "source": "https://www.swisscom.ch/en/about/sustainability/ethics-corporate-responsibility-governance.html",
+    "tags": ["diversity", "equity", "inclusion", "DE&I", "HR", "employer", "anti-discrimination"]
+  },
+  {
+    "id": "swisscom_info_023",
+    "type": "sustainability",
+    "title": "Swisscom Net-Zero Transition Plan – Detailed Breakdown",
+    "content": "Swisscom's Net-Zero Transition Plan was updated following the acquisition of Vodafone Italia, expanding the group-level GHG inventory. Key milestones: Scope 1 and 2 emissions in Switzerland already reduced by more than 91% since 1990. Scope 2 is currently 0% (100% renewable electricity). Scope 3 represents approximately 97.4% of total emissions (mainly from purchased goods and supply chain). The plan accounts for rising data centre energy consumption due to AI and IoT growth, as well as expected decarbonisation of electricity grids in Switzerland and Italy. Fleet electrification, circular economy programmes, and supplier engagement are the main reduction levers. The GHG inventory is audited per the GHG Protocol and ISO 14064 standard.",
+    "source": "https://www.swisscom.ch/en/about/sustainability/environment.html",
+    "tags": ["Net-Zero", "transition plan", "Scope 3", "GHG", "decarbonisation", "fleet", "supplier", "ISO 14064"]
+  }
+]
