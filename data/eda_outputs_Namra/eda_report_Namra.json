@@ -1,0 +1,106 @@
+{
+  "data_quality": {
+    "missing_data": {
+      "id": 0,
+      "category": 0,
+      "question": 0,
+      "answer": 0,
+      "language": 0,
+      "tags": 0,
+      "source_url": 0,
+      "answer_length": 0,
+      "question_length": 0,
+      "word_count": 0,
+      "sentence_count": 0,
+      "complexity": 0
+    },
+    "duplicates": {
+      "duplicate_questions": 6,
+      "duplicate_answers": 166
+    },
+    "empty_strings": {
+      "empty_questions": 0,
+      "empty_answers": 0
+    }
+  },
+  "basic_stats": {
+    "total_samples": 249,
+    "categories": 4,
+    "unique_questions": 243,
+    "unique_answers": 83,
+    "answer_length_stats": {
+      "min": 172,
+      "max": 669,
+      "mean": 370.43373493975906,
+      "median": 352.0,
+      "std": 85.23575362531044
+    },
+    "question_length_stats": {
+      "min": 48,
+      "max": 78,
+      "mean": 62.75100401606426,
+      "median": 63.0,
+      "std": 6.462223429221351
+    },
+    "word_count_stats": {
+      "min": 31,
+      "max": 88,
+      "mean": 57.096385542168676,
+      "median": 55.0,
+      "std": 11.397808000032137
+    },
+    "sentence_count_stats": {
+      "min": 1,
+      "max": 7,
+      "mean": 2.6144578313253013,
+      "median": 2.0,
+      "std": 1.1828545840316267
+    }
+  },
+  "category_distribution": {
+    "pricing": 147,
+    "products": 60,
+    "financial_data": 21,
+    "support": 21
+  },
+  "complexity_distribution": {
+    "Complex": 177,
+    "Moderate": 72
+  },
+  "unique_questions_by_category": {
+    "financial_data": 18,
+    "support": 21,
+    "products": 60,
+    "pricing": 144
+  },
+  "answers_per_question_stats": {
+    "min": 1,
+    "max": 2,
+    "mean": 1.0246913580246915,
+    "median": 1.0
+  },
+  "readiness_score": {
+    "data_quality": 100,
+    "size_adequacy": 80,
+    "question_variety": 100,
+    "answer_quality": 90,
+    "verdict": "READY FOR RAG CHATBOT DEVELOPMENT!"
+  },
+  "top_words": {
+    "data": 270,
+    "security": 144,
+    "swisscom": 138,
+    "business": 96,
+    "mobile": 84,
+    "beem": 75,
+    "network": 75,
+    "conditions": 75,
+    "user": 75,
+    "devices": 75,
+    "jump": 72,
+    "internet": 69,
+    "access": 69,
+    "protection": 66,
+    "chf": 63
+  }
+}
