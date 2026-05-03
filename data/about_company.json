@@ -1,0 +1,114 @@
+[
+  {
+    "id": "swisscom_overview_001",
+    "category": "company_overview",
+    "question": "What is Swisscom?",
+    "alternative_questions": [
+      "Give an overview of Swisscom",
+      "Tell me about Swisscom",
+      "Describe Swisscom as a company"
+    ],
+    "answer": "Swisscom is the leading ICT company in Switzerland, providing mobile, internet, TV, and IT services to private and business customers. It is also active in Italy through Fastweb.",
+    "language": "en",
+    "tags": ["swisscom", "company_overview"],
+    "source_url": "https://www.swisscom.ch/en/about/company.html"
+  },
+  {
+    "id": "swisscom_overview_002",
+    "category": "company_overview",
+    "question": "What does Swisscom do?",
+    "alternative_questions": [
+      "What services does Swisscom provide",
+      "What does Swisscom offer"
+    ],
+    "answer": "Swisscom provides telecommunications and IT services, including mobile networks, broadband internet, digital TV, and enterprise IT solutions.",
+    "language": "en",
+    "tags": ["swisscom", "company_overview"],
+    "source_url": "https://www.swisscom.ch/en/about/company.html"
+  },
+  {
+    "id": "swisscom_overview_003",
+    "category": "company_overview",
+    "question": "Where does Swisscom operate?",
+    "alternative_questions": [
+      "Does Swisscom operate outside Switzerland"
+    ],
+    "answer": "Swisscom primarily operates in Switzerland and also has a presence in Italy through its subsidiary Fastweb.",
+    "language": "en",
+    "tags": ["swisscom", "company_overview"],
+    "source_url": "https://www.swisscom.ch/en/about/company.html"
+  },
+  {
+    "id": "swisscom_overview_004",
+    "category": "company_overview",
+    "question": "How large is Swisscom?",
+    "alternative_questions": [
+      "How many employees does Swisscom have"
+    ],
+    "answer": "Swisscom employs more than 23,000 people and is one of the largest telecommunications providers in Switzerland.",
+    "language": "en",
+    "tags": ["swisscom", "company_overview"],
+    "source_url": "https://www.swisscom.ch/en/about/company.html"
+  },
+  {
+    "id": "swisscom_overview_005",
+    "category": "company_overview",
+    "question": "What are Swisscom's main business areas?",
+    "alternative_questions": [
+      "What sectors does Swisscom operate in"
+    ],
+    "answer": "Swisscom operates in telecommunications, IT services, and digital solutions for private and business customers.",
+    "language": "en",
+    "tags": ["swisscom", "company_overview"],
+    "source_url": "https://www.swisscom.ch/en/about/company.html"
+  },
+  {
+    "id": "swisscom_overview_006",
+    "category": "company_overview",
+    "question": "Is Swisscom a sustainable company?",
+    "alternative_questions": [
+      "What are Swisscom's sustainability goals"
+    ],
+    "answer": "Swisscom is recognized as one of the most sustainable telecommunications companies globally and focuses on environmental responsibility and long-term innovation.",
+    "language": "en",
+    "tags": ["swisscom", "company_overview"],
+    "source_url": "https://www.swisscom.ch/en/about/company.html"
+  },
+  {
+    "id": "swisscom_overview_007",
+    "category": "company_overview",
+    "question": "What network infrastructure does Swisscom have?",
+    "alternative_questions": [
+      "Does Swisscom have 5G",
+      "Does Swisscom have fibre optic network"
+    ],
+    "answer": "Swisscom operates a leading mobile network in Switzerland, offers 5G coverage, and has one of the largest fibre-optic networks for high-speed connectivity.",
+    "language": "en",
+    "tags": ["swisscom", "company_overview"],
+    "source_url": "https://www.swisscom.ch/en/about/company.html"
+  },
+  {
+    "id": "swisscom_overview_008",
+    "category": "company_overview",
+    "question": "Who owns Swisscom?",
+    "alternative_questions": [
+      "Is Swisscom government owned"
+    ],
+    "answer": "Swisscom is majority owned by the Swiss Confederation, which holds 51% of the company.",
+    "language": "en",
+    "tags": ["swisscom", "company_overview"],
+    "source_url": "https://www.swisscom.ch/en/about/company.html"
+  },
+  {
+    "id": "swisscom_overview_009",
+    "category": "company_overview",
+    "question": "What makes Swisscom different from other telecom providers?",
+    "alternative_questions": [
+      "What are Swisscom's strengths"
+    ],
+    "answer": "Swisscom is known for its high network quality, strong focus on sustainability, and reliable infrastructure in Switzerland.",
+    "language": "en",
+    "tags": ["swisscom", "company_overview"],
+    "source_url": "https://www.swisscom.ch/en/about/company.html"
+  }
+]
