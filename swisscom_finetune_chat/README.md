@@ -1,21 +1,42 @@
 # Swisscom Fine-Tune Chat
 
-This project fine-tunes a lightweight local Qwen model on Swisscom question-answer data and lets you compare:
+This project builds a lightweight Swisscom support assistant by fine-tuning a small Qwen model on Swisscom question-answer data and serving the result through both terminal chat scripts and a Streamlit UI.
 
-- a **base local model**
-- a **fine-tuned local model**
-- and, conceptually, a **retrieval / Graph RAG** approach from the project slides
+The current workflow covers:
 
-The training data is a Swisscom Q&A dataset stored as JSON records with fields such as `id`, `category`, `question`, `answer`, `language`, and `tags`. 
+- a **base local model** chat
+- a **LoRA fine-tuned model** chat
+- a **Streamlit interface** for the fine-tuned model
+- and, as a broader project direction, comparison with **retrieval / Graph RAG**
 
 ---
 
-## Final structure:
+## Project overview
+
+The goal of this repository is to explore whether a **small open local language model** can be adapted into a Swisscom support assistant under **low-compute constraints**.
+
+Instead of training a full model from scratch, the project starts from a pretrained Qwen model and fine-tunes it on Swisscom support-style question-answer data.
+
+The main idea is:
+
+1. collect Swisscom domain knowledge in structured form
+2. convert it into supervised chat-format examples
+3. fine-tune a lightweight model with LoRA
+4. test the model locally
+5. expose it through a Streamlit interface
+6. analyze where fine-tuning helps and where it still fails
+
+---
+
+## Current project structure
 
 ```text
 swisscom_finetune_chat/
 ├── qwen_env/
 ├── qwen_swisscom_lora/
+│   └── final/
+├── swisscom-podcast.png
+├── app.py
 ├── chat_finetuned.py
 ├── chat_qwen.py
 ├── convert_data.py
@@ -23,32 +44,35 @@ swisscom_finetune_chat/
 ├── finetune_qwen.py
 ├── test.jsonl
 ├── train.jsonl
+├── swisscom_finetune_chat_colab.ipynb
 └── README.md
 ```
 
 ---
 
-## Project goal
+## Main files
 
-The goal is to train a small local Swisscom support assistant that can answer Swisscom-related questions using a fine-tuned lightweight open model.
+### `data.json`
+Main Swisscom source dataset. Each record includes fields such as:
 
-This fits the broader project goal shown in the slides:
+- `id`
+- `category`
+- `question`
+- `answer`
+- `language`
+- `tags`
 
-- build a lightweight instruction system
-- work under low-compute constraints
-- compare fine-tuning with Graph RAG / structured retrieval   
+This is the original knowledge source used to build the fine-tuning splits.
 
 ---
 
-## What was done
+### `convert_data.py`
+Converts `data.json` into chat-style training files:
 
-### 1. Collected Swisscom support data
+- `train.jsonl`
+- `test.jsonl`
 
-The original dataset contains Swisscom-related support and product questions with answers across domains such as internet and mobile. The uploaded JSON clearly stores question-answer examples plus metadata like category and tags. 
-
-### 2. Converted JSON into fine-tuning format
-
-The source `data.json` was converted into `train.jsonl` and `test.jsonl` using chat-style examples:
+Each output row looks like:
 
 ```json
 {"messages":[
@@ -58,61 +82,182 @@ The source `data.json` was converted into `train.jsonl` and `test.jsonl` using c
 ]}
 ```
 
-### 3. Loaded a local Qwen model
+---
 
-A lightweight Qwen model was downloaded locally and run on a MacBook Air so it could be used offline after the first download.
-
-### 4. Fine-tuned with LoRA
-
-A LoRA-based fine-tuning pipeline was set up using:
-
-- `transformers`
-- `datasets`
-- `trl`
-- `peft`
-- `torch`
-
-### 5. Tested the fine-tuned model
-
-The fine-tuned model was queried interactively and compared qualitatively against expected answers.
+### `train.jsonl`
+Training split in chat format.
 
 ---
 
-## Files in this project
-
-### `data.json`
-Main source dataset with Swisscom Q&A entries. Each item includes:
-
-- `id`
-- `category`
-- `question`
-- `answer`
-- `language`
-- `tags` 
-
-### `convert_data.py`
-Converts `data.json` into:
-
-- `train.jsonl`
-- `test.jsonl`
-
-### `train.jsonl`
-Training split in chat-format.
-
 ### `test.jsonl`
-Evaluation split in chat-format.
+Test split in chat format.
+
+---
 
 ### `chat_qwen.py`
-Chats with the base Qwen model.
+Runs the **base Qwen model** interactively from the terminal.
+
+This is used as the baseline before fine-tuning.
+
+---
 
 ### `finetune_qwen.py`
-Fine-tunes the Qwen model using the Swisscom dataset.
+Fine-tunes the Qwen model using the Swisscom dataset and LoRA.
+
+---
 
 ### `chat_finetuned.py`
-Chats with the fine-tuned model saved in `qwen_swisscom_lora/final`.
+Runs the **fine-tuned model** interactively from the terminal.
 
-### `qwen_swisscom_lora/`
-Stores LoRA training outputs and the saved fine-tuned model artifacts.
+---
+
+### `app.py`
+Streamlit UI for the fine-tuned Swisscom assistant.
+
+This gives the project a simple interactive demo interface with custom styling and branding.
+
+---
+
+### `qwen_swisscom_lora/final/`
+Stores the saved LoRA fine-tuning output used by terminal chat and Streamlit.
+
+---
+
+## Dataset preparation
+
+The dataset was prepared as supervised question-answer examples in chat format.
+
+### Split used
+The project used a **90/10 split**:
+
+- **614 training examples**
+- **69 test examples**
+
+The split was created from a total of **683 examples**.
+
+### Why this format was used
+Raw JSON with question and answer fields is useful for storage, but fine-tuning works better when each row is converted into a full chat-style example with:
+
+- a **system message**
+- a **user question**
+- an **assistant answer**
+
+This helps the model learn not just facts, but also the intended support behavior and answer style.
+
+---
+
+## Model choice
+
+The project uses a **lightweight Qwen model** as the base model for local experimentation.
+
+A small model was chosen because the project target is low-compute feasibility:
+
+- easier to run on a laptop
+- easier to fine-tune than large models
+- faster to test
+- suitable for a student research/demo pipeline
+
+---
+
+## Why LoRA was used instead of full fine-tuning
+
+### Full fine-tuning
+In full fine-tuning, **all parameters of the base model** are updated during training.
+
+If the base model has around **0.8 billion parameters**, then full fine-tuning would try to update that full set of learned weights.
+
+That has major downsides:
+
+- much higher memory usage
+- much longer training time
+- larger storage requirements
+- harder to run on limited local hardware
+- less practical for a lightweight project setup
+
+### LoRA approach
+To avoid that, this project uses **LoRA** (Low-Rank Adaptation), which is a form of **PEFT** (Parameter-Efficient Fine-Tuning).
+
+Instead of updating the full model, LoRA:
+
+- freezes the original pretrained weights
+- adds small trainable adapter layers
+- updates only those adapter parameters during training
+
+This makes fine-tuning much lighter and more practical on limited hardware.
+
+### LoRA config used
+
+```python
+peft_config = LoraConfig(
+    r=8,
+    lora_alpha=16,
+    lora_dropout=0.05,
+    bias="none",
+    task_type="CAUSAL_LM",
+    target_modules=["q_proj", "k_proj", "v_proj", "o_proj"],
+)
+```
+
+### What these settings mean
+
+#### `r=8`
+The LoRA rank.  
+This controls the size of the added adapter matrices.
+
+Smaller rank:
+- lighter training
+- fewer trainable parameters
+
+Larger rank:
+- more adaptation capacity
+- more compute/memory
+
+---
+
+#### `lora_alpha=16`
+Scaling factor for the LoRA updates.
+
+This controls how strongly the LoRA adapters influence the frozen base model.
+
+---
+
+#### `lora_dropout=0.05`
+A small dropout used inside LoRA.
+
+This helps regularization and can reduce overfitting.
+
+---
+
+#### `bias="none"`
+Bias terms are not trained.
+
+Only LoRA adapter weights are updated.
+
+---
+
+#### `task_type="CAUSAL_LM"`
+This tells the library that the task is **causal language modeling**, meaning left-to-right text generation.
+
+That matches chat-style response generation.
+
+---
+
+#### `target_modules=["q_proj", "k_proj", "v_proj", "o_proj"]`
+These are the attention projection layers targeted by LoRA.
+
+They are important because they control how the model focuses on and relates information.
+
+- `q_proj` = query projection
+- `k_proj` = key projection
+- `v_proj` = value projection
+- `o_proj` = output projection
+
+Instead of adapting the entire network, the project adapts these key attention-related layers across the transformer blocks.
+
+### Main LoRA takeaway
+Instead of fine-tuning the full model, the project fine-tuned only small adapter parameters attached to selected attention modules.
+
+That made training much more feasible while still adapting the model toward Swisscom support behavior.
 
 ---
 
@@ -125,117 +270,335 @@ python -m venv qwen_env
 source qwen_env/bin/activate
 ```
 
-Install required packages:
+Install dependencies:
 
 ```bash
 pip install --upgrade pip
-pip install torch transformers accelerate datasets trl peft
+pip install torch transformers accelerate datasets trl peft streamlit
 ```
 
-Notes:
-
-- On macOS, `source qwen_env/bin/activate` is the correct activation command.
-- On MacBook Air, training can be slow due to limited memory.
-- Optional speedup libraries were not installed, so the model falls back to standard PyTorch execution.
+### Notes
+- On macOS, activation is:
+  ```bash
+  source qwen_env/bin/activate
+  ```
+- On lower-resource machines, training can be slow.
+- Optional fast attention libraries were not installed in the local setup, so the model uses standard PyTorch execution.
 
 ---
 
-## Step-by-step usage
+## How the project was run locally
 
-## Step 1: convert the dataset
-
-Run:
-
+### Step 1: convert data
 ```bash
 python convert_data.py
 ```
 
-This creates `train.jsonl` and `test.jsonl` from `data.json`.
+This creates:
+
+- `train.jsonl`
+- `test.jsonl`
+
+from `data.json`.
 
 ---
 
-## Step 2: chat with the base model
-
-Run:
-
+### Step 2: run the base model
 ```bash
 python chat_qwen.py
 ```
 
-This tests the unfine-tuned base Qwen model.
-
-Use this to establish a baseline before fine-tuning.
-
-Example questions:
-
-- `How do I activate my new Swisscom SIM card?`
-- `Does Swisscom support eSIM?`
-- `How do I check fiber availability?`
+This lets you interact with the unfine-tuned base model and establish a baseline.
 
 ---
 
-## Step 3: fine-tune the model
-
-Run:
-
+### Step 3: fine-tune the model
 ```bash
 python finetune_qwen.py
 ```
 
-This trains the model with LoRA on the Swisscom Q&A dataset.
-
-### Fast test setup used during experimentation
-
-For a faster local test, the training script can restrict training to a subset such as:
-
-- 200 training examples
-- 30 test examples
-
-This is useful to verify that the pipeline works before running full training.
+This launches LoRA fine-tuning on the Swisscom training data.
 
 ---
 
-## Step 4: chat with the fine-tuned model
-
-Run:
-
+### Step 4: run the fine-tuned model
 ```bash
 python chat_finetuned.py
 ```
 
-This loads the saved fine-tuned model and lets you ask Swisscom-related questions interactively.
+This loads the fine-tuned model artifacts and lets you chat with the adapted Swisscom assistant.
 
 ---
 
-## Current training script design
+### Step 5: run the Streamlit UI
+```bash
+streamlit run app.py
+```
 
-The fine-tuning script currently uses:
+This opens the Swisscom-styled chat interface in the browser.
 
-- model: `Qwen/Qwen3.5-0.8B`
-- LoRA target modules: `q_proj`, `k_proj`, `v_proj`, `o_proj`
-- 1 epoch for quick testing
-- batch size 1
-- MPS if available, else CPU
+---
 
-A speed-optimized trial setup can include:
+## Current training configuration
 
-- `max_length=256`
-- `eval_steps=100`
-- `save_steps=200`
-- training subset of 200 examples
-- test subset of 30 examples
+The training pipeline was later moved to a notebook-based workflow for easier experimentation, but the fine-tuning logic is still the same.
+
+The current full training configuration uses:
+
+```python
+training_args = SFTConfig(
+    output_dir="./qwen_swisscom_lora",
+    num_train_epochs=4,
+    per_device_train_batch_size=1,
+    per_device_eval_batch_size=1,
+    learning_rate=2e-4,
+    logging_steps=10,
+    eval_strategy="steps",
+    eval_steps=100,
+    save_steps=200,
+    max_length=256,
+    report_to="none",
+    bf16=False,
+    fp16=True,
+)
+```
+
+### What these training settings mean
+
+#### `output_dir="./qwen_swisscom_lora"`
+Where checkpoints and saved training artifacts are written.
+
+---
+
+#### `num_train_epochs=4`
+The model sees the full training dataset **4 times**.
+
+More epochs mean stronger learning, but too many can risk overfitting.
+
+---
+
+#### `per_device_train_batch_size=1`
+The model trains on one example at a time per device.
+
+This is memory-safe, though slower than larger batches.
+
+---
+
+#### `per_device_eval_batch_size=1`
+Evaluation is also done one example at a time.
+
+---
+
+#### `learning_rate=2e-4`
+Controls how strongly trainable parameters are updated each step.
+
+A higher learning rate trains faster but can be unstable.  
+A lower learning rate is safer but slower.
+
+---
+
+#### `logging_steps=10`
+Training logs are printed every 10 steps.
+
+---
+
+#### `eval_strategy="steps"`
+Evaluation is run during training based on step intervals.
+
+---
+
+#### `eval_steps=100`
+The model is evaluated every 100 training steps.
+
+---
+
+#### `save_steps=200`
+A checkpoint is saved every 200 steps.
+
+---
+
+#### `max_length=256`
+Each training example is limited to 256 tokens.
+
+This was chosen to:
+
+- reduce memory usage
+- increase training speed
+- keep the setup feasible on limited hardware
+
+---
+
+#### `bf16=False`
+bfloat16 was disabled because it was not supported in the target setup.
+
+---
+
+#### `fp16=True`
+Half precision is enabled to reduce memory use and speed up training on supported GPU hardware.
+
+---
+
+## Local training vs later notebook phase
+
+The project originally focused on running and testing everything locally.
+
+That local phase demonstrated:
+
+- base model download and execution
+- local chat testing
+- local fine-tuning attempts
+- local fine-tuned inference
+- local Streamlit deployment
+
+A later notebook/GPU phase was then used to push training further, but the local phase remains an important part of the experiment because it proved that the model and demo pipeline could run in a lightweight setting.
+
+---
+
+## Streamlit integration
+
+The project now includes a Streamlit app for interactive chatting with the fine-tuned model.
+
+### Streamlit features
+- custom Swisscom-style red accent design
+- local assistant chat UI
+- support for a custom image/logo
+- clear chat button
+- max token slider
+- cached model loading
+
+### App behavior
+The app loads:
+
+- the base model
+- the LoRA adapter from `qwen_swisscom_lora/final`
+- the tokenizer
+- and serves replies through a chat interface
+
+### Run command
+```bash
+streamlit run app.py
+```
+
+---
+
+## Observations from testing
+
+### 1. Base model can run locally
+The base model was successfully downloaded and run locally.
+
+This showed that:
+- local execution is feasible
+- chat interaction works
+- the model can be reused offline after the initial download
+
+---
+
+### 2. Fine-tuning pipeline works
+After fixing LoRA target modules and device issues, the fine-tuning pipeline ran successfully and produced training logs.
+
+This showed:
+- data loading worked
+- LoRA setup worked
+- trainable parameters were updating
+- the pipeline itself was functional
+
+---
+
+### 3. Fine-tuning improved domain style
+The model became more Swisscom-like in tone and support style.
+
+It often:
+- stayed within Swisscom-related domains
+- produced support-flavored answers
+- behaved more like an assistant than the base model
+
+---
+
+### 4. Factual reliability remained limited
+Even after retraining, the fine-tuned model still failed to faithfully reproduce many exact dataset answers.
+
+Observed behavior included:
+- partial correctness
+- unsupported additions
+- contradictions with training data
+- hallucinated numbers or facts
+
+This happened even for:
+- some train questions
+- some test questions
+- some company fact questions
+
+---
+
+### 5. Procedural support questions were often better than company fact questions
+The model tended to do somewhat better on operational support procedures, like reset steps, than on exact factual company-profile information such as employee count.
+
+---
+
+## Main conclusions
+
+### Conclusion 1: fine-tuning improved style more than factual faithfulness
+The model learned **how to answer like a Swisscom assistant** more than it learned to reproduce **exact Swisscom knowledge reliably**.
+
+---
+
+### Conclusion 2: lightweight LoRA fine-tuning is feasible
+The project successfully demonstrated that a lightweight Qwen model can be fine-tuned on domain-specific data with LoRA and run locally in terminal and UI form.
+
+---
+
+### Conclusion 3: fine-tuning alone is not enough for dependable factual support
+Even after retraining and increasing epochs, the model still hallucinated and contradicted some of the source answers.
+
+That means fine-tuning alone is not sufficient for reliable factual customer support behavior.
+
+---
+
+### Conclusion 4: retrieval remains important
+The broader project direction comparing fine-tuning and Graph RAG remains valid.
+
+This experiment supports the idea that:
+
+- **fine-tuning** helps tone, behavior, and domain style
+- **retrieval / Graph RAG** helps factual grounding, traceability, and hallucination reduction
+
+---
+
+### Conclusion 5: best long-term system is likely hybrid
+The strongest system would likely combine:
+
+- a lightweight fine-tuned model for style and response behavior
+- a structured knowledge base or Graph RAG layer for factual accuracy
+
+---
+
+## Suggested presentation summary
+
+A concise explanation for presentation:
+
+> We prepared a Swisscom Q&A dataset with 683 total examples, split it into 614 training and 69 test samples, converted it into chat-style JSONL, and fine-tuned a lightweight Qwen model using LoRA. We chose LoRA instead of full fine-tuning because full fine-tuning would require updating the full model, which is expensive in memory and computation, while LoRA adapts only selected attention-related layers. We trained the model with 4 epochs, batch size 1, learning rate 2e-4, and max length 256. The result was a fine-tuned Swisscom support assistant that can run in terminal scripts and a Streamlit UI. The model improved in support style and domain behavior, but factual faithfulness remained limited, which suggests that retrieval-based grounding is still necessary for reliable support answers.
+
+---
+
+## Short project takeaway
+
+> Fine-tuning improved how the model answers, but not always what it answers.
 
 ---
 
 ## Common issues and fixes
 
-### 1. `ValueError: Please specify target_modules...`
+### 1. `ModuleNotFoundError`
+Install missing packages inside the active environment:
 
-Cause:
-LoRA could not infer which model layers to patch.
+```bash
+pip install torch transformers accelerate datasets trl peft streamlit
+```
 
-Fix:
-Set:
+---
+
+### 2. `Please specify target_modules`
+Set LoRA target modules explicitly:
 
 ```python
 target_modules=["q_proj", "k_proj", "v_proj", "o_proj"]
@@ -243,199 +606,75 @@ target_modules=["q_proj", "k_proj", "v_proj", "o_proj"]
 
 ---
 
-### 2. `expected device meta but got mps:0`
-
-Cause:
-The model was loaded with `device_map="auto"`, which is not suitable for this training setup on Mac.
-
-Fix:
-- remove `device_map="auto"`
-- load the model normally
-- move the full model to one device using `.to(device)`
+### 3. Device mismatch / MPS / meta errors
+Avoid using `device_map="auto"` in the local fine-tuning setup.  
+Load the model normally and move it to one device.
 
 ---
 
-### 3. Slow training
+### 4. `set_page_config()` Streamlit error
+Make sure:
 
-Cause:
-MacBook Air hardware constraints and no optional fast attention libraries.
+```python
+st.set_page_config(...)
+```
 
-Ways to improve speed:
-
-- reduce `max_length`
-- evaluate less often
-- save less often
-- use a smaller subset first
-- close other apps to free memory
+is the first Streamlit command in `app.py`.
 
 ---
 
-### 4. Outdated world knowledge
+### 5. Fine-tuned model still hallucinates
+This is not necessarily a code bug.  
+It reflects the limitation of small-scale LoRA fine-tuning for factual recall.
 
-The base local model answered outdated current-affairs questions incorrectly. This is expected because local models use fixed pretrained knowledge unless grounded with retrieval.
-
----
-
-## Observations from testing
-
-## 1. Base model works locally
-
-The Qwen model downloaded and ran locally, which proves:
-
-- local execution is possible
-- chatting works offline after download
-- a lightweight open model can run on a personal machine
-
-## 2. Fine-tuning pipeline works
-
-After fixing LoRA target modules and device setup, training started successfully and produced loss/gradient logs, which showed that the fine-tuning pipeline was functioning.
-
-## 3. Fine-tuned model improved domain style
-
-The fine-tuned model began responding in a more Swisscom-support style.
-
-For example, it introduced itself as assisting with Swisscom services and stayed within the Swisscom support domain.
-
-## 4. Fine-tuned model was still not reliably grounded
-
-Even when tested on known in-domain questions, the model often:
-
-- stayed on-topic
-- answered in a Swisscom-like style
-- but invented unsupported details
-
-This happened for both:
-
-- a training-style example about using your own router
-- a test example about average call wait time
-
-So the model learned **how to answer like Swisscom support**, but not always **what exact factual answer to give**.
+Ways to improve:
+- stricter system prompt
+- more consistent data formatting
+- stronger base model
+- better evaluation
+- retrieval grounding
 
 ---
 
-## Main conclusions
-
-### Conclusion 1: fine-tuning improved style more than factual precision
-
-The small local LoRA run helped the model sound more like a Swisscom support assistant, but it did not guarantee exact reproduction of the dataset answers.
-
-### Conclusion 2: limited-data local fine-tuning is not enough for reliable factual support
-
-With:
-
-- a small model
-- 1 epoch
-- a 200-example quick run
-- no retrieval grounding
-
-…the model still hallucinated some details.
-
-### Conclusion 3: Graph RAG / retrieval remains important
-
-The slides already compare fine-tuning and Graph RAG on answer quality, latency, resource efficiency, generalization, and interpretability.   
-
-The fine-tuning experiment supports that comparison:
-
-- **Fine-tuning** helps tone, style, and domain adaptation
-- **Graph RAG / retrieval** is better for factual grounding, traceability, and reducing hallucinations
-
-### Conclusion 4: best practical system is hybrid
-
-The strongest system for this project would likely be:
-
-- **fine-tuned lightweight model** for response style and task behavior
-- **retrieval / Graph RAG** for accurate Swisscom facts
-
----
-
-## Suggested presentation-ready findings
-
-You can say:
-
-> We successfully fine-tuned a lightweight local Qwen model on our Swisscom Q&A dataset using LoRA.
->
-> The model learned the Swisscom support style, but factual reliability was still limited.
->
-> This shows that fine-tuning alone is not enough for reliable support answers, especially with small local training. Retrieval-based grounding such as Graph RAG is still important.
-
-You can also say:
-
-> Fine-tuning improved how the model answers, but not always what it answers.
-
----
-
-## Recommended next steps
-
-### Better fine-tuning run
-
-- remove the 200-example subset
-- train on the full dataset
-- try 2 or 3 epochs
-- keep a shorter max length if possible
-
-### Better evaluation
-
-Evaluate on:
-
-- exact training questions
-- unseen test questions
-- out-of-domain questions
-
-Score outputs as:
-
-- correct
-- partially correct
-- hallucinated
-- unsupported
-
-### Best system direction
-
-Combine:
-
-- local fine-tuned model
-- structured Swisscom knowledge base
-- Graph RAG / retrieval
-
-This matches the slide direction of comparing fine-tuning and Graph RAG for a lightweight instruction system.   
-
----
-
-## Example commands
+## Commands
 
 ### Convert data
-
 ```bash
 python convert_data.py
 ```
 
-### Run base model chat
-
+### Run base chat
 ```bash
 python chat_qwen.py
 ```
 
 ### Fine-tune
-
 ```bash
 python finetune_qwen.py
 ```
 
 ### Run fine-tuned chat
-
 ```bash
 python chat_finetuned.py
+```
+
+### Run Streamlit app
+```bash
+streamlit run app.py
 ```
 
 ---
 
 ## Final summary
 
-This repository demonstrates a full local fine-tuning pipeline for a Swisscom support assistant:
+This repository demonstrates an end-to-end Swisscom support assistant pipeline:
 
-1. start with structured Swisscom Q&A data
-2. convert it into chat-format training examples
-3. fine-tune a lightweight Qwen model locally with LoRA
-4. test the fine-tuned assistant interactively
-5. analyze strengths and limitations
+1. prepare structured Swisscom Q&A data
+2. convert it into chat-style fine-tuning examples
+3. fine-tune a lightweight Qwen model with LoRA
+4. save and reload the adapted model
+5. test it through terminal chat
+6. expose it through a Streamlit UI
+7. analyze strengths and limitations
 
-The key outcome is that lightweight local fine-tuning is feasible, but reliable factual support still benefits strongly from retrieval grounding.
+The most important outcome is that lightweight fine-tuning is feasible and useful for domain style adaptation, but exact factual reliability still benefits strongly from retrieval-based grounding.
