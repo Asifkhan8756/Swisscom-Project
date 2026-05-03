@@ -26,7 +26,7 @@ while True:
     )
     inputs = tokenizer([text], return_tensors="pt").to(model.device)
 
-    outputs = model.generate(**inputs, max_new_tokens=256)
+    outputs = model.generate(**inputs, max_new_tokens=256, pad_token_id=tokenizer.eos_token_id)
     new_tokens = outputs[0][len(inputs.input_ids[0]):]
     answer = tokenizer.decode(new_tokens, skip_special_tokens=True)
 
