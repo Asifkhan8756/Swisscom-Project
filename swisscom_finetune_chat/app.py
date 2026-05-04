@@ -1,3 +1,6 @@
+import base64
+from pathlib import Path
+
 import streamlit as st
 import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
@@ -13,13 +16,53 @@ BASE_MODEL = "Qwen/Qwen3.5-0.8B"
 ADAPTER_PATH = "./qwen_swisscom_lora/final"
 LOGO_PATH = "./swisscom-podcast.png"
 
-SWISSCOM_RED = "#0062E2"
+SWISSCOM_RED = "#E20000"
+SWISSCOM_BLUE = "#0062E2"
+SWISSCOM_LIGHT = "#EAF3FF"
+
+
+def image_to_base64(image_path: str) -> str:
+    path = Path(image_path)
+    if not path.exists():
+        return ""
+    return base64.b64encode(path.read_bytes()).decode()
+
+
+logo_base64 = image_to_base64(LOGO_PATH)
+
+watermark_css = ""
+if logo_base64:
+    watermark_css = f"""
+    .stApp::before {{
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image: url("data:image/png;base64,{logo_base64}");
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: 480px;
+        opacity: 0.045;
+        pointer-events: none;
+        z-index: 0;
+        filter: grayscale(10%);
+    }}
+    """
 
 st.markdown(
     f"""
     <style>
         .stApp {{
-            background-color: #f7f7f8;
+            background:
+                radial-gradient(circle at top right, rgba(0, 98, 226, 0.06), transparent 25%),
+                linear-gradient(180deg, #f8fbff 0%, #f4f7fb 100%);
+        }}
+
+        {watermark_css}
+
+        .block-container {{
+            position: relative;
+            z-index: 1;
+            padding-top: 2rem;
         }}
 
         .main-title {{
@@ -30,25 +73,26 @@ st.markdown(
         }}
 
         .sub-title {{
-            color: #444;
+            color: #4b5563;
             font-size: 1rem;
             margin-bottom: 1.2rem;
         }}
 
         .top-banner {{
-            background: linear-gradient(90deg, {SWISSCOM_RED} 0%, #ff4b5c 100%);
+            background: linear-gradient(90deg, {SWISSCOM_BLUE} 0%, #ff4b5c 100%);
             padding: 1rem 1.2rem;
-            border-radius: 16px;
+            border-radius: 18px;
             color: white;
             font-weight: 700;
             margin-bottom: 1rem;
-            box-shadow: 0 6px 18px rgba(226, 0, 26, 0.18);
+            margin-top: 1rem;
+            box-shadow: 0 8px 24px rgba(0, 98, 226, 0.18);
         }}
 
         .swisscom-badge {{
             display: inline-block;
             background-color: white;
-            color: {SWISSCOM_RED};
+            color: {SWISSCOM_BLUE};
             font-weight: 800;
             border-radius: 10px;
             padding: 0.15rem 0.5rem;
@@ -61,25 +105,57 @@ st.markdown(
         }}
 
         section[data-testid="stSidebar"] {{
-            background: #ffffff;
-            border-right: 1px solid #ececec;
+            background: rgba(255, 255, 255, 0.92);
+            border-right: 1px solid #e5e7eb;
+            backdrop-filter: blur(8px);
         }}
 
         .sidebar-card {{
-            background: #fff5f6;
-            border: 1px solid #ffd6db;
-            border-radius: 14px;
-            padding: 0.9rem;
+            background: linear-gradient(180deg, #ffffff 0%, #f5f9ff 100%);
+            border: 1px solid #d7e8ff;
+            border-radius: 16px;
+            padding: 0.95rem;
             margin-bottom: 1rem;
+            box-shadow: 0 6px 16px rgba(0, 98, 226, 0.08);
         }}
 
         .chat-tip {{
-            background: #ffffff;
-            border-left: 4px solid {SWISSCOM_RED};
-            padding: 0.75rem 0.9rem;
-            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.9);
+            border-left: 4px solid {SWISSCOM_BLUE};
+            padding: 0.8rem 0.9rem;
+            border-radius: 12px;
             color: #333;
             margin-bottom: 0.8rem;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+        }}
+
+        /* Chat message cards */
+        [data-testid="stChatMessage"] {{
+            background: rgba(255, 255, 255, 0.82);
+            border: 1px solid rgba(214, 224, 235, 0.95);
+            border-radius: 18px;
+            padding: 0.45rem 0.7rem;
+            margin-bottom: 0.7rem;
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+            backdrop-filter: blur(6px);
+        }}
+
+        /* Slightly different tint for assistant */
+        [data-testid="stChatMessage"]:has([data-testid="chatAvatarIcon-assistant"]),
+        [data-testid="stChatMessage"]:has(img[alt="assistant avatar"]) {{
+            background: rgba(234, 243, 255, 0.88);
+            border: 1px solid rgba(180, 212, 255, 0.95);
+        }}
+
+        /* User bubble tint */
+        [data-testid="stChatMessage"]:has([data-testid="chatAvatarIcon-user"]) {{
+            background: rgba(255, 255, 255, 0.9);
+        }}
+
+        .stChatInputContainer {{
+            background: rgba(255, 255, 255, 0.88);
+            border-top: 1px solid #e5e7eb;
+            backdrop-filter: blur(8px);
         }}
     </style>
     """,
@@ -117,7 +193,7 @@ with st.sidebar:
     st.markdown(
         f"""
         <div class="sidebar-card">
-            <h3 style="margin-top:0; color:{SWISSCOM_RED};">Swisscom FT Chat</h3>
+            <h3 style="margin-top:0; color:{SWISSCOM_BLUE};">Swisscom FT Chat</h3>
             <p style="margin-bottom:0.4rem;">
                 Fine-tuned Qwen assistant for Swisscom-related Q&A.
             </p>
