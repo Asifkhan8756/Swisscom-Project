@@ -1,0 +1,3412 @@
+[
+  {
+    "id": "swisscom_company_info_001",
+    "category": "company_info",
+    "question": "What should I know about 5G FWA for business customers?",
+    "answer": "With 5G FWA (Fixed Wireless Access), business customers can install a fixed Internet connection using mobile technology. This integrates sites without Internet access into the office network simply. It works for remote buildings lacking standard network expansion and temporary locations without a fixed connection. 5G FWA replaces fixed network Internet access by connecting to the ultra-broadband network.",
+    "language": "en",
+    "tags": [
+      "company",
+      "FWA",
+      "Business",
+      "customers"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_002",
+    "category": "company_info",
+    "question": "What should I know about Enterprise Connect and 5G FWA Backup?",
+    "answer": "Through the Enterprise Connect network solution, customers without fibre or copper connections can network business locations via 5G FWA. Swisscom offers cloud-based networking of business locations using fixed wireless access via 5G. The 5G FWA solution can act as a 5G mobile backup (failover). When used with fibre optic or copper connections, 5G FWA provides failover security via the mobile network.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Enterprise",
+      "Connect",
+      "FWA",
+      "backup"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_003",
+    "category": "instructional_guide",
+    "question": "How do I set up 5G FWA?",
+    "answer": "5G FWA requires mobile coverage with 5G or 4G. Swisscom's 5G network covers 99% of the population, and 5G+ is accessible to over 70% of Switzerland. - Step 1: Install a small receiver called the 5G Mobile Toolkit from Nokia on the outside of the building. - Step 2: The toolkit connects to the mobile communication mast to enable wireless network access.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "setting",
+      "FWA"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_004",
+    "category": "company_info",
+    "question": "What should I know about beem Cybersecurity Overview?",
+    "answer": "beem is an all-in-one cybersecurity solution for business customers integrated directly into the Swisscom network infrastructure. Protection is provided via the network rather than just on devices or sites. The central element is beemNet, a trusted Internet gateway. Devices with a Swisscom SIM card are automatically protected in beemNet.",
+    "language": "en",
+    "tags": [
+      "company",
+      "beem",
+      "cybersecurity",
+      "overview"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_005",
+    "category": "usage_page",
+    "question": "How can I use beem Security Features?",
+    "answer": "beemNet checks all data traffic to avert cyberattacks and block harmful content. It offers secure access to company data stored locally or in the cloud through customized access rules. Authentication uses passkeys based on PIN, fingerprint, or facial recognition instead of passwords. End-to-end encryption and anonymization secure data access on public WLANs or third-party networks. Users receive push notifications regarding cyber incidents via the beem app.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "beem",
+      "security",
+      "features"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_006",
+    "category": "company_info",
+    "question": "What should I know about beem Security Editions?",
+    "answer": "beem is available in four editions: - Essential: Secure surfing in beemNet. - Basic: Secure access to business applications. - Plus: Flexible protection and networking. - Premium: Data loss prevention and data protection with AI. Enterprise Mobile subscriptions are becoming beem Protect & Connect user licences, and inOne SME office is upgrading to beem Office.",
+    "language": "en",
+    "tags": [
+      "company",
+      "beem",
+      "security",
+      "editions"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_007",
+    "category": "company_info",
+    "question": "What should I know about Bonvillars Data Centre?",
+    "answer": "Swisscom acquired Philip Morris Products S.A.'s data centre in Bonvillars to increase colocation capacity in Western Switzerland. It enables highly secure, georedundant data centre architectures. Data storage is guaranteed in Switzerland with 24/7 monitoring. The facility operates entirely on renewable energies, utilizes free cooling, and supplements power with solar energy.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Bonvillars",
+      "data",
+      "centre"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_008",
+    "category": "company_info",
+    "question": "What should I know about Q3 2025 Financial Results & Expansion?",
+    "answer": "Swisscom Group increased Q3 2025 revenue by 36.9% to CHF 11,175 million following the Vodafone Italia acquisition. Swisscom launched the myAI assistant, which prioritises data protection and does not use data for training. Fastweb + Vodafone launched a joint product portfolio and FastwebAI Suite. Swisscom covers roughly 55% of Swiss households and businesses with optical fibre and 88% of the population with 5G+.",
+    "language": "en",
+    "tags": [
+      "company",
+      "2025",
+      "financial",
+      "results",
+      "expansion"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_009",
+    "category": "company_info",
+    "question": "What should I know about Discontinuation of iO App?",
+    "answer": "The iO messaging app was discontinued on 31 August 2017. It was launched in summer 2013 to combine messaging and standard network calls, including low-cost calls abroad. Free roaming inclusions made the service less attractive. The development company behind iO, NGTI, remained to work on new products like the Twint app.",
+    "language": "en",
+    "tags": [
+      "company",
+      "discontinuation",
+      "app"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_010",
+    "category": "usage_page",
+    "question": "How can I use SAP Business Objects Publication?",
+    "answer": "Publishing, or 'bursting', makes Crystal Reports and web intelligence documents available via email, FTP, or disk. Publications can be scheduled and customized for recipients via the BI Launchpad or Central Management Console (CMC). Dynamic recipients are users outside the BI platform managed via external data sources like LDAP or AD directories. Personalisation filters data in source documents so recipients only see relevant data without altering the source.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "SAP",
+      "Business",
+      "objects",
+      "publication"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_011",
+    "category": "company_info",
+    "question": "What should I know about Apprenticeship Training Model?",
+    "answer": "Swisscom apprentices utilize a 'marketplace' to choose projects based on needed skills and interests rather than following a fixed department plan. They undergo an application process for each project. Projects last from one day to half a year. The guiding principle for apprentices is 'I WANT'.",
+    "language": "en",
+    "tags": [
+      "company",
+      "apprenticeship",
+      "training",
+      "model"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_012",
+    "category": "instructional_guide",
+    "question": "How do I block a lost/stolen SIM?",
+    "answer": "If your phone is lost or stolen: - Step 1: Block your SIM immediately in My Swisscom to protect data and avoid costs. - Step 2: Set up call forwarding to a family member, friend, or landline. - Step 3: Report the loss to your insurance or the theft to the police using your IMEI number.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "block",
+      "lost",
+      "stolen",
+      "SIM"
+    ]
+  },
+  {
+    "id": "swisscom_faq_013",
+    "category": "faq",
+    "question": "Will Swisscom deliver a replacement SIM abroad?",
+    "answer": "For security reasons, Swisscom does not deliver SIM cards abroad. It is recommended to switch to an eSIM via My Swisscom, which can be ordered and activated immediately abroad.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "Swisscom",
+      "deliver",
+      "replacement",
+      "SIM"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_014",
+    "category": "instructional_guide",
+    "question": "How do I activate a new physical SIM card?",
+    "answer": "- Step 1: Open the SIM tray and insert the new SIM card. - Step 2: The SIM is usually activated automatically. - Step 3: Restart your device. On iPhone: hold the side button and volume button, slide to switch off, then switch on. On Android: hold the power button, tap Restart or Power off, then switch on. If it does not work, activate it manually in My Swisscom.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "activate",
+      "physical",
+      "SIM",
+      "card"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_015",
+    "category": "instructional_guide",
+    "question": "How do I activate a new eSIM?",
+    "answer": "- Step 1: Connect your device to the Internet and follow the setup guide received after ordering. - Step 2: The eSIM card is automatically activated once set up. - Step 3: Restart your device. On iPhone: hold the side button and volume button, slide to switch off, then switch on. On Android: hold the power button, tap Restart or Power off, then switch on.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "activate",
+      "eSIM"
+    ]
+  },
+  {
+    "id": "swisscom_faq_016",
+    "category": "faq",
+    "question": "How much does a new SIM cost?",
+    "answer": "The activation charge for a new physical SIM card is CHF 40.-, added to your mobile bill. There is no activation charge if ordered online. eSIMs are provided free of charge.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "much",
+      "SIM",
+      "cost"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_017",
+    "category": "instructional_guide",
+    "question": "How do I unlock SIM after forgotten PIN?",
+    "answer": "If you forgot your PIN: - Step 1: Deliberately enter your SIM PIN incorrectly 3 times. - Step 2: Enter the PUK code, which can be found in My Swisscom. - Step 3: Set a new SIM PIN.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "unlock",
+      "SIM",
+      "after",
+      "forgotten"
+    ]
+  },
+  {
+    "id": "swisscom_faq_018",
+    "category": "faq",
+    "question": "What happens if I enter the PUK code incorrectly?",
+    "answer": "If you enter the PUK code incorrectly 10 times, your SIM card is deactivated for security reasons. You must order a replacement SIM free of charge.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "happens",
+      "enter",
+      "PUK",
+      "code"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_019",
+    "category": "usage_page",
+    "question": "How can I use Swisscom Cockpit Features?",
+    "answer": "Swisscom Cockpit can be accessed free of charge at cockpit.swisscom.ch without an app. Users can set roaming limits, buy data and call packages, check roaming credit, top up prepaid credit, forward calls, block unsolicited calls via Callfilter, and manage Multi Device options.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Swisscom",
+      "Cockpit",
+      "features"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_020",
+    "category": "instructional_guide",
+    "question": "How do I make calls while travelling abroad?",
+    "answer": "- Step 1: Set a roaming cost limit in the Swisscom Cockpit before departing. - Step 2: Include the country code when dialing, except for emergency numbers. - Step 3: Deactivate any blocks on calls from Switzerland to other countries. - Step 4: For short-dial/value-added numbers, include the country code and delete the first '0' (e.g., +41 800 800 800). Calling 0800 800 800 abroad is free, but roaming setup fees may apply.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "make",
+      "calls",
+      "travelling",
+      "abroad"
+    ]
+  },
+  {
+    "id": "swisscom_faq_021",
+    "category": "faq",
+    "question": "What happens when I reach the roaming cost limit?",
+    "answer": "You will receive an SMS shortly before reaching the roaming limit. Once reached, you will no longer be able to make or receive calls, send SMS, or use mobile Internet. You can adjust this limit in the Swisscom Cockpit.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "happens",
+      "reach",
+      "roaming",
+      "cost"
+    ]
+  },
+  {
+    "id": "swisscom_faq_022",
+    "category": "faq",
+    "question": "Are there roaming costs near the Swiss border?",
+    "answer": "Near the border, your device may connect to a foreign provider and incur roaming costs. Switch to a subscription with roaming credit or disable roaming in your mobile phone settings to prevent this.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "roaming",
+      "costs",
+      "near",
+      "swiss"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_023",
+    "category": "instructional_guide",
+    "question": "What are the rules for changing mobile subscriptions?",
+    "answer": "You can change your mobile subscription at any time via My Swisscom. - Exception 1: If you purchased a discounted device, you can only switch to a subscription with an equal or higher basic charge for the first 12 months. A CHF 500.- fee applies if switching to a cheaper one. - Exception 2: Protect & Connect subscriptions allow free switching to a lower fee only after 30 days. Switching earlier incurs a CHF 459.50 charge (excluding VAT).",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "rules",
+      "change",
+      "mobile",
+      "subscriptions"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_024",
+    "category": "usage_page",
+    "question": "How can I use Multi Device Setup & Functionality?",
+    "answer": "Multi Device allows you to use up to 10 additional devices (tablets, smartwatches) with your main mobile subscription. Roaming allowances apply to additional devices, excluding Apple Watches. To activate an eSIM device: - Step 1: Go to cockpit.swisscom.ch on the master device. - Step 2: Click Devices -> Add additional device -> select the Multi Device option. - Step 3: Choose 'Buy eSIM profile and activate directly' and confirm. - Step 4: Scan the generated QR code on the additional device.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Multi",
+      "Device",
+      "setup",
+      "functionality"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_025",
+    "category": "usage_page",
+    "question": "How can I use Apple Watch Multi Device Activation?",
+    "answer": "Requirements: iPhone 6 or above with the latest iOS, paired Apple Watch, and a Swisscom Login. - Step 1: Open the Apple Watch app on the iPhone. - Step 2: Tap 'My Watch', then 'Cellular', then 'Configure Cellular Plan'. - Step 3: Follow the prompts and select 'For me' to use with Multi Device.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Apple",
+      "Watch",
+      "Multi",
+      "Device"
+    ]
+  },
+  {
+    "id": "swisscom_faq_026",
+    "category": "faq",
+    "question": "Can I use Multi Device with other people?",
+    "answer": "No, Multi Device is intended for the personal use of one person. All devices share the same phone number. Anyone with access to the additional device can use services, view the Cockpit, and change settings.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "Multi",
+      "Device",
+      "other",
+      "people"
+    ]
+  },
+  {
+    "id": "swisscom_faq_027",
+    "category": "faq",
+    "question": "Can I use WhatsApp on several Multi Device devices?",
+    "answer": "Swisscom assumes no liability for third-party apps. WhatsApp currently only supports accounts with one number on one device. However, iMessage supports Multi Device.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "WhatsApp",
+      "several",
+      "Multi",
+      "Device"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_028",
+    "category": "instructional_guide",
+    "question": "How do I cancel Multi Device?",
+    "answer": "Once activated, Multi Device cannot be cancelled until the end of the following month. After the minimum period, it can be cancelled at any time without compensation by removing the device in the Swisscom Cockpit. The monthly fee will be charged pro rata.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "cancel",
+      "Multi",
+      "Device"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_029",
+    "category": "instructional_guide",
+    "question": "How do I use SMS Commands to 444: Credit and Bills?",
+    "answer": "Text 444 for free globally. - STATUS: Check current credit, remaining data, and inclusive units. - INVOICE: Check bill once. - START INVOICE DAY/WEEK/MONTH: Receive regular bill updates. - STATUS INVOICE: Check subscribed bill queries. - STOP INVOICE: Cancel regular bill queries.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "SMS",
+      "commands",
+      "444",
+      "credit"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_030",
+    "category": "instructional_guide",
+    "question": "How do I use SMS Commands to 444: Changing Subscriptions?",
+    "answer": "Text 444 to change subscriptions. - BLUEMOBILEL/M/S: Order a blue Mobile L/M/S subscription. - START CP: Order the Connect Pack. - START INC: Order the International Pack. - START ICP: Order the Intercontinental Pack. - PREMIUM: Order inOne mobile premium. - STOPSIMPLYDIGITAL: Deactivate Simply Digital.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "SMS",
+      "commands",
+      "444",
+      "change"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_031",
+    "category": "instructional_guide",
+    "question": "How do I use SMS Commands to 444: Prepaid Services?",
+    "answer": "Text 444 to manage prepaid. - VOUCHER [14-digit code]: Top up own number. - VOUCHER [14-digit code] [mobile number]: Top up another number. - START FLAT7/30/90: Activate 7/30/90 days unlimited surfing, calls, and SMS in Switzerland. - START DATA 500MB/2GB/5GB: Activate data packages. - ADVANCE: Get a CHF 5.- advance if credit runs out (costs 50 centimes on next top-up).",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "SMS",
+      "commands",
+      "444",
+      "prepaid"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_032",
+    "category": "usage_page",
+    "question": "How can I use Prepaid Kids Sponsorship?",
+    "answer": "Prepaid Kids is for ages 7 to 18 and requires inOne mobile prepaid. Parents can send SMS commands to 444 to manage it. - START KIDS: Activates the service, allowing free calls to 5 Swisscom numbers, 500 MB data, and unlimited SMS. - START SPONSOR [Number] [Amount]: Activates monthly sponsorship. - STOP SPONSOR [Number]: Deactivates sponsorship. - PAYMENT [Number] [Amount]: Sends a one-off credit (minimum CHF 5.-).",
+    "language": "en",
+    "tags": [
+      "usage",
+      "prepaid",
+      "kids",
+      "sponsorship"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_033",
+    "category": "instructional_guide",
+    "question": "How do I use SMS Commands to 444: Availability Settings?",
+    "answer": "Text 444 to manage availability. - START/STATUS/STOP VVM: Manage visual voicemail on iPhone. - COMBOX: Request COMBOX password. - START/STATUS/STOP NOTIFICATION: Manage SMS availability notifications. - START/STATUS/STOP INFO: Manage SMS for missed calls. - START/STATUS/STOP BLIP: Manage signal tone for a call to a foreign network.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "SMS",
+      "commands",
+      "444",
+      "availability"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_034",
+    "category": "instructional_guide",
+    "question": "How do I transfer an eSIM to a different device?",
+    "answer": "If a device supports automatic transfer, it can be done during setup or in the settings for Apple, Samsung, and Google Pixel. To manually convert a physical SIM to an eSIM: - Apple: Go to Settings -> Mobile data -> select SIM -> Convert to eSIM. - Samsung: Go to Settings -> Connections -> SIM-Manager -> select SIM -> Convert to eSIM. Copy contacts to the device prior to installation.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "transfer",
+      "eSIM",
+      "different",
+      "Device"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_035",
+    "category": "instructional_guide",
+    "question": "How do I set up internet box and WLAN?",
+    "answer": "Ensure the connection is officially activated and use original cables. For fibre optics, locate the OTO number on the socket. - Step 1: Follow the My Swisscom App setup guide. - Step 2: A steady white LED indicates the TV-Box is on, red means standby, and flashing blue means starting up. - Step 3: Connect devices using the WLAN name and password found in My Swisscom. - Step 4: Use the WPS button on the Internet-Box to connect supported devices without entering a password.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "setting",
+      "internet",
+      "box",
+      "WLAN"
+    ]
+  },
+  {
+    "id": "swisscom_faq_036",
+    "category": "faq",
+    "question": "What should I know about internet box vs. WLAN box?",
+    "answer": "The Internet-Box is the central router that connects to the Internet and creates a WLAN network. The WLAN-Box amplifies the signal from the Internet-Box to improve reception in other rooms. To connect them, switch on the WLAN-Box and press the Plus (+) button on both devices within 2 minutes.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "internet",
+      "box",
+      "WLAN"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_037",
+    "category": "instructional_guide",
+    "question": "How do I troubleshoot internet or WLAN faults?",
+    "answer": "- Step 1: Check the Internet-Box. A steady white LED means it works. If it flashes red or does not light up, check plugs and restart. If it is steady blue, the Box is faulty and must be exchanged. - Step 2: Ensure WLAN is on (white LED symbol). - Step 3: Toggle WLAN off and on at the connected device. - Step 4: Restart the router, connected devices, and connection kits (WLAN-Box, switch, Powerline).",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "troubleshoot",
+      "internet",
+      "WLAN",
+      "faults"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_038",
+    "category": "usage_page",
+    "question": "How can I use Optical Fibre Speeds and Limitations?",
+    "answer": "Optical fibre (Fibre to the Home FTTH) offers speeds up to 10 Gbit/s. It requires a blue Internet or inOne SME Business Internet L subscription. Speed depends on device performance and cables (CAT 6a recommended). 15% of bandwidth is reserved for transmission quality, capping usable home network speed at 8 Gbit/s. External speed tests max out at 2.3 Gbit/s for Internet-Box 3/5 on a 2.5 Gbit/s port, and 8 Gbit/s for Internet-Box 4/5/5 Pro on a 10 Gbit/s port.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "optical",
+      "fibre",
+      "speeds",
+      "limitations"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_039",
+    "category": "usage_page",
+    "question": "How can I use Understanding Bill Items?",
+    "answer": "Bills contain several items. - 1 Subscriptions: Costs for the month of use. - 2 Options: Monthly costs for additional services. - 3 Benefits: Discounts subtracted from fees. - 4 Connections: Chargeable calls billed in the month of use (e.g., February calls appear on March bill). - 5 Purchases: Third-party or Swisscom Pay purchases billed in the month of purchase. - 6 Insurance: Monthly fees for Swisscom sure.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "understanding",
+      "bill",
+      "items"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_040",
+    "category": "usage_page",
+    "question": "How can I use Unusual Bill Charges?",
+    "answer": "Your bill might be unusually high due to: - Payment reminders: CHF 30.- after an initial free reminder. - Phone unblocking: CHF 60.- fee. - Counter payment: CHF 3.90 at a Post office, CHF 6.90 in a Swisscom Shop. - Expired promotions: Pro-rata charges if changing subscriptions mid-month. - International calls/Value-added services: Premium SMS or 0900 calls. - First bill: Includes pro-rata costs from activation date plus following full month.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "unusual",
+      "bill",
+      "charges"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_041",
+    "category": "instructional_guide",
+    "question": "How do I pay bills and eBill?",
+    "answer": "Bills can be paid via e-banking, Postfinance Direct Debit, Bank Direct Debit (LSV phasing out by Sept 2028), Visa/Mastercard, TWINT, or physically at a post office/shop. For eBill setup, log into My Swisscom and select the eBill option under Payment method. If an unpaid bill causes suspension, pay via Visa/Mastercard or TWINT in My Swisscom; services reactivate within 2 hours.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "pay",
+      "bills",
+      "eBill"
+    ]
+  },
+  {
+    "id": "swisscom_faq_042",
+    "category": "faq",
+    "question": "What are the Swisscom account details for payment?",
+    "answer": "IBAN: CH81 0900 0000 8769 3077 7. SWIFT/BIC: POFICHBEXXX. Payee: Swisscom (Schweiz) AG, Alte Tiefenaustrasse 6, CH-3050 Bern. Always quote the bill number or telephone number in the payment reference line.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "Swisscom",
+      "account",
+      "details",
+      "payment"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_043",
+    "category": "instructional_guide",
+    "question": "How do I use Two-Factor Authentication (2FA) and Passkey?",
+    "answer": "2FA cannot be switched off for sensitive data. 'Login via My Swisscom app' allows 2FA confirmation via fingerprint or facial recognition. Passkey allows passwordless login using biometric features or the device PIN. To set it up: - Step 1: Log in to My Swisscom. - Step 2: Go to Profile -> Login & Security -> Set up passkey. - Step 3: Confirm with device biometrics/PIN. Passkey biometric data is not sent to Swisscom.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "two",
+      "factor",
+      "authentication",
+      "2FA"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_044",
+    "category": "instructional_guide",
+    "question": "How do I cancel or suspend a subscription?",
+    "answer": "Most subscriptions have a 60-day notice period. Cancelling outside this period or within a 12/24-month minimum term results in billing for the remaining charges. Residential customers without active mobile instalments can suspend a mobile subscription for 2 to 12 months for a one-off CHF 25.- charge. No monthly charges apply during suspension, but the contract period extends by the suspended duration. Fixed network, TV, and Internet subscriptions cannot be suspended.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "cancel",
+      "suspend",
+      "subscription"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_045",
+    "category": "company_info",
+    "question": "What should I know about beemNet Gateway?",
+    "answer": "The central element of the beem cybersecurity solution is beemNet, which acts as the trusted gateway to the Internet.",
+    "language": "en",
+    "tags": [
+      "company",
+      "beemNet",
+      "gateway"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_046",
+    "category": "company_info",
+    "question": "What should I know about beemNet Automatic Protection?",
+    "answer": "As soon as beemNet is activated, mobile telephones, PCs, Macs, tablets, and IoT devices with a Swisscom SIM card are automatically protected.",
+    "language": "en",
+    "tags": [
+      "company",
+      "beemNet",
+      "automatic",
+      "protection"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_047",
+    "category": "company_info",
+    "question": "What should I know about beemNet Company Site Protection?",
+    "answer": "All devices and company sites that are connected to Swisscom Internet automatically benefit from the same beemNet protection.",
+    "language": "en",
+    "tags": [
+      "company",
+      "beemNet",
+      "site",
+      "protection"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_048",
+    "category": "usage_page",
+    "question": "How can I use beem App on Third-Party Networks?",
+    "answer": "Supported devices on third-party networks or public WLANs can enjoy protection by connecting to beemNet using the beem app.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "beem",
+      "app",
+      "third",
+      "party"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_049",
+    "category": "company_info",
+    "question": "What should I know about beem Secure Gateway Checks?",
+    "answer": "All data traffic in beemNet undergoes numerous security checks to avert cyberattacks and block harmful content.",
+    "language": "en",
+    "tags": [
+      "company",
+      "beem",
+      "secure",
+      "gateway",
+      "checks"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_050",
+    "category": "usage_page",
+    "question": "How can I use beem Secure Data Access?",
+    "answer": "beem provides business customers with secure access to company applications and data from all locations, whether stored locally or in the cloud.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "beem",
+      "secure",
+      "data",
+      "access"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_051",
+    "category": "usage_page",
+    "question": "How can I use beem Customised Access Rules?",
+    "answer": "beem enables customised access rules for business applications such as accounting software and ERP systems to protect data and operating processes.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "beem",
+      "customised",
+      "access",
+      "rules"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_052",
+    "category": "usage_page",
+    "question": "How can I use beemNet Passwordless Authentication?",
+    "answer": "Authentication for beemNet does not require a password; it is based on passkeys using a PIN, a fingerprint, or facial recognition.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "beemNet",
+      "passwordless",
+      "authentication"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_053",
+    "category": "company_info",
+    "question": "What should I know about beem Anonymisation and Encryption?",
+    "answer": "beem uses end-to-end encryption to ensure secure and private data access on public WLANs or third-party networks, and keeps all connected devices anonymous on the Internet.",
+    "language": "en",
+    "tags": [
+      "company",
+      "beem",
+      "anonymisation",
+      "encryption"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_054",
+    "category": "usage_page",
+    "question": "How can I use beem App Push Notifications?",
+    "answer": "Users are informed about averted cyber incidents through push notifications in the beem app, with individual evaluations accessible only to the user at hand.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "beem",
+      "app",
+      "push",
+      "notifications"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_055",
+    "category": "usage_page",
+    "question": "How can I use beem Security Dashboard?",
+    "answer": "Administrators have access to a company-wide Security Dashboard with anonymised statistics, enabling intuitive control and management of security settings.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "beem",
+      "security",
+      "dashboard"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_056",
+    "category": "company_info",
+    "question": "What should I know about beem Essential Edition?",
+    "answer": "The beem Essential edition provides secure surfing in beemNet.",
+    "language": "en",
+    "tags": [
+      "company",
+      "beem",
+      "essential",
+      "edition"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_057",
+    "category": "company_info",
+    "question": "What should I know about beem Basic Edition?",
+    "answer": "The beem Basic edition provides secure access to business applications.",
+    "language": "en",
+    "tags": [
+      "company",
+      "beem",
+      "basic",
+      "edition"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_058",
+    "category": "company_info",
+    "question": "What should I know about beem Plus Edition?",
+    "answer": "The beem Plus edition provides flexible protection and networking.",
+    "language": "en",
+    "tags": [
+      "company",
+      "beem",
+      "plus",
+      "edition"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_059",
+    "category": "company_info",
+    "question": "What should I know about beem Premium Edition?",
+    "answer": "The beem Premium edition provides data loss prevention and data protection with AI.",
+    "language": "en",
+    "tags": [
+      "company",
+      "beem",
+      "premium",
+      "edition"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_060",
+    "category": "company_info",
+    "question": "What should I know about beem Product Replacements?",
+    "answer": "Enterprise Mobile subscriptions are becoming beem Protect & Connect user licences, and inOne SME office is upgrading to beem Office with beemNet Protection & Privacy.",
+    "language": "en",
+    "tags": [
+      "company",
+      "beem",
+      "product",
+      "replacements"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_061",
+    "category": "company_info",
+    "question": "What should I know about Bonvillars Data Centre Location?",
+    "answer": "Swisscom has taken over Philip Morris Products S.A.’s data centre in Bonvillars near Yverdon-les-Bains in Western Switzerland.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Bonvillars",
+      "data",
+      "centre",
+      "location"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_062",
+    "category": "company_info",
+    "question": "What should I know about Bonvillars Data Centre Purpose?",
+    "answer": "The Bonvillars data centre was acquired to meet increased demand for colocation services and IT outsourcing.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Bonvillars",
+      "data",
+      "centre",
+      "purpose"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_063",
+    "category": "company_info",
+    "question": "What should I know about Bonvillars Georedundant Network?",
+    "answer": "The Bonvillars facility enables georedundant solutions as part of Swisscom's network of data centres across Basel, Bern, Geneva, Lausanne, Lugano, and Zurich.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Bonvillars",
+      "georedundant",
+      "network"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_064",
+    "category": "company_info",
+    "question": "What should I know about Bonvillars Energy Efficiency?",
+    "answer": "The Bonvillars data centre operates entirely using renewable energies, utilizes free cooling, and supplements the on-site power supply with solar power.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Bonvillars",
+      "energy",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_065",
+    "category": "company_info",
+    "question": "What should I know about Q3 2025 Connect Test Results?",
+    "answer": "In Q3 2025, Swisscom won the connect broadband and fixed network test for the fifth consecutive time, along with victories in the app, shops, and hotline categories.",
+    "language": "en",
+    "tags": [
+      "company",
+      "2025",
+      "Connect",
+      "test",
+      "results"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_066",
+    "category": "company_info",
+    "question": "What should I know about myAI Assistant Features?",
+    "answer": "The Swisscom myAI assistant prioritises data protection, is developed in Switzerland, and is not used for training purposes.",
+    "language": "en",
+    "tags": [
+      "company",
+      "myAI",
+      "assistant",
+      "features"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_067",
+    "category": "company_info",
+    "question": "What should I know about Swisscom Group Q3 2025 Revenue?",
+    "answer": "The Swisscom Group increased its revenue by 36.9% to CHF 11,175 million in the first nine months of 2025, largely following the acquisition of Vodafone Italia.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Swisscom",
+      "group",
+      "2025",
+      "revenue"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_068",
+    "category": "company_info",
+    "question": "What should I know about Swisscom Network Coverage 2025?",
+    "answer": "As of September 2025, Swisscom covered roughly 55% of Swiss households and businesses with optical fibre and 88% of the population with 5G+.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Swisscom",
+      "network",
+      "coverage",
+      "2025"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_069",
+    "category": "company_info",
+    "question": "What should I know about Fastweb and Vodafone Italia Integration?",
+    "answer": "Fastweb and Vodafone launched their first joint product portfolio for residential customers, and mobile SIMs are migrating to the Vodafone Italia network.",
+    "language": "en",
+    "tags": [
+      "company",
+      "fastweb",
+      "Vodafone",
+      "Italia",
+      "integration"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_070",
+    "category": "company_info",
+    "question": "What should I know about iO App Discontinuation?",
+    "answer": "Swisscom discontinued its iO messaging app on 31 August 2017 because it struggled to compete with global platforms like WhatsApp and free roaming reduced its appeal.",
+    "language": "en",
+    "tags": [
+      "company",
+      "app",
+      "discontinuation"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_071",
+    "category": "company_info",
+    "question": "What should I know about NGTI Development Company?",
+    "answer": "Following the discontinuation of iO, the development company behind it, NGTI, remained to apply its technology and experience to new products like the Twint app.",
+    "language": "en",
+    "tags": [
+      "company",
+      "NGTI",
+      "development"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_072",
+    "category": "usage_page",
+    "question": "How can I use SAP Business Objects Publishing?",
+    "answer": "Publishing automatically makes documents like Crystal Reports and web intelligence documents available via email or FTP, and stores them on disk.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "SAP",
+      "Business",
+      "objects",
+      "publishing"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_073",
+    "category": "usage_page",
+    "question": "How can I use SAP BI Dynamic Recipients?",
+    "answer": "Dynamic recipients are publication recipients without user accounts in the BI platform; their information is retrieved from external sources like LDAP or AD directories.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "SAP",
+      "dynamic",
+      "recipients"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_074",
+    "category": "usage_page",
+    "question": "How can I use SAP Crystal Reports Personalisation?",
+    "answer": "Personalisation filters data in source documents so recipients only see relevant data, changing the view without altering the retrieved data.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "SAP",
+      "crystal",
+      "reports",
+      "personalisation"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_075",
+    "category": "company_info",
+    "question": "What should I know about Swisscom Apprenticeship Marketplace?",
+    "answer": "Swisscom apprentices do not follow a fixed department plan; instead, they apply for advertised projects on a 'marketplace' based on open skills and interests.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Swisscom",
+      "apprenticeship",
+      "marketplace"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_076",
+    "category": "company_info",
+    "question": "What should I know about Swisscom Apprenticeship Project Duration?",
+    "answer": "Apprenticeship projects at Swisscom can range in duration from one day to half a year, depending on the scope of tasks.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Swisscom",
+      "apprenticeship",
+      "project",
+      "duration"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_077",
+    "category": "usage_page",
+    "question": "How can I use Multi Device Pricing with Connect Pack?",
+    "answer": "With the Connect pack, users can connect 3 additional smartphone and/or tablet devices free of charge. The 'Watches & Wearables' option is also offered free of charge when activating the first Apple or Samsung Galaxy Watch.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Multi",
+      "Device",
+      "pricing",
+      "Connect"
+    ]
+  },
+  {
+    "id": "swisscom_faq_078",
+    "category": "faq",
+    "question": "Do I need a PIN for my Multi Device SIM?",
+    "answer": "No, the SIM PIN is deactivated by default for every Multi Device SIM because devices without a display (like trackers) cannot enter a PIN. If you wish to reactivate it, insert the SIM into a device, enable the PIN in settings, and use the PIN printed on the SIM cardholder.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "need",
+      "PIN",
+      "Multi",
+      "Device"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_079",
+    "category": "instructional_guide",
+    "question": "How do I swap a Multi Device additional device?",
+    "answer": "To change your additional device, remove the Multi Device SIM from the old device and place it in the new one. If the SIM is too large, order a replacement SIM on My Swisscom or use a Micro-SIM or Nano-SIM adapter set (CHF 4.90 each).",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "swap",
+      "Multi",
+      "Device",
+      "additional"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_080",
+    "category": "usage_page",
+    "question": "How can I use Multi Device vs. inOne mobile data?",
+    "answer": "Multi Device uses the main subscription number, allows phone calls, offers unlimited surfing in Switzerland, and costs from CHF 3/month. inOne mobile data is a separate subscription (CHF 49/month), does not allow phone calls, and limits surfing in Switzerland to 30 GB/month before speed reduction.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Multi",
+      "Device",
+      "inOne",
+      "mobile"
+    ]
+  },
+  {
+    "id": "swisscom_faq_081",
+    "category": "faq",
+    "question": "How does WhatsApp work with dual SIM or eSIM?",
+    "answer": "WhatsApp works in the same way with an eSIM as it does with a conventional SIM card. However, when using a dual SIM device, you can only register and use one phone number for WhatsApp on that specific device.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "WhatsApp",
+      "work",
+      "dual",
+      "SIM"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_082",
+    "category": "instructional_guide",
+    "question": "How do I prepare an eSIM device for a new owner?",
+    "answer": "Before giving a device with an active eSIM to someone else, you must reset the device to its factory settings. This action will permanently delete your eSIM profile from the device.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "prepare",
+      "eSIM",
+      "Device",
+      "owner"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_083",
+    "category": "instructional_guide",
+    "question": "How do I fix a faulty eSIM profile?",
+    "answer": "If your eSIM is not working, you must first delete the existing, faulty eSIM profile from your device settings. Only after deleting it should you configure the new profile to ensure only functioning profiles are saved.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "fix",
+      "faulty",
+      "eSIM",
+      "profile"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_084",
+    "category": "instructional_guide",
+    "question": "How do I test WLAN speed?",
+    "answer": "To see in real-time where the WLAN reception is best in your home, use the WLAN speed test feature located within the My Swisscom app.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "test",
+      "WLAN",
+      "speed"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_085",
+    "category": "instructional_guide",
+    "question": "How do I optimise WLAN reception?",
+    "answer": "For optimal WLAN performance, the signal needs an unobstructed path. Place the Internet-Box router in a free-standing position. For the fastest and most reliable WLAN connection, Swisscom recommends switching to the Internet-Box 5 Pro.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "optimise",
+      "WLAN",
+      "reception"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_086",
+    "category": "usage_page",
+    "question": "How can I use Locating the OTO ID?",
+    "answer": "The OTO ID is the unique identification number of your fiber optic socket, functioning like a telephone number. It is printed directly on the fiber optic socket, which is usually located in the living room or hallway.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "locating",
+      "OTO"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_087",
+    "category": "instructional_guide",
+    "question": "How do I measure optical fibre speed?",
+    "answer": "You can test the Internet speed of your fiber optic connection using the official Swisscom speed test. Alternatively, you can use browser-based speed tests such as cnlab Speedtest by following specific steps.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "measure",
+      "optical",
+      "fibre",
+      "speed"
+    ]
+  },
+  {
+    "id": "swisscom_faq_088",
+    "category": "faq",
+    "question": "Why is there no specific date for fiber optic expansion?",
+    "answer": "Swisscom cannot provide a specific completion date for fiber optic network expansion because technical difficulties, local authority objections, or homeowner issues can cause delays. Estimates become more precise as construction progresses and can be checked via the network expansion map.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "why",
+      "specific",
+      "date",
+      "fiber"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_089",
+    "category": "instructional_guide",
+    "question": "How do I change bill delivery methods?",
+    "answer": "New invoices are available online from the 4th or 5th of the month. To receive a paper bill or PDF, change the delivery method in My Swisscom. Sending a bill copy by email costs CHF 4.90, and by post costs CHF 9.90. Postal invoices are sent from the 10th of the month.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "change",
+      "bill",
+      "delivery",
+      "methods"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_090",
+    "category": "instructional_guide",
+    "question": "How do I apply for for bill extensions or installments?",
+    "answer": "You can extend the payment deadline for outstanding Swisscom bills online via My Swisscom. You can also arrange to pay the bill in installments if the total outstanding amount is CHF 100 or more. If these options are not visible in My Swisscom, they are currently unavailable for your account.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "apply",
+      "bill",
+      "extensions",
+      "installments"
+    ]
+  },
+  {
+    "id": "swisscom_faq_091",
+    "category": "faq",
+    "question": "What if my bank doesn't support eBill?",
+    "answer": "If your bank does not currently support eBill integration, you will not be able to pay your Swisscom bills using the eBill method and must select an alternative payment method.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "bank",
+      "doesn",
+      "support",
+      "eBill"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_092",
+    "category": "instructional_guide",
+    "question": "How do I deactivate Swisscom eBill?",
+    "answer": "To deactivate eBill, log into My Swisscom, navigate to Bills > Settings, and change the way bills are sent. Alternatively, go to your online banking portal and remove Swisscom from the eBill menu under the Billing section.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "deactivate",
+      "Swisscom",
+      "eBill"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_093",
+    "category": "instructional_guide",
+    "question": "How do I cancel paper billing?",
+    "answer": "To cancel paper billing and switch to digital invoices, log in to My Swisscom, go to 'Bills', navigate to 'Settings', and then change your billing preferences under 'Invoicing'.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "cancel",
+      "paper",
+      "billing"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_094",
+    "category": "instructional_guide",
+    "question": "How do I grant bill access to third parties?",
+    "answer": "To allow someone else to manage your bills, log in to My Swisscom, go to 'My profile', and under 'Manage permissions', define who can access your bill. The named person receives an email link to accept the permission, and you control whether they see just the bill or the fully itemized statement.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "grant",
+      "bill",
+      "access",
+      "third"
+    ]
+  },
+  {
+    "id": "swisscom_faq_095",
+    "category": "faq",
+    "question": "Why are bills not emailed as PDFs?",
+    "answer": "For security reasons, Swisscom does not send bills as PDF attachments via email by default. However, users who still wish to receive a PDF via email can adjust this preference in their My Swisscom settings.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "why",
+      "bills",
+      "not",
+      "emailed"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_096",
+    "category": "instructional_guide",
+    "question": "How do I log into webmail on external clients?",
+    "answer": "Your standard Swisscom Login provides access to Webmail via the browser. To access Bluewin emails on a desktop client or mobile app (like Outlook), you must use your Bluewin email address as the username and a separate Bluewin email password, which can be found in My Swisscom.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "log",
+      "webmail",
+      "external",
+      "clients"
+    ]
+  },
+  {
+    "id": "swisscom_faq_097",
+    "category": "faq",
+    "question": "Can Passkey be used with a password manager?",
+    "answer": "Depending on the password manager, using a Passkey is already possible. The Passkey function will soon be integrated and available for users within the blue Security & Services password manager.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "passkey",
+      "used",
+      "password",
+      "manager"
+    ]
+  },
+  {
+    "id": "swisscom_faq_098",
+    "category": "faq",
+    "question": "What happens to the Passkey if a device is lost?",
+    "answer": "Your passkey is securely stored locally on your device and protected from unauthorized access by the standard device lock (PIN/biometrics). If you lose your phone and log in on a new device, your passkey will be made available again.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "happens",
+      "passkey",
+      "Device",
+      "lost"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_099",
+    "category": "instructional_guide",
+    "question": "How does number porting when changing providers work?",
+    "answer": "If you want to change providers and keep your existing phone number, contact Swisscom before taking out a new subscription. Swisscom will handle the cancellation process to ensure you do not incur unexpected charges, expenses, or delays.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "number",
+      "porting",
+      "change",
+      "providers"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_100",
+    "category": "instructional_guide",
+    "question": "How do I cancel a contract due to moving abroad?",
+    "answer": "If you move abroad, you can cancel your Swisscom contract prematurely using the online cancellation form. You must provide a cancellation confirmation document from your Swiss municipality. Fees may still apply depending on the minimum contract term and promotional discounts selected.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "cancel",
+      "contract",
+      "due",
+      "move"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_101",
+    "category": "company_info",
+    "question": "What should I know about Financial Outlook for 2025: Revenue and EBITDAaL?",
+    "answer": "For the 2025 financial year, Swisscom expects revenue of around CHF 15.0 to CHF 15.2 billion and an EBITDAaL of around CHF 5.0 billion.",
+    "language": "en",
+    "tags": [
+      "company",
+      "financial",
+      "outlook",
+      "2025",
+      "revenue"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_102",
+    "category": "company_info",
+    "question": "What should I know about Financial Outlook for 2025: Expenditure and Dividend?",
+    "answer": "For 2025, Swisscom expects capital expenditure between CHF 3.1 billion and CHF 3.2 billion, and a debt ratio (net debt/EBITDA) of around 2.4x. If targets are achieved, Swisscom will propose increasing the dividend from CHF 22 to CHF 26 per share at the 2026 Annual General Meeting.",
+    "language": "en",
+    "tags": [
+      "company",
+      "financial",
+      "outlook",
+      "2025",
+      "expenditure"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_103",
+    "category": "company_info",
+    "question": "What should I know about Italy Segment Financials Q3 2025?",
+    "answer": "In the Italy segment, Q3 2025 pro forma revenue fell 1.0% to EUR 5,383 million. Revenue from residential customers decreased 2.8% to EUR 2,494 million, while business customer revenue remained stable at EUR 2,359 million. EBITDAaL fell by 7.1% to EUR 1,293 million on an adjusted basis.",
+    "language": "en",
+    "tags": [
+      "company",
+      "italy",
+      "segment",
+      "financials",
+      "2025"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_104",
+    "category": "company_info",
+    "question": "What should I know about Fastweb + Vodafone Operational Performance 2025?",
+    "answer": "As of September 2025, Fastweb + Vodafone covered 54% of households and businesses in Italy with optical fibre, and the mobile network reached 87% of the population with 5G. During a test in October 2025, they achieved a peak speed of 2.5 Gbps on the commercial 5G network.",
+    "language": "en",
+    "tags": [
+      "company",
+      "fastweb",
+      "Vodafone",
+      "operational",
+      "performance"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_105",
+    "category": "company_info",
+    "question": "What should I know about iO App Marketing and Historical Context?",
+    "answer": "In 2014, soul diva Tina Turner, a long-time resident of Switzerland, advertised the iO app in a commercial. The app also saw a temporary increase in downloads in the wake of the NSA scandal.",
+    "language": "en",
+    "tags": [
+      "company",
+      "app",
+      "marketing",
+      "historical",
+      "context"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_106",
+    "category": "company_info",
+    "question": "What should I know about Swisscom Innovation Ecosystem: nova and Tapit?",
+    "answer": "Swisscom uses the beta label 'nova' to launch innovations faster via trial-and-error. Prior technologies developed by Swisscom, such as the payment app Tapit, evolved into Paymit and subsequently the new Twint app.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Swisscom",
+      "innovation",
+      "ecosystem",
+      "nova"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_107",
+    "category": "company_info",
+    "question": "What should I know about Swisscom Digital Business Start-up Examples?",
+    "answer": "Swisscom uses an open innovation approach with start-ups. Examples of resulting products include digital fertility monitors (with potential for digital contraception), voice recognition in different dialects for the Swisscom TV remote, and organic substitutes for pesticides used on telephone masts.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Swisscom",
+      "digital",
+      "Business",
+      "start"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_108",
+    "category": "usage_page",
+    "question": "How can I use SAP Crystal Reports vs Tableau Integration?",
+    "answer": "SAP Crystal Reports offers complete integration into the SAP Business Objects Suite, allowing almost the full range of functions to be integrated into control software. This level of full integration would not be possible with other reporting tools such as Tableau.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "SAP",
+      "crystal",
+      "reports",
+      "tableau"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_109",
+    "category": "instructional_guide",
+    "question": "How do I use Multi Device Activation on Samsung Smartwatches?",
+    "answer": "Requirements: A Samsung smartphone with Android OS 5.0 or later and a Swisscom Login. - Step 1: Open the Samsung Galaxy Wearable app on the smartphone and select the device to pair. - Step 2: The app will guide you through activation and take you to the Swisscom Cockpit. - Step 3: Log in, click 'Add additional device', check the order, and confirm.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "Multi",
+      "Device",
+      "activation",
+      "Samsung"
+    ]
+  },
+  {
+    "id": "swisscom_faq_110",
+    "category": "faq",
+    "question": "Which older mobile subscriptions include Multi Device?",
+    "answer": "The Multi Device options are available with older subscriptions including Swiss mobile flat, inOne XS-XL, and young, as well as current blue Mobile, inOne premium, basic Mobile, and blue Kids Mobile subscriptions.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "which",
+      "older",
+      "mobile",
+      "subscriptions"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_111",
+    "category": "usage_page",
+    "question": "How can I use Swisscom Cockpit: Callfilter Setup?",
+    "answer": "In addition to roaming and prepaid features, the Swisscom Cockpit allows users to configure the Callfilter. This feature can be turned on to actively block unsolicited and unwanted calls.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Swisscom",
+      "Cockpit",
+      "callfilter",
+      "setup"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_112",
+    "category": "instructional_guide",
+    "question": "How do I activate 24h Speed+ data package via SMS?",
+    "answer": "To activate the one-day 24h Speed+ (5GB) package, which provides a large data volume and high speed for a single day, send an SMS with the keyword START DATASPEEDPLUS to the number 444.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "activate",
+      "24h",
+      "Speed+",
+      "data"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_113",
+    "category": "instructional_guide",
+    "question": "How do I manage roaming tariff SMS notifications?",
+    "answer": "To activate the SMS information service providing details of current roaming tariffs in the country you are visiting, send START RSMS to 444. To deactivate it, text STOP RSMS to 444.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "manage",
+      "roaming",
+      "tariff",
+      "SMS"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_114",
+    "category": "instructional_guide",
+    "question": "How do I manage chargeable action SMS notifications?",
+    "answer": "To receive an SMS notification after a chargeable action occurs on your account, text START CALLINFO to 444. To stop these notifications, text STOP CALLINFO to 444.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "manage",
+      "chargeable",
+      "action",
+      "SMS"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_115",
+    "category": "instructional_guide",
+    "question": "How do I set up TV-box LED status colors during?",
+    "answer": "When setting up your router, the connected TV-Box indicates its status via LED: A steady white LED means the TV-Box is switched on. If the LED does not light up, the TV-Box does not have power. A steady red LED means it is on standby. A flashing blue LED means the TV-Box is starting up.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "box",
+      "LED",
+      "status",
+      "colors"
+    ]
+  },
+  {
+    "id": "swisscom_faq_116",
+    "category": "faq",
+    "question": "What is the minimum contract term for discounted devices?",
+    "answer": "While most Swisscom contracts have a minimum term of 12 months, some subscriptions that include a discounted device (such as a smartphone) may require a minimum contract term of 24 months.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "minimum",
+      "contract",
+      "term",
+      "discounted"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_117",
+    "category": "instructional_guide",
+    "question": "How do I switch from mobile subscription to prepaid?",
+    "answer": "If your minimum contract period has ended, you can switch to a Prepaid deal by cancelling your contract with a 60-day notice period. Business customers must first transfer to a residential contract before they can switch to Prepaid.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "switch",
+      "mobile",
+      "subscription",
+      "prepaid"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_118",
+    "category": "usage_page",
+    "question": "How can I use Buying Prepaid Packages for Use Abroad?",
+    "answer": "Users with a prepaid device can buy specific roaming add-on packages for browsing, calls, and text messaging for use abroad directly within the Swisscom Cockpit.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "buying",
+      "prepaid",
+      "packages",
+      "abroad"
+    ]
+  },
+  {
+    "id": "swisscom_faq_119",
+    "category": "faq",
+    "question": "How am I notified of a new eBill?",
+    "answer": "Newly received eBill invoices will appear directly in your e-banking portal. You can also choose to be notified by e-mail; the settings for these notifications are located in the eBill portal.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "notified",
+      "eBill"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_120",
+    "category": "instructional_guide",
+    "question": "How do I cancel subscriptions in the event of death?",
+    "answer": "To cancel or transfer the existing contract of a deceased person, you must use the specific online form provided by Swisscom to make the process as quick and easy as possible.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "cancel",
+      "subscriptions",
+      "event",
+      "death"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_121",
+    "category": "instructional_guide",
+    "question": "How do I unpair smartwatches for Multi Device transfer?",
+    "answer": "To give your smartwatch to someone else: - Apple Watch: Open the Apple Watch app on your iPhone, tap 'My watch', tap the top of the display, tap 'Info', and select 'Unpair Apple Watch'. - Samsung Watch: Go to 'Settings', then 'General', and select 'Reset'.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "unpair",
+      "smartwatches",
+      "Multi",
+      "Device"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_122",
+    "category": "instructional_guide",
+    "question": "What should I do about a stolen Multi Device smartwatch?",
+    "answer": "If your smartwatch is stolen, you must block your eSIM profile immediately at cockpit.swisscom.ch. Since the device does not have a SIM PIN, you should secure your smartwatch with a personal device code during initial setup to prevent unauthorized access.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "action",
+      "stolen",
+      "Multi",
+      "Device"
+    ]
+  },
+  {
+    "id": "swisscom_faq_123",
+    "category": "faq",
+    "question": "How many devices are included in blue Mobile L and inOne premium?",
+    "answer": "With blue Mobile L, you can use 3 additional smartphones and 1 smartwatch free of charge. With inOne mobile premium, you can use 3 smartphones and 2 smartwatches free of charge. The 'Watches & Wearables' option is included in these subscriptions.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "many",
+      "devices",
+      "included",
+      "blue"
+    ]
+  },
+  {
+    "id": "swisscom_faq_124",
+    "category": "faq",
+    "question": "Can I use VoLTE roaming abroad?",
+    "answer": "VoLTE roaming allows you to make calls in countries without a 2G or 3G network. You can check if your specific device supports VoLTE roaming while travelling by looking in the Swisscom Cockpit.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "VoLTE",
+      "roaming",
+      "abroad"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_125",
+    "category": "instructional_guide",
+    "question": "How do I restore full access after paying the outstanding bill?",
+    "answer": "If services were suspended due to an unpaid bill, log in to My Swisscom and pay via Visa/Mastercard or TWINT. You will regain full access to your services within two hours. If your phone does not reconnect to the network, turn the phone off briefly and back on again.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "restore",
+      "full",
+      "access",
+      "after"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_126",
+    "category": "usage_page",
+    "question": "How can I use Smartwatch Roaming Compatibility for Multi Device?",
+    "answer": "Apple Watches (from watchOS 9.1 with Apple Watch Series 5, SE, Ultra, and later) and Samsung Galaxy Watches support international roaming via Multi Device. To use this feature, the specific requirements for VoLTE Roaming must be met.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "smartwatch",
+      "roaming",
+      "compatibility",
+      "Multi"
+    ]
+  },
+  {
+    "id": "swisscom_faq_127",
+    "category": "faq",
+    "question": "Will I receive roaming pricing SMS on my smartwatch?",
+    "answer": "Some wearable devices cannot receive a roaming SMS. Consequently, you may not receive an automated SMS containing price information for using the device abroad. You must check the tariff overview online instead.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "receive",
+      "roaming",
+      "pricing",
+      "SMS"
+    ]
+  },
+  {
+    "id": "swisscom_faq_128",
+    "category": "faq",
+    "question": "What should I know about setting up two-factor authentication (2FA) with a foreign number?",
+    "answer": "You can use two-factor authentication with most foreign mobile numbers. However, you cannot set this up yourself through the standard portal; you must contact Swisscom support directly for assistance.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "setting",
+      "two",
+      "factor",
+      "authentication"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_129",
+    "category": "instructional_guide",
+    "question": "What to do if you lose your 2FA Mobile Phone?",
+    "answer": "Because your Swisscom login is tied to one specific mobile number or device, you cannot authenticate yourself if you lose the phone used for 2FA. In this situation, you must contact Swisscom support for help.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "lose",
+      "2FA",
+      "mobile",
+      "phone"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_130",
+    "category": "company_info",
+    "question": "What should I know about Discontinuation of Bank Direct Debit (LSV)?",
+    "answer": "The Swiss financial center will officially discontinue the bank direct debit procedure (LSV) on September 30, 2028. Due to this phase-out, Swisscom will only accept new LSV registrations until the end of 2026, recommending eBill or PostFinance Direct Debit instead.",
+    "language": "en",
+    "tags": [
+      "company",
+      "discontinuation",
+      "bank",
+      "direct",
+      "debit"
+    ]
+  },
+  {
+    "id": "swisscom_faq_131",
+    "category": "faq",
+    "question": "Why is my first bill for an additional subscription higher?",
+    "answer": "If you take out an additional subscription as an existing customer, your next Swisscom bill will be higher. This is because it consolidates the costs for your pre-existing subscriptions plus the pro-rata and ongoing costs for the new subscription.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "why",
+      "first",
+      "bill",
+      "additional"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_132",
+    "category": "usage_page",
+    "question": "How can I use Final Bill Following Subscription Cancellation?",
+    "answer": "On your final Swisscom bill generated after the cancellation of your subscription, you will only be charged for the specific services you actually used during the last month prior to the termination date.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "final",
+      "bill",
+      "following",
+      "subscription"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_133",
+    "category": "usage_page",
+    "question": "How can I use Automatic Cancellation of Multi Device Options?",
+    "answer": "The Multi Device option is directly tied to a main contract. If the main contract (e.g., the existing inOne mobile contract for the master device) is cancelled, the associated Multi Device option is also cancelled automatically.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "automatic",
+      "cancellation",
+      "Multi",
+      "Device"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_134",
+    "category": "instructional_guide",
+    "question": "How do I manage the Multi Device calls function?",
+    "answer": "You can manage the 'calls' function for your additional Multi Device hardware in the device settings within the Swisscom Cockpit. Note that current costs and inclusive units are shown for the overall subscription; usage is not broken down per individual device.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "manage",
+      "Multi",
+      "Device",
+      "calls"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_135",
+    "category": "instructional_guide",
+    "question": "How do I use Automated WLAN Setup for Computers?",
+    "answer": "To connect a computer to your Swisscom WLAN without manually entering network details, you can download the free My Swisscom Assistant, which will set up the WLAN on your computer automatically.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "automated",
+      "WLAN",
+      "setup",
+      "computers"
+    ]
+  },
+  {
+    "id": "swisscom_faq_136",
+    "category": "faq",
+    "question": "Can Swisscom reset my forgotten device screen lock code?",
+    "answer": "No, you set the device code for the screen lock on your smartphone or tablet yourself. Swisscom has no influence over local device security and cannot reset this code for you.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "Swisscom",
+      "reset",
+      "forgotten",
+      "Device"
+    ]
+  },
+  {
+    "id": "swisscom_faq_137",
+    "category": "faq",
+    "question": "What should I do if my phone is stolen to prevent financial loss?",
+    "answer": "If your phone is stolen and used, you must report the theft to the police immediately. Swisscom also highly recommends taking out an Easy Protection insurance policy to cover such incidents.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "should",
+      "phone",
+      "stolen",
+      "prevent"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_138",
+    "category": "instructional_guide",
+    "question": "How do I navigate to dual SIM settings?",
+    "answer": "To manage Dual SIM functions on your device: - Apple: Navigate to Settings, then Mobile data, and select the relevant SIM. - Samsung: Navigate to Settings, then Connections, then SIM-Manager, and select the relevant SIM.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "navigate",
+      "dual",
+      "SIM",
+      "settings"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_139",
+    "category": "company_info",
+    "question": "What should I know about Q3 2025 Reported Financial Key Figures?",
+    "answer": "The Swisscom Group reported the following financial key figures for the first nine months of 2025 (1.1.-30.9.2025) compared to 2024: Revenue was CHF 11,175 million (up 36.9%). EBITDAaL was CHF 3,777 million (up 17.3%). Capital expenditure was CHF 2,171 million (up 25.4%). Operating free cash flow was CHF 1,606 million (up 7.8%). Net income fell to CHF 988 million (down 23.0%).",
+    "language": "en",
+    "tags": [
+      "company",
+      "2025",
+      "reported",
+      "financial",
+      "key"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_140",
+    "category": "company_info",
+    "question": "What should I know about Q3 2025 Pro Forma Financial Key Figures?",
+    "answer": "Assuming Vodafone Italia was consolidated as of 1 January 2024, the pro forma financial figures for the first nine months of 2025 are: Revenue of CHF 11,175 million (down 2.1%). EBITDAaL of CHF 3,777 million (down 4.8%). Capital expenditure of CHF 2,171 million (down 7.4%). Operating free cash flow of CHF 1,606 million (down 1.0%).",
+    "language": "en",
+    "tags": [
+      "company",
+      "2025",
+      "pro",
+      "forma",
+      "financial"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_141",
+    "category": "company_info",
+    "question": "What should I know about Q3 2025 Operational Performance Lines?",
+    "answer": "Pro forma operational performance as of 30.9.2025 includes the following access lines in thousands: Mobile Switzerland: 6,416 (up 2.2%). Broadband Switzerland: 1,942 (down 1.6%). blue TV Switzerland: 1,468 (down 2.1%). Wholesale Switzerland: 763 (up 5.7%). Mobile Italy: 20,168 (up 0.3%). Broadband Italy: 5,759 (down 3.1%). Wholesale Italy broadband: 1,063 (up 27.8%).",
+    "language": "en",
+    "tags": [
+      "company",
+      "2025",
+      "operational",
+      "performance",
+      "lines"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_142",
+    "category": "company_info",
+    "question": "What should I know about Swisscom Forward-Looking Statements Disclaimer?",
+    "answer": "Swisscom disclaims any intention or obligation to update and revise any forward-looking statements in their financial notifications, whether as a result of new information, future events, or otherwise. Actual future results may differ materially due to market conditions, currency fluctuations, or actions of governmental regulators.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Swisscom",
+      "forward",
+      "looking",
+      "statements"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_143",
+    "category": "usage_page",
+    "question": "How can I use Mobile Subscription Loyalty Offers?",
+    "answer": "Customers who extend their current mobile subscription may have access to attractive loyalty offers, such as up to CHF 1,000 off the price of a new smartphone. These discounted smartphone offers and loyalty discounts are accessible in the personal Benefits area in My Swisscom.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "mobile",
+      "subscription",
+      "loyalty",
+      "offers"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_144",
+    "category": "usage_page",
+    "question": "How can I use Swisscom Buyback Program?",
+    "answer": "Instead of relying solely on loyalty offers, another way to save on the purchase price of a new mobile phone is to trade in your old phone using the Swisscom Buyback program.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Swisscom",
+      "buyback",
+      "program"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_145",
+    "category": "usage_page",
+    "question": "How can I use Digital Subscription Advice Contact?",
+    "answer": "Customers requiring digital subscription advice, including inquiries about roaming packages or changing Internet/TV subscriptions, can reach Swisscom support directly by calling 0800 820 450.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "digital",
+      "subscription",
+      "advice",
+      "contact"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_146",
+    "category": "instructional_guide",
+    "question": "What are the requirements for pausing a mobile subscription?",
+    "answer": "To successfully pause a mobile subscription for 2 to 12 months, the user must meet three requirements: - 1: Must be a Residential Customer. - 2: Must have no active mobile phone instalment plan (it must be cancelled in My Swisscom first). - 3: The subscription may only be suspended once during the minimum contract period.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "requirements",
+      "pausing",
+      "mobile",
+      "subscription"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_147",
+    "category": "instructional_guide",
+    "question": "How do I cancel a Netflix subscription?",
+    "answer": "If your Netflix subscription is billed and managed through Swisscom, you do not need to contact Netflix directly; you can cancel the service directly within the My Swisscom portal.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "cancel",
+      "Netflix",
+      "subscription"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_148",
+    "category": "instructional_guide",
+    "question": "How do I redeem prepaid vouchers via 444?",
+    "answer": "To top up your own prepaid number, text 'VOUCHER' followed by the 14-digit code to 444 (e.g., VOUCHER 12345678912345). To top up another mobile number, text 'VOUCHER', the 14-digit code, and the receiving mobile number to 444 (e.g., VOUCHER 12345678912345 0791234567).",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "redeem",
+      "prepaid",
+      "vouchers",
+      "444"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_149",
+    "category": "instructional_guide",
+    "question": "How do I activate the CHF 5.- advance payment?",
+    "answer": "If you have run out of credit on your Prepaid account but need to use your mobile immediately, Swisscom will provide a CHF 5.- advance. Send the keyword 'ADVANCE' via SMS to 444. This emergency service costs 50 centimes, which will be automatically deducted from your balance the next time you top up your credit.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "activate",
+      "CHF",
+      "advance",
+      "payment"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_150",
+    "category": "instructional_guide",
+    "question": "How do I activate prepaid plus via SMS?",
+    "answer": "To activate the Prepaid Plus option on your account without using the online Cockpit, send an SMS with the exact keyword 'START PREPAID PLUS' to the number 444.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "activate",
+      "prepaid",
+      "plus",
+      "SMS"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_151",
+    "category": "instructional_guide",
+    "question": "How do I manage prepaid kids monthly sponsorship via 444?",
+    "answer": "Sponsorship is only possible from parents to their underage child. - Step 1: To activate monthly sponsorship, text 'START SPONSOR', the child's mobile number, and the amount to 444 (e.g., START SPONSOR 0791234567 20). - Step 2: To deactivate it, text 'STOP SPONSOR' and the child's mobile number to 444. - Step 3: To send a one-off credit (minimum CHF 5.-), text 'PAYMENT', the child's mobile number, and the amount to 444.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "manage",
+      "prepaid",
+      "kids",
+      "monthly"
+    ]
+  },
+  {
+    "id": "swisscom_faq_152",
+    "category": "faq",
+    "question": "Why can't I see all my products in My Swisscom?",
+    "answer": "If you cannot find specific products in your dashboard, you may have inadvertently created several different Swisscom Logins for your various services, such as blue TV, Bluewin e-mail, or mobile subscriptions. This causes different products to be associated with different Logins rather than a single unified view.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "why",
+      "see",
+      "all",
+      "products"
+    ]
+  },
+  {
+    "id": "swisscom_faq_153",
+    "category": "faq",
+    "question": "Is Passkey or Two-Factor Authentication (2FA) better?",
+    "answer": "Passkey is considered a form of 2-factor authentication. Swisscom recommends Passkey over traditional 2FA because it works in seconds, utilizes your biometric features to offer additional protection, and entirely eliminates the need for a password.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "passkey",
+      "two",
+      "factor",
+      "authentication"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_154",
+    "category": "usage_page",
+    "question": "How can I use Digital Assistant Sam?",
+    "answer": "For immediate digital support, customers can utilize 'Sam', the digital assistant chatbot available on the Swisscom website, which is programmed to help with common questions regarding Swisscom products and troubleshooting.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "digital",
+      "assistant",
+      "sam"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_155",
+    "category": "usage_page",
+    "question": "How can I use Swisscom Community Support?",
+    "answer": "If automated tools do not resolve an issue, users can seek personal help from experienced Swisscom customers through the Swisscom Community platform, which operates on a 'Customers help customers' model.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Swisscom",
+      "community",
+      "support"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_156",
+    "category": "instructional_guide",
+    "question": "How do I optimize 10 gbit/s fibre connections?",
+    "answer": "To ensure you receive the maximum possible speed on a 10 Gbit/s fibre connection, do not rely on older computer hardware or outdated cables. You must use modern accessories, specifically CAT 6a Ethernet cables, gigabit switches, and supported WLAN-Boxes, to prevent the connection from bottlenecking.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "optimize",
+      "gbit",
+      "fibre",
+      "connections"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_157",
+    "category": "usage_page",
+    "question": "How can I use Maximum External Speedtest Measurements for Internet-Box 3 and 5?",
+    "answer": "When using an external, browser-based speed test on an optical fibre connection, the maximum speed you can measure on an Internet-Box 3 or Internet-Box 5 connected with an Ethernet cable to the 2.5 Gbit/s port is physically capped at 2.3 Gbit/s.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "maximum",
+      "external",
+      "speedtest",
+      "measurements"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_158",
+    "category": "usage_page",
+    "question": "How can I use Maximum External Speedtest Measurements for 10 Gbit/s Ports?",
+    "answer": "When using an external speed test on an Internet-Box 4, 5, or 5 Pro connected with an Ethernet CAT 6a cable directly to the 10 Gbit/s port, the maximum measurable speed is 8 Gbit/s. When uploading and downloading simultaneously, this speed may be further limited to 6 Gbit/s.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "maximum",
+      "external",
+      "speedtest",
+      "measurements"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_159",
+    "category": "company_info",
+    "question": "What should I know about 5G FWA Leadership Quote?",
+    "answer": "Friederike Hoffmann, Head of Connected Business Solutions at Swisscom, states that 5G FWA offers great potential for business customers to benefit from the fastest Internet at their sites.",
+    "language": "en",
+    "tags": [
+      "company",
+      "FWA",
+      "leadership",
+      "quote"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_160",
+    "category": "company_info",
+    "question": "What should I know about Corporate News Publications Metadata?",
+    "answer": "Swisscom corporate articles feature specific authors and dates: Bonvillars data centre by Armin Schädeli (17 Dec 2024); Q3 2025 results by Sepp Huber (6 Nov 2025); iO app discontinuation by Roger Baur (17 May 2017); SAP Business Objects by Oliver Maegert (20 Feb 2018); Training model by Fabienne Maier (6 Jul 2021).",
+    "language": "en",
+    "tags": [
+      "company",
+      "corporate",
+      "news",
+      "publications",
+      "metadata"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_161",
+    "category": "usage_page",
+    "question": "How can I use My Swisscom App & Newsletter Benefits?",
+    "answer": "The My Swisscom App provides easy access to products and invoices. The Swisscom Newsletter allows customers to receive exclusive discounts and offers.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Swisscom",
+      "app",
+      "newsletter",
+      "benefits"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_162",
+    "category": "usage_page",
+    "question": "How can I use Swisscom Support Channels?",
+    "answer": "Swisscom offers multiple support channels: 'Manage in My Swisscom' for direct account management; 'Arrange a callback' to book a time slot with a specialist; and 'Chat with Swisscom' to use the digital assistant Sam.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Swisscom",
+      "support",
+      "channels"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_163",
+    "category": "instructional_guide",
+    "question": "What is the WPS button sequence?",
+    "answer": "To use WPS on a Swisscom Internet-Box, press the plus button (+) on the router, then activate the WPS function on the connecting device within exactly 2 minutes.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "WPS",
+      "button",
+      "sequence"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_164",
+    "category": "instructional_guide",
+    "question": "How do I connect a WLAN-box?",
+    "answer": "To connect a WLAN-Box to the Internet-Box, switch on the WLAN-Box and press the Plus (+) button on both devices to start the connection automatically.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "connect",
+      "WLAN",
+      "box"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_165",
+    "category": "usage_page",
+    "question": "How can I use blue Mobile M International Charges?",
+    "answer": "Not all subscriptions include international calls; for example, with the blue Mobile M subscription, customers will be charged for calls made from Switzerland to the EU, UK, USA, and Canada.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "blue",
+      "mobile",
+      "international",
+      "charges"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_166",
+    "category": "usage_page",
+    "question": "How can I use Apple Watch Series 4+ for Kids?",
+    "answer": "An Apple Watch from Series 4 onwards can be used with a blue Kids Watch or an inOne mobile care subscription to provide a separate phone number, requiring an iPhone with an integrated SIM for activation.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Apple",
+      "Watch",
+      "series",
+      "kids"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_167",
+    "category": "company_info",
+    "question": "What should I know about IFRS Alternative Performance Measures?",
+    "answer": "Swisscom utilizes various alternative performance measures in its financial reporting; the definition and reconciliation of values according to IFRS are detailed in the Interim Report as of 30 September 2025.",
+    "language": "en",
+    "tags": [
+      "company",
+      "IFRS",
+      "alternative",
+      "performance",
+      "measures"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_168",
+    "category": "company_info",
+    "question": "What should I know about iO Discontinuation Employee Impact?",
+    "answer": "The discontinuation of the iO app affected around 10 colleagues, for whom Swisscom sought internal solutions, alongside a social plan for potential terminations.",
+    "language": "en",
+    "tags": [
+      "company",
+      "discontinuation",
+      "employee",
+      "impact"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_169",
+    "category": "company_info",
+    "question": "What should I know about iO App Download Spike?",
+    "answer": "The iO app experienced a temporary increase in downloads in the wake of the NSA scandal due to its Swiss-based data storage, though it was insufficient for long-term viability.",
+    "language": "en",
+    "tags": [
+      "company",
+      "app",
+      "download",
+      "spike"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_170",
+    "category": "company_info",
+    "question": "What should I know about Swisscom Open Innovation: Pesticide Substitute?",
+    "answer": "Through open innovation and start-up collaboration, Swisscom developed an organic substitute for pesticides used specifically on telephone masts.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Swisscom",
+      "open",
+      "innovation",
+      "pesticide"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_171",
+    "category": "company_info",
+    "question": "What should I know about Swisscom StartUp Challenge: Fertility Monitor?",
+    "answer": "During a past StartUp Challenge, Swisscom discovered a company producing digital fertility monitors, technology that holds future potential for digital contraception.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Swisscom",
+      "StartUp",
+      "challenge",
+      "fertility"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_172",
+    "category": "usage_page",
+    "question": "How can I use SAP BO Central Database Architecture?",
+    "answer": "The ideal SAP BO architecture features a central database system (productive or data warehouse) where the SAP BO Suite manages access, keeping interfaces maintainable.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "SAP",
+      "central",
+      "database",
+      "architecture"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_173",
+    "category": "usage_page",
+    "question": "How can I use SAP BO Database Access Reduction?",
+    "answer": "Using SAP BO publications reduces the total number of database accesses because users receive tailored reports automatically and do not have to send manual processing requests.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "SAP",
+      "database",
+      "access",
+      "reduction"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_174",
+    "category": "usage_page",
+    "question": "How can I use SAP Crystal Reports Target Audience?",
+    "answer": "Due to its capability to create both simple and extremely detailed reports, SAP Crystal Reports is suitable for both inexperienced users and users with years of experience.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "SAP",
+      "crystal",
+      "reports",
+      "target"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_175",
+    "category": "company_info",
+    "question": "What should I know about Apprenticeship Guiding Principle?",
+    "answer": "The daily work of Swisscom apprentices is accompanied by the guiding principle 'I WANT', which motivates them to take on challenges and grow.",
+    "language": "en",
+    "tags": [
+      "company",
+      "apprenticeship",
+      "guiding",
+      "principle"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_176",
+    "category": "company_info",
+    "question": "What should I know about Apprenticeship Project Definitions?",
+    "answer": "Projects for apprentices can be classic, self-contained tasks (e.g., creating a website, designing a flyer) or ongoing process responsibilities (e.g., shop customer service, first-level support).",
+    "language": "en",
+    "tags": [
+      "company",
+      "apprenticeship",
+      "project",
+      "definitions"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_177",
+    "category": "company_info",
+    "question": "What should I know about Apprenticeship Project Tenders?",
+    "answer": "All Swisscom employees can post projects on the virtual marketplace, defining the desired start time, duration, competencies to be acquired, and any required prior knowledge.",
+    "language": "en",
+    "tags": [
+      "company",
+      "apprenticeship",
+      "project",
+      "tenders"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_178",
+    "category": "instructional_guide",
+    "question": "How do I handle SIM replacement abroad?",
+    "answer": "If a physical SIM is lost while abroad, users must order an eSIM via My Swisscom instead of a physical replacement, as Swisscom will not ship SIM cards internationally.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "handle",
+      "SIM",
+      "replacement",
+      "abroad"
+    ]
+  },
+  {
+    "id": "swisscom_faq_179",
+    "category": "faq",
+    "question": "What should I know about Easy protection insurance?",
+    "answer": "Swisscom explicitly recommends that customers take out an Easy Protection insurance policy to safeguard against the financial consequences of a stolen or misused mobile phone.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "Easy",
+      "protection",
+      "insurance"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_180",
+    "category": "usage_page",
+    "question": "How can I use Community Help Platform?",
+    "answer": "The 'Help from customers' support option directs users to a community forum where they can get personal answers and troubleshooting advice directly from experienced Swisscom customers.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "community",
+      "help",
+      "platform"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_181",
+    "category": "instructional_guide",
+    "question": "What should I do if I forget my device codes?",
+    "answer": "If a device screen lock code is forgotten, Swisscom cannot assist; users must consult the specific manufacturer instructions for Apple or Samsung devices to perform a reset.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "forgotten",
+      "Device",
+      "codes"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_182",
+    "category": "instructional_guide",
+    "question": "How do I trigger SIM PIN on eSIM?",
+    "answer": "Because eSIMs do not have a SIM PIN by default, users wishing to set one must go to device settings, enter a wrong PIN three times to trigger the PUK lock, and then use the PUK from My Swisscom to set a new PIN.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "trigger",
+      "SIM",
+      "PIN",
+      "eSIM"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_183",
+    "category": "usage_page",
+    "question": "How can I use Dual SIM WhatsApp Limitation?",
+    "answer": "When utilizing a dual SIM setup on a single device, users can only register and use one of their phone numbers for WhatsApp.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "dual",
+      "SIM",
+      "WhatsApp",
+      "limitation"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_184",
+    "category": "instructional_guide",
+    "question": "How do I find the OTO number?",
+    "answer": "Before setting up a fiber optic connection, users must locate their OTO number, which is printed directly on the physical fiber optic socket installed in the home.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "find",
+      "OTO",
+      "number"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_185",
+    "category": "instructional_guide",
+    "question": "What is the router LED troubleshooting step?",
+    "answer": "If the LEDs on the Internet-Box router flash red during setup, users should immediately utilize the digital support assistant for step-by-step troubleshooting solutions.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "router",
+      "LED",
+      "troubleshoot",
+      "step"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_186",
+    "category": "usage_page",
+    "question": "How can I use My Swisscom Assistant Software?",
+    "answer": "The free My Swisscom Assistant software can be downloaded to a PC to automatically configure and set up the computer's connection to the Swisscom WLAN.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Swisscom",
+      "assistant",
+      "software"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_187",
+    "category": "instructional_guide",
+    "question": "How do I use WPS Time Limit?",
+    "answer": "When connecting a device via Wi-Fi Protected Setup (WPS), the user has a strict 2-minute window to activate WPS on the connecting device after pressing the button on the router.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "WPS",
+      "time",
+      "limit"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_188",
+    "category": "usage_page",
+    "question": "How can I use Recommended Browser Speed Test?",
+    "answer": "For users wishing to perform a browser-based speed test rather than using the My Swisscom app, Swisscom recommends following specific steps to use the cnlab Speedtest.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "recommended",
+      "browser",
+      "speed",
+      "test"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_189",
+    "category": "usage_page",
+    "question": "How can I use 10 Gbit/s Subscription Requirements?",
+    "answer": "To access speeds of up to 10 Gbit/s on the Fibre to the Home (FTTH) network, a customer must be subscribed to either a blue Internet or an inOne SME Business Internet L plan.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "gbit",
+      "subscription",
+      "requirements"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_190",
+    "category": "company_info",
+    "question": "What should I know about Fibre Bandwidth Reservation?",
+    "answer": "On a 10 Gbit/s connection, 15% of the total bandwidth is permanently reserved by the system to ensure the quality of the transmission, capping the usable speed at 8 Gbit/s.",
+    "language": "en",
+    "tags": [
+      "company",
+      "fibre",
+      "bandwidth",
+      "reservation"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_191",
+    "category": "instructional_guide",
+    "question": "How do I use the paper bill details checkbox?",
+    "answer": "Customers receiving a physical paper bill must explicitly select the 'Bill details' checkbox in the delivery settings within My Swisscom to receive the itemized breakdown from page 3 onwards.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "paper",
+      "bill",
+      "details",
+      "checkbox"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_192",
+    "category": "usage_page",
+    "question": "How can I use Value-Added Services Billing?",
+    "answer": "Costs for value-added services, including app purchases, digital music, snacks, or premium calls to 0900 numbers paid via Swisscom Pay, are categorized together on the monthly bill.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "value",
+      "added",
+      "services",
+      "billing"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_193",
+    "category": "usage_page",
+    "question": "How can I use First Bill Calculation?",
+    "answer": "A customer's very first Swisscom bill includes pro-rata costs calculated precisely from the date of subscription activation, combined with the full standard fees for the upcoming month.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "first",
+      "bill",
+      "calculation"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_194",
+    "category": "usage_page",
+    "question": "How can I use Final Bill Calculation?",
+    "answer": "The final bill generated after a contract cancellation will only contain charges for the exact services utilized during the final active month prior to termination.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "final",
+      "bill",
+      "calculation"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_195",
+    "category": "company_info",
+    "question": "What should I know about LSV Phase-Out Timeline?",
+    "answer": "The direct debit procedure bank (LSV) is being phased out across the Swiss financial center by 30 September 2028, with Swisscom halting new registrations by the end of 2026.",
+    "language": "en",
+    "tags": [
+      "company",
+      "LSV",
+      "phase",
+      "out",
+      "timeline"
+    ]
+  },
+  {
+    "id": "swisscom_faq_196",
+    "category": "faq",
+    "question": "What should I know about unsupported eBill banks?",
+    "answer": "If a customer's specific bank does not support the eBill standard, they are entirely excluded from using Swisscom eBill and must manually select an alternative payment method.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "unsupported",
+      "eBill",
+      "banks"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_197",
+    "category": "instructional_guide",
+    "question": "How do I revoke third-party bill access?",
+    "answer": "Permission granted to a third party to view or pay a Swisscom bill can be managed and revoked at any time by the account holder via the 'Manage permissions' section in My Swisscom.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "revoke",
+      "third",
+      "party",
+      "bill"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_198",
+    "category": "instructional_guide",
+    "question": "Can I use 2FA with Foreign Numbers?",
+    "answer": "While two-factor authentication supports most foreign mobile numbers, the online self-service portal prevents users from setting this up themselves; they must call customer support to activate it.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "2FA",
+      "foreign",
+      "numbers"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_199",
+    "category": "usage_page",
+    "question": "How can I use Notice Period Penalties?",
+    "answer": "Most contracts have a 60-day notice period; cancelling without providing this 60-day notice or cancelling within the first 12 months forces the customer to pay all remaining monthly charges.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "notice",
+      "period",
+      "penalties"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_200",
+    "category": "instructional_guide",
+    "question": "How do I move abroad documentation?",
+    "answer": "To cancel a subscription prematurely due to emigration, the customer is required to submit a formal cancellation confirmation document obtained directly from their local municipality.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "move",
+      "abroad",
+      "documentation"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_201",
+    "category": "company_info",
+    "question": "What should I know about beem Future Product Availability?",
+    "answer": "Following its launch for SMEs, beemNet will gradually be made available for Smart Business Connect, NATEL® go, Enterprise Connect, IP-Plus® and IoT over the coming months.",
+    "language": "en",
+    "tags": [
+      "company",
+      "beem",
+      "future",
+      "product",
+      "availability"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_202",
+    "category": "company_info",
+    "question": "What should I know about Rationale for Bonvillars Data Centre?",
+    "answer": "Swisscom identified that despite the shift to cloud operations, companies still want to keep some IT in Switzerland for resilience reasons due to the cost, complexity, and required IT expertise of operating proprietary company data centres.",
+    "language": "en",
+    "tags": [
+      "company",
+      "rationale",
+      "Bonvillars",
+      "data",
+      "centre"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_203",
+    "category": "company_info",
+    "question": "What should I know about Bonvillars Executive Statement?",
+    "answer": "Thomas Wettstein, Head of IT Solutions, Swisscom Business Customers, stated that the Bonvillars data centre enables Swisscom to offer customers even more flexibility and security for their data in Western Switzerland.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Bonvillars",
+      "executive",
+      "statement"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_204",
+    "category": "company_info",
+    "question": "What should I know about Q3 2025 Swiss Telecom vs IT Revenue?",
+    "answer": "In the first nine months of 2025, Swisscom's revenue from telecom services in Switzerland fell by 2.3% to CHF 3,871 million, while revenue from IT services for business customers increased by 1.0% to CHF 906 million.",
+    "language": "en",
+    "tags": [
+      "company",
+      "2025",
+      "swiss",
+      "telecom",
+      "revenue"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_205",
+    "category": "company_info",
+    "question": "What should I know about Q3 2025 Swiss Telecom Efficiency Offset?",
+    "answer": "Despite the decline in Swiss telecom service revenue in Q3 2025, Swisscom managed to offset more than half of the financial consequences through improved efficiency and consistent cost savings.",
+    "language": "en",
+    "tags": [
+      "company",
+      "2025",
+      "swiss",
+      "telecom",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_206",
+    "category": "company_info",
+    "question": "What should I know about FastwebAI Suite Platform?",
+    "answer": "As part of the integration in Italy, Fastweb + Vodafone launched the FastwebAI Suite, which is an AI platform specifically designed for B2B customers.",
+    "language": "en",
+    "tags": [
+      "company",
+      "FastwebAI",
+      "suite",
+      "platform"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_207",
+    "category": "company_info",
+    "question": "What should I know about Fastweb SIM Migration Plan?",
+    "answer": "As part of the synergy realization in Italy, the gradual migration of Fastweb's mobile SIMs to the Vodafone Italia network is proceeding according to plan.",
+    "language": "en",
+    "tags": [
+      "company",
+      "fastweb",
+      "SIM",
+      "migration",
+      "plan"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_208",
+    "category": "company_info",
+    "question": "What should I know about Silicon Valley Innovation Philosophy?",
+    "answer": "Roger Wüthrich-Hasenböhler noted that while the trial-and-error principle is a perpetual driver of success in Silicon Valley, this type of thinking is still considered strange in industrially dominated Europe.",
+    "language": "en",
+    "tags": [
+      "company",
+      "silicon",
+      "valley",
+      "innovation",
+      "philosophy"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_209",
+    "category": "company_info",
+    "question": "What should I know about Roger Wüthrich-Hasenböhler Role?",
+    "answer": "Roger Wüthrich-Hasenböhler is the Head of Digital Business at Swisscom, where he is responsible for the development of new business areas.",
+    "language": "en",
+    "tags": [
+      "company",
+      "roger",
+      "thrich",
+      "hasenb",
+      "hler"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_210",
+    "category": "usage_page",
+    "question": "How can I use SAP BO Publication Management Destinations?",
+    "answer": "Documents published via SAP BusinessObjects can be managed via the BI platform for various specific purposes, including web viewing, archiving, retrieval, and scheduled processing.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "SAP",
+      "publication",
+      "management",
+      "destinations"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_211",
+    "category": "usage_page",
+    "question": "How can I use SAP BO Publication Portals?",
+    "answer": "Publications containing business information tailored to specific groups can be provided efficiently using a password-protected portal, an intranet, an extranet, or the Internet.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "SAP",
+      "publication",
+      "portals"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_212",
+    "category": "usage_page",
+    "question": "How can I use SAP BO Dynamic Recipient Cost Reduction?",
+    "answer": "Using dynamic recipient sources in SAP BO reduces administration costs because administrators do not need to manually create BI platform user accounts for these recipients before distributing publications to them.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "SAP",
+      "dynamic",
+      "recipient",
+      "cost"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_213",
+    "category": "usage_page",
+    "question": "How can I use SAP BO Personalisation Example?",
+    "answer": "In SAP BO, if a non-personalised report contains data types 1, 2, and 3, applying personalisation ensures that user 1 only receives data type 1, user 2 receives data type 2, and user 3 receives data type 3 without altering the core database.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "SAP",
+      "personalisation",
+      "example"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_214",
+    "category": "company_info",
+    "question": "What should I know about Apprenticeship Classic Project Examples?",
+    "answer": "A classic project for a Swisscom apprentice is a self-contained task worked on from start to finish, such as creating a website according to customer wishes, writing and designing an advertising flyer, or putting a product through its paces.",
+    "language": "en",
+    "tags": [
+      "company",
+      "apprenticeship",
+      "classic",
+      "project",
+      "examples"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_215",
+    "category": "company_info",
+    "question": "What should I know about Apprenticeship Ongoing Project Examples?",
+    "answer": "Ongoing projects for Swisscom apprentices involve taking responsibility for processes, such as advising customers in a Swisscom shop, monitoring and correcting incorrectly assigned invoices, or providing first-level support for application users.",
+    "language": "en",
+    "tags": [
+      "company",
+      "apprenticeship",
+      "ongoing",
+      "project",
+      "examples"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_216",
+    "category": "instructional_guide",
+    "question": "How do I manage call forwarding during SIM block?",
+    "answer": "When a SIM card is blocked due to loss or theft, users should set up call forwarding to divert incoming calls to the number of a family member, a friend, or a landline to ensure they can still be reached.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "call",
+      "forwarding",
+      "during",
+      "SIM"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_217",
+    "category": "instructional_guide",
+    "question": "How do I modify roaming short-dial numbers?",
+    "answer": "When making calls while travelling abroad, if a user needs to dial a short-dial or value-added service number, they must include the country code and delete the first '0' in the number (e.g., dialing +41 800 800 800 for the Swisscom hotline).",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "modify",
+      "roaming",
+      "short",
+      "dial"
+    ]
+  },
+  {
+    "id": "swisscom_faq_218",
+    "category": "faq",
+    "question": "Can I use WhatsApp simultaneously on multiple devices with Multi Device?",
+    "answer": "While Swisscom's Multi Device allows sharing a number across devices, WhatsApp natively does not support the use of a single WhatsApp account with one number across multiple simultaneous devices.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "WhatsApp",
+      "simultaneously",
+      "multiple",
+      "devices"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_219",
+    "category": "usage_page",
+    "question": "How can I use inOne mobile data Speed Reduction?",
+    "answer": "The standalone 'inOne mobile data' subscription allows surfing in Switzerland with 30 GB per month of high-speed data; after this limit is reached, a speed reduction is applied with no additional costs.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "inOne",
+      "mobile",
+      "data",
+      "speed"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_220",
+    "category": "usage_page",
+    "question": "How can I use inOne mobile data SMS Limitations?",
+    "answer": "Unlike the Multi Device option which only allows SMS on the master device, the 'inOne mobile data' separate subscription allows the user to send and receive SMS directly on the data device.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "inOne",
+      "mobile",
+      "data",
+      "SMS"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_221",
+    "category": "instructional_guide",
+    "question": "How do I use the internet-box 5 pro?",
+    "answer": "To achieve the fastest and most reliable WLAN connection possible within the home network, Swisscom explicitly recommends that customers switch to using the Internet-Box 5 Pro router model.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "use",
+      "internet",
+      "box",
+      "pro"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_222",
+    "category": "instructional_guide",
+    "question": "What is the internet-box power cycle sequence?",
+    "answer": "If the Internet is not working, users should briefly switch off and on again all connected devices in a specific sequence: first the Router, then user devices (laptop, PC, smartphone), and finally connection kits (WLAN-Box, network switch, Powerline).",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "internet",
+      "box",
+      "power",
+      "cycle"
+    ]
+  },
+  {
+    "id": "swisscom_faq_223",
+    "category": "faq",
+    "question": "Why does my 10 Gbit/s fibre connection feel slow on older computers?",
+    "answer": "Network performance is only as good as the lowest performance of the end device or cable. An older computer connected to a 10 Gbit/s line via an older Ethernet cable or older network card will only transfer as much data as that specific hardware allows.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "why",
+      "gbit",
+      "fibre",
+      "connection"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_224",
+    "category": "instructional_guide",
+    "question": "How do I request a new Swisscom login password via SMS?",
+    "answer": "If a user needs a new password for their Swisscom Login, they can request one remotely by sending an SMS with the exact keyword 'LOGIN' to the number 444.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "request",
+      "Swisscom",
+      "login",
+      "password"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_225",
+    "category": "instructional_guide",
+    "question": "How do I request customer number via SMS?",
+    "answer": "If a user has forgotten their Swisscom customer number and needs it for identification, they can request it by sending an SMS with the keyword 'CUSTOMER NUMBER' to 444.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "request",
+      "customer",
+      "number",
+      "SMS"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_226",
+    "category": "usage_page",
+    "question": "How can I use Bill Details Settings Dependency?",
+    "answer": "The detailed breakdown of bill items (starting from page 3) is not automatically included in physical paper bills; the user must explicitly check the 'Bill details' box in their delivery settings within My Swisscom.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "bill",
+      "details",
+      "settings",
+      "dependency"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_227",
+    "category": "usage_page",
+    "question": "How can I use eBill Standing Approval Function?",
+    "answer": "When utilizing the eBill payment method via an e-banking account, users can set up a 'standing approval' to pay invoices automatically while still maintaining an overview and control at all times.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "eBill",
+      "standing",
+      "approval",
+      "function"
+    ]
+  },
+  {
+    "id": "swisscom_faq_228",
+    "category": "faq",
+    "question": "Will Passkey work if fingerprint/facial recognition fails?",
+    "answer": "Yes, if biometric authentication (fingerprint or facial recognition) is not possible or fails on a device, users can still log in with Passkey by using the standard device PIN that unlocks the phone.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "passkey",
+      "work",
+      "fingerprint",
+      "facial"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_229",
+    "category": "usage_page",
+    "question": "How can I use Passkey Prerequisite 2FA?",
+    "answer": "Users cannot log in everywhere using Passkey immediately; they must first ensure that two-factor authentication (2FA) is fully set up on their account, as this is a strict technical prerequisite for enabling Passkey functionality.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "passkey",
+      "prerequisite",
+      "2FA"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_230",
+    "category": "instructional_guide",
+    "question": "How do I deactivate passkey?",
+    "answer": "To remove a passkey from an account, the user must log in to My Swisscom, navigate to Profile -> Login & security -> Login methods -> Passkeys, and then select the specific passkey they wish to remove.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "deactivate",
+      "passkey"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_231",
+    "category": "company_info",
+    "question": "What should I know about Swisscom sure Insurance Billing?",
+    "answer": "Customers who take out device protection policies under the 'Swisscom sure' insurance product line will see the fees due for these insurance products billed as a separate item each month on their standard Swisscom bill.",
+    "language": "en",
+    "tags": [
+      "company",
+      "Swisscom",
+      "sure",
+      "insurance",
+      "billing"
+    ]
+  },
+  {
+    "id": "swisscom_faq_232",
+    "category": "faq",
+    "question": "Are there roaming costs in Switzerland near the border?",
+    "answer": "Yes, if a customer spends a lot of time physically close to the Swiss border, their mobile device may automatically connect to a stronger foreign telecommunications mast, thereby incurring accidental international roaming costs.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "roaming",
+      "costs",
+      "switzerland",
+      "near"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_233",
+    "category": "usage_page",
+    "question": "How can I use Multi Device Minimum Service Period Exception?",
+    "answer": "While Multi Device requires activation until the end of the following month, if the main inOne mobile contract for the master device is officially cancelled, the Multi Device option is also cancelled automatically without needing to wait for the minimum service period.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Multi",
+      "Device",
+      "minimum",
+      "Service"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_234",
+    "category": "usage_page",
+    "question": "How can I use Multi Device Micro/Nano Adapters?",
+    "answer": "If a user removes a Multi Device SIM to place it in a new device and finds the SIM is too small, they do not need a replacement; they can purchase a Micro-SIM Adapter or a Nano-SIM Adapter Set for CHF 4.90 each.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Multi",
+      "Device",
+      "micro",
+      "nano"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_235",
+    "category": "instructional_guide",
+    "question": "How do I access the Swisscom community?",
+    "answer": "The Swisscom Community platform, designed for customers to help other customers, requires the standard Swisscom Login for access and participation.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "access",
+      "Swisscom",
+      "community"
+    ]
+  },
+  {
+    "id": "swisscom_faq_236",
+    "category": "faq",
+    "question": "What should I know about Multi Device household recommendation?",
+    "answer": "Multi Device is intended for the personal use of one person only, as anyone with access to an additional device has full access to the Cockpit. For multiple people living in the same household, Swisscom explicitly recommends using the new blue products instead of sharing a Multi Device subscription.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "Multi",
+      "Device",
+      "household",
+      "recommendation"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_237",
+    "category": "instructional_guide",
+    "question": "How do I set up Apple Watch for family member?",
+    "answer": "An Apple Watch from Series 4 onwards can be paired for a family member using a blue Kids Watch or an inOne mobile care subscription to get a separate phone number. - Step 1: Open the Apple Watch app on an iPhone with an integrated SIM. - Step 2: Follow standard cellular configuration instructions but select 'For a Family Member' at step 5.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "Apple",
+      "Watch",
+      "family",
+      "member"
+    ]
+  },
+  {
+    "id": "swisscom_faq_238",
+    "category": "faq",
+    "question": "What should I know about automatic mobile subscription renewal?",
+    "answer": "A Swisscom mobile subscription will continue and renew automatically unless the customer explicitly cancels it. The minimum contract period for the specific subscription can be verified in My Swisscom.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "automatic",
+      "mobile",
+      "subscription",
+      "renewal"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_239",
+    "category": "instructional_guide",
+    "question": "How do I adjust TV subscriptions risks?",
+    "answer": "Customers can adjust their existing Internet or TV subscription at any time free of charge. However, please note that changing a TV subscription might result in the permanent loss of specific TV channels or saved recordings.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "adjust",
+      "subscriptions",
+      "risks"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_240",
+    "category": "usage_page",
+    "question": "How can I use Checking Prepaid Credit Options?",
+    "answer": "Customers can check their current Swisscom prepaid credit balance or the remaining volume of a data package using two distinct methods: by logging into the Swisscom Cockpit at cockpit.swisscom.ch, or by sending an SMS with the keyword STATUS to 444.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "checking",
+      "prepaid",
+      "credit",
+      "options"
+    ]
+  },
+  {
+    "id": "swisscom_faq_241",
+    "category": "faq",
+    "question": "What should I know about Swisscom Cockpit access abroad?",
+    "answer": "Accessing the Swisscom Cockpit via the browser at cockpit.swisscom.ch is always completely free of charge to use, even when the customer is travelling abroad and utilizing a foreign network to access it.",
+    "language": "en",
+    "tags": [
+      "faq",
+      "Swisscom",
+      "Cockpit",
+      "access",
+      "abroad"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_242",
+    "category": "usage_page",
+    "question": "How can I use My Swisscom App WLAN Speed Test?",
+    "answer": "To evaluate home network performance, users can utilize the built-in WLAN speed test within the My Swisscom app. This feature allows customers to see in real time exactly where the WLAN reception is best in their home environment.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "Swisscom",
+      "app",
+      "WLAN",
+      "speed"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_243",
+    "category": "usage_page",
+    "question": "How can I use eSIM Benefit: Environmental Impact?",
+    "answer": "One of the primary benefits of using an eSIM over a traditional physical SIM card is that it is environmentally friendly, as the digital eSIM does not produce any plastic waste.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "eSIM",
+      "benefit",
+      "environmental",
+      "impact"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_244",
+    "category": "usage_page",
+    "question": "How can I use eSIM Benefit: Multiple Numbers?",
+    "answer": "A significant benefit of eSIM technology is the ability to maintain multiple numbers on a single physical device. Users can activate multiple distinct eSIM profiles with different phone numbers simultaneously.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "eSIM",
+      "benefit",
+      "multiple",
+      "numbers"
+    ]
+  },
+  {
+    "id": "swisscom_usage_page_245",
+    "category": "usage_page",
+    "question": "How can I use eSIM Benefit: Security?",
+    "answer": "Because an eSIM is completely digital and embedded within the device's hardware, it is highly secure; unlike a physical SIM card, it cannot be physically broken, lost, or stolen.",
+    "language": "en",
+    "tags": [
+      "usage",
+      "eSIM",
+      "benefit",
+      "security"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_246",
+    "category": "instructional_guide",
+    "question": "How do I use eSIM Setup for Provider Changes?",
+    "answer": "If a customer changes their provider to Swisscom, they will receive their new eSIM profile the day before the new Swisscom subscription is officially activated. This allows the eSIM to be set up on the device in advance of the transition.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "eSIM",
+      "setup",
+      "provider",
+      "changes"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_247",
+    "category": "instructional_guide",
+    "question": "How do I ignore 'No Service' during eSIM provider change?",
+    "answer": "When setting up a Swisscom eSIM the day before a provider change activation, any notification on the device indicating a lack of service or no service is normal and can be safely ignored until the subscription activates the following day.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "ignore",
+      "Service",
+      "during",
+      "eSIM"
+    ]
+  },
+  {
+    "id": "swisscom_instructional_guide_248",
+    "category": "instructional_guide",
+    "question": "How do I use iPhone Direct eSIM Installation?",
+    "answer": "When ordering an eSIM with a new mobile subscription, iPhone users have a streamlined installation process: they can install their eSIM directly within the My Swisscom app without needing to scan the traditional QR code.",
+    "language": "en",
+    "tags": [
+      "how-to",
+      "iPhone",
+      "direct",
+      "eSIM",
+      "installation"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_249",
+    "category": "company_info",
+    "question": "What should I know about Nokia 5G Mobile Toolkit?",
+    "answer": "Setting up the 5G Fixed Wireless Access (FWA) solution requires specific hardware: a small receiver known as the 5G Mobile Toolkit manufactured by Nokia, which must be mounted on the outside of the building to connect with the mobile communication mast.",
+    "language": "en",
+    "tags": [
+      "company",
+      "nokia",
+      "mobile",
+      "toolkit"
+    ]
+  },
+  {
+    "id": "swisscom_company_info_250",
+    "category": "company_info",
+    "question": "What should I know about 5G FWA Failover Application?",
+    "answer": "The 5G FWA solution can act as a highly secure 5G mobile backup or failover system. When a primary Internet connection is provided via a fibre optic or copper connection, 5G FWA provides the additional security of an independent mobile network connection if the fixed line fails.",
+    "language": "en",
+    "tags": [
+      "company",
+      "FWA",
+      "failover",
+      "application"
+    ]
+  }
+]
