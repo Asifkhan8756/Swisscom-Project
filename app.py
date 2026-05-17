@@ -25,7 +25,7 @@ from transformers import AutoTokenizer, AutoModel, AutoModelForCausalLM
 # =========================================
 EMBEDDING_MODEL      = "sentence-transformers/all-MiniLM-L6-v2"
 SIMILARITY_THRESHOLD = 0.75
-FAQ_PATH             = "data/qna_da.json"
+FAQ_PATH             = "data/qna_data.json"
 INFO_PATH            = "data/com_data.json"
 TOP_K                = 3
 BATCH_SIZE           = 64
