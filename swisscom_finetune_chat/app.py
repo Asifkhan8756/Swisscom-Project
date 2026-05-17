@@ -186,8 +186,9 @@ tokenizer, model, device = load_model()
 
 SYSTEM_PROMPT = (
     "You are a Swisscom support assistant. "
-    "Give only the final answer to the user. "
-    "Do not include role labels, internal reasoning, or think tags. "
+    "Give only one final answer to the user. "
+    "Do not repeat items, do not continue the conversation by yourself, "
+    "and do not include role labels, internal reasoning, or think tags. "
     "Answer clearly, briefly, and accurately. "
     "If unsure, say you do not know."
 )
@@ -211,7 +212,7 @@ with st.sidebar:
         unsafe_allow_html=True,
     )
 
-    max_new_tokens = st.slider("Max reply tokens", 50, 300, 160, 10)
+    max_new_tokens = st.slider("Max reply tokens", 40, 200, 100, 10)
 
     st.markdown(
         """
@@ -277,7 +278,7 @@ def clean_answer(answer: str) -> str:
     return answer.strip()
 
 
-def generate_reply(history, max_tokens=160):
+def generate_reply(history, max_tokens=120):
     text = tokenizer.apply_chat_template(
         history,
         tokenize=False,
@@ -293,11 +294,37 @@ def generate_reply(history, max_tokens=160):
             pad_token_id=tokenizer.pad_token_id,
             eos_token_id=tokenizer.eos_token_id,
             do_sample=False,
+            repetition_penalty=1.15,
+            no_repeat_ngram_size=4,
         )
 
     new_tokens = outputs[0][len(inputs.input_ids[0]):]
-    answer = tokenizer.decode(new_tokens, skip_special_tokens=True)
-    return clean_answer(answer)
+    answer = tokenizer.decode(new_tokens, skip_special_tokens=True).strip()
+
+    answer = answer.replace("<think>", "").replace("</think>", "").strip()
+
+    stop_markers = [
+        "\nuser", "\nassistant", "\nUser", "\nAssistant",
+        " user ", " assistant ", "User:", "Assistant:"
+    ]
+    for marker in stop_markers:
+        if marker in answer:
+            answer = answer.split(marker)[0].strip()
+
+    # extra cleanup for repeated bullet/list tails
+    lines = answer.splitlines()
+    cleaned_lines = []
+    seen = set()
+    for line in lines:
+        key = line.strip().lower()
+        if key and key in seen:
+            break
+        if key:
+            seen.add(key)
+        cleaned_lines.append(line)
+    answer = "\n".join(cleaned_lines).strip()
+
+    return answer
 
 
 USER_AVATAR = "👤"
