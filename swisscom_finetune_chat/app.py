@@ -129,7 +129,6 @@ st.markdown(
             box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
         }}
 
-        /* Chat message cards */
         [data-testid="stChatMessage"] {{
             background: rgba(255, 255, 255, 0.82);
             border: 1px solid rgba(214, 224, 235, 0.95);
@@ -140,14 +139,12 @@ st.markdown(
             backdrop-filter: blur(6px);
         }}
 
-        /* Slightly different tint for assistant */
         [data-testid="stChatMessage"]:has([data-testid="chatAvatarIcon-assistant"]),
         [data-testid="stChatMessage"]:has(img[alt="assistant avatar"]) {{
             background: rgba(234, 243, 255, 0.88);
             border: 1px solid rgba(180, 212, 255, 0.95);
         }}
 
-        /* User bubble tint */
         [data-testid="stChatMessage"]:has([data-testid="chatAvatarIcon-user"]) {{
             background: rgba(255, 255, 255, 0.9);
         }}
@@ -165,13 +162,13 @@ st.markdown(
 
 @st.cache_resource
 def load_model():
-    device = "mps" if torch.backends.mps.is_available() else "cpu"
+    device = "cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu")
 
     tokenizer = AutoTokenizer.from_pretrained(ADAPTER_PATH)
 
     base_model = AutoModelForCausalLM.from_pretrained(
         BASE_MODEL,
-        dtype=torch.float32,
+        dtype=torch.float16 if torch.cuda.is_available() else torch.float32,
     )
 
     model = PeftModel.from_pretrained(base_model, ADAPTER_PATH)
@@ -186,6 +183,14 @@ def load_model():
 
 
 tokenizer, model, device = load_model()
+
+SYSTEM_PROMPT = (
+    "You are a Swisscom support assistant. "
+    "Give only the final answer to the user. "
+    "Do not include role labels, internal reasoning, or think tags. "
+    "Answer clearly, briefly, and accurately. "
+    "If unsure, say you do not know."
+)
 
 with st.sidebar:
     st.image(LOGO_PATH, width=120)
@@ -206,7 +211,7 @@ with st.sidebar:
         unsafe_allow_html=True,
     )
 
-    max_new_tokens = st.slider("Max reply tokens", 50, 300, 180, 10)
+    max_new_tokens = st.slider("Max reply tokens", 50, 300, 160, 10)
 
     st.markdown(
         """
@@ -218,16 +223,7 @@ with st.sidebar:
     )
 
     if st.button("Clear chat"):
-        st.session_state.messages = [
-            {
-                "role": "system",
-                "content": (
-                    "You are a Swisscom support assistant. "
-                    "Answer clearly, briefly, and accurately. "
-                    "If unsure, say you do not know."
-                ),
-            }
-        ]
+        st.session_state.messages = [{"role": "system", "content": SYSTEM_PROMPT}]
         st.session_state.chat_history = []
         st.rerun()
 
@@ -252,22 +248,36 @@ st.markdown(
 )
 
 if "messages" not in st.session_state:
-    st.session_state.messages = [
-        {
-            "role": "system",
-            "content": (
-                "You are a Swisscom support assistant. "
-                "Answer clearly, briefly, and accurately. "
-                "If unsure, say you do not know."
-            ),
-        }
-    ]
+    st.session_state.messages = [{"role": "system", "content": SYSTEM_PROMPT}]
 
 if "chat_history" not in st.session_state:
     st.session_state.chat_history = []
 
 
-def generate_reply(history, max_tokens=180):
+def clean_answer(answer: str) -> str:
+    answer = answer.replace("<think>", "").replace("</think>", "").strip()
+
+    stop_markers = [
+        "\nuser",
+        "\nassistant",
+        "\nUser",
+        "\nAssistant",
+        " user ",
+        " assistant ",
+        "User:",
+        "Assistant:",
+    ]
+    for marker in stop_markers:
+        if marker in answer:
+            answer = answer.split(marker)[0].strip()
+
+    while "\n\n\n" in answer:
+        answer = answer.replace("\n\n\n", "\n\n")
+
+    return answer.strip()
+
+
+def generate_reply(history, max_tokens=160):
     text = tokenizer.apply_chat_template(
         history,
         tokenize=False,
@@ -281,12 +291,13 @@ def generate_reply(history, max_tokens=180):
             **inputs,
             max_new_tokens=max_tokens,
             pad_token_id=tokenizer.pad_token_id,
+            eos_token_id=tokenizer.eos_token_id,
             do_sample=False,
         )
 
     new_tokens = outputs[0][len(inputs.input_ids[0]):]
     answer = tokenizer.decode(new_tokens, skip_special_tokens=True)
-    return answer.strip()
+    return clean_answer(answer)
 
 
 USER_AVATAR = "👤"

@@ -6,14 +6,20 @@ from trl import SFTTrainer, SFTConfig
 
 MODEL_NAME = "Qwen/Qwen3.5-0.8B"
 
-tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
+device = "cuda" if torch.cuda.is_available() else "cpu"
+print("Using device:", device)
+if torch.cuda.is_available():
+    print("GPU:", torch.cuda.get_device_name(0))
 
-device = "mps" if torch.backends.mps.is_available() else "cpu"
+tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
 
 model = AutoModelForCausalLM.from_pretrained(
     MODEL_NAME,
-    dtype=torch.float32,
+    dtype=torch.float16 if torch.cuda.is_available() else torch.float32,
 )
+
+tokenizer.pad_token = tokenizer.eos_token
+model.config.pad_token_id = tokenizer.pad_token_id
 
 model.to(device)
 model.train()
@@ -22,10 +28,6 @@ dataset = load_dataset("json", data_files={
     "train": "train.jsonl",
     "test": "test.jsonl",
 })
-
-# Quick-speed subset for testing
-dataset["train"] = dataset["train"].select(range(min(200, len(dataset["train"]))))
-dataset["test"] = dataset["test"].select(range(min(30, len(dataset["test"]))))
 
 peft_config = LoraConfig(
     r=8,
@@ -38,17 +40,18 @@ peft_config = LoraConfig(
 
 training_args = SFTConfig(
     output_dir="./qwen_swisscom_lora",
-    num_train_epochs=1,
+    num_train_epochs=2,
     per_device_train_batch_size=1,
     per_device_eval_batch_size=1,
     learning_rate=2e-4,
     logging_steps=10,
     eval_strategy="steps",
-    eval_steps=100,
-    save_steps=200,
+    eval_steps=200,
+    save_steps=400,
     max_length=256,
     report_to="none",
-    dataloader_pin_memory=False,
+    bf16=False,
+    fp16=True if torch.cuda.is_available() else False,
 )
 
 trainer = SFTTrainer(
