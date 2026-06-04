@@ -3,7 +3,7 @@ from pathlib import Path
 
 import streamlit as st
 import torch
-from transformers import AutoTokenizer, AutoModelForCausalLM
+from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig
 from peft import PeftModel
 
 st.set_page_config(
@@ -12,13 +12,25 @@ st.set_page_config(
     layout="wide",
 )
 
-BASE_MODEL = "Qwen/Qwen3.5-0.8B"
-ADAPTER_PATH = "./qwen_swisscom_lora/final"
 LOGO_PATH = "./swisscom-podcast.png"
 
 SWISSCOM_RED = "#E20000"
 SWISSCOM_BLUE = "#0062E2"
-SWISSCOM_LIGHT = "#EAF3FF"
+
+MODEL_OPTIONS = {
+    "Apertus Fine-Tuned": {
+        "base_model": "swiss-ai/Apertus-8B-Instruct-2509",
+        "adapter_path": "./apertus-swisscom-lora",
+        "label": "Fine-tuned Apertus 8B assistant for Swisscom-related Q&A.",
+        "quantize": True,  # 8B needs 4-bit quantization
+    },
+    "Qwen Fine-Tuned": {
+        "base_model": "Qwen/Qwen3.5-0.8B",
+        "adapter_path": "./qwen_swisscom_lora/final",
+        "label": "Fine-tuned Qwen assistant for Swisscom-related Q&A.",
+        "quantize": False,  # 0.8B fits in fp16
+    },
+}
 
 
 def image_to_base64(image_path: str) -> str:
@@ -160,51 +172,135 @@ st.markdown(
 )
 
 
-@st.cache_resource
-def load_model():
-    device = "cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu")
+def get_device():
+    return "cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu")
 
-    tokenizer = AutoTokenizer.from_pretrained(ADAPTER_PATH)
 
-    base_model = AutoModelForCausalLM.from_pretrained(
-        BASE_MODEL,
-        dtype=torch.float16 if torch.cuda.is_available() else torch.float32,
-    )
+@st.cache_resource(show_spinner=False)
+def load_selected_model(model_key: str):
+    config = MODEL_OPTIONS[model_key]
+    device = get_device()
 
-    model = PeftModel.from_pretrained(base_model, ADAPTER_PATH)
+    tokenizer = AutoTokenizer.from_pretrained(config["adapter_path"], trust_remote_code=True)
 
-    tokenizer.pad_token = tokenizer.eos_token
+    # 8B models need 4-bit quantization to fit in GPU memory
+    if config["quantize"] and torch.cuda.is_available():
+        base_model = AutoModelForCausalLM.from_pretrained(
+            config["base_model"],
+            quantization_config=BitsAndBytesConfig(
+                load_in_4bit=True,
+                bnb_4bit_quant_type="nf4",
+                bnb_4bit_compute_dtype=torch.bfloat16,
+            ),
+            device_map="auto",
+            trust_remote_code=True,
+        )
+    else:
+        base_model = AutoModelForCausalLM.from_pretrained(
+            config["base_model"],
+            torch_dtype=torch.float16 if torch.cuda.is_available() else torch.float32,
+            trust_remote_code=True,
+        )
+
+    model = PeftModel.from_pretrained(base_model, config["adapter_path"])
+
+    if tokenizer.pad_token is None:
+        tokenizer.pad_token = tokenizer.eos_token
     model.config.pad_token_id = tokenizer.pad_token_id
 
-    model.to(device)
+    # only manually move to device if not using quantization (device_map="auto" handles it)
+    if not config["quantize"]:
+        model.to(device)
+
     model.eval()
 
-    return tokenizer, model, device
+    return tokenizer, model, device, config
 
-
-tokenizer, model, device = load_model()
 
 SYSTEM_PROMPT = (
     "You are a Swisscom support assistant. "
     "Give only one final answer to the user. "
     "Do not repeat items, do not continue the conversation by yourself, "
-    "and do not include role labels, internal reasoning, or think tags. "
+    "and do not include role labels, internal reasoning, think tags, code blocks, or LaTeX. "
     "Answer clearly, briefly, and accurately. "
     "If unsure, say you do not know."
 )
 
+
+def is_greeting(text: str) -> bool:
+    text = text.strip().lower()
+    return text in {
+        "hi", "hello", "hey", "hii", "hey there",
+        "good morning", "good afternoon", "good evening"
+    }
+
+
+def clean_answer(answer: str) -> str:
+    # Remove Apertus thinking/deliberation artifacts
+    answer = answer.replace("<think>", "").replace("</think>", "").strip()
+
+    stop_markers = [
+        "Deliberation:",
+        "Tool Capabilities:",
+        "\nuser",
+        "\nassistant",
+        "\nUser",
+        "\nAssistant",
+        " user ",
+        " assistant ",
+        "User:",
+        "Assistant:",
+        "\\begin{",
+        "\\boxed{",
+        "```",
+    ]
+    for marker in stop_markers:
+        if marker in answer:
+            answer = answer.split(marker)[0].strip()
+
+    while "\n\n\n" in answer:
+        answer = answer.replace("\n\n\n", "\n\n")
+
+    lines = answer.splitlines()
+    cleaned_lines = []
+    seen = set()
+    for line in lines:
+        key = line.strip().lower()
+        if key and key in seen:
+            break
+        if key:
+            seen.add(key)
+        cleaned_lines.append(line)
+
+    return "\n".join(cleaned_lines).strip()
+
+
+def reset_chat():
+    st.session_state.messages = [{"role": "system", "content": SYSTEM_PROMPT}]
+    st.session_state.chat_history = []
+
+
 with st.sidebar:
-    st.image(LOGO_PATH, width=120)
+    if Path(LOGO_PATH).exists():
+        st.image(LOGO_PATH, width=120)
+
+    selected_model = st.radio(
+        "Choose model",
+        list(MODEL_OPTIONS.keys()),
+        index=0,
+    )
+
+    tokenizer, model, device, selected_config = load_selected_model(selected_model)
 
     st.markdown(
         f"""
         <div class="sidebar-card">
-            <h3 style="margin-top:0; color:{SWISSCOM_BLUE};">Swisscom FT Chat</h3>
+            <h3 style="margin-top:0; color:{SWISSCOM_BLUE};">{selected_model}</h3>
             <p style="margin-bottom:0.4rem;">
-                Fine-tuned Qwen assistant for Swisscom-related Q&A.
+                {selected_config["label"]}
             </p>
             <p class="small-note" style="margin-bottom:0;">
-                Base model: {BASE_MODEL}<br>
+                Base model: {selected_config["base_model"]}<br>
                 Device: {device}
             </p>
         </div>
@@ -224,19 +320,27 @@ with st.sidebar:
     )
 
     if st.button("Clear chat"):
-        st.session_state.messages = [{"role": "system", "content": SYSTEM_PROMPT}]
-        st.session_state.chat_history = []
+        reset_chat()
         st.rerun()
+
+if "active_model" not in st.session_state:
+    st.session_state.active_model = selected_model
+    reset_chat()
+
+if st.session_state.active_model != selected_model:
+    st.session_state.active_model = selected_model
+    reset_chat()
 
 col1, col2 = st.columns([1, 8])
 with col1:
-    st.image(LOGO_PATH, width=70)
+    if Path(LOGO_PATH).exists():
+        st.image(LOGO_PATH, width=70)
 with col2:
     st.markdown(
         f"""
         <div class="top-banner">
             Swisscom Fine-Tuned Support Chat
-            <span class="swisscom-badge">Local Demo</span>
+            <span class="swisscom-badge">{selected_model}</span>
         </div>
         """,
         unsafe_allow_html=True,
@@ -244,48 +348,27 @@ with col2:
 
 st.markdown('<div class="main-title">Swisscom Assistant</div>', unsafe_allow_html=True)
 st.markdown(
-    '<div class="sub-title">A Streamlit chat UI for your fine-tuned local Swisscom support model.</div>',
+    '<div class="sub-title">Compare fine-tuned Qwen and Apertus in one Streamlit UI.</div>',
     unsafe_allow_html=True,
 )
 
-if "messages" not in st.session_state:
-    st.session_state.messages = [{"role": "system", "content": SYSTEM_PROMPT}]
+USER_AVATAR = "👤"
+ASSISTANT_AVATAR = LOGO_PATH if Path(LOGO_PATH).exists() else "🤖"
 
-if "chat_history" not in st.session_state:
-    st.session_state.chat_history = []
-
-
-def clean_answer(answer: str) -> str:
-    answer = answer.replace("<think>", "").replace("</think>", "").strip()
-
-    stop_markers = [
-        "\nuser",
-        "\nassistant",
-        "\nUser",
-        "\nAssistant",
-        " user ",
-        " assistant ",
-        "User:",
-        "Assistant:",
-    ]
-    for marker in stop_markers:
-        if marker in answer:
-            answer = answer.split(marker)[0].strip()
-
-    while "\n\n\n" in answer:
-        answer = answer.replace("\n\n\n", "\n\n")
-
-    return answer.strip()
+for msg in st.session_state.chat_history:
+    avatar = USER_AVATAR if msg["role"] == "user" else ASSISTANT_AVATAR
+    with st.chat_message(msg["role"], avatar=avatar):
+        st.markdown(msg["content"])
 
 
-def generate_reply(history, max_tokens=120):
+def generate_reply(history, max_tokens=100):
     text = tokenizer.apply_chat_template(
         history,
         tokenize=False,
         add_generation_prompt=True,
     )
 
-    inputs = tokenizer([text], return_tensors="pt").to(device)
+    inputs = tokenizer([text], return_tensors="pt", add_special_tokens=False).to(model.device)
 
     with torch.no_grad():
         outputs = model.generate(
@@ -293,47 +376,22 @@ def generate_reply(history, max_tokens=120):
             max_new_tokens=max_tokens,
             pad_token_id=tokenizer.pad_token_id,
             eos_token_id=tokenizer.eos_token_id,
-            do_sample=False,
+            do_sample=True,
+            temperature=0.8,
+            top_p=0.9,
             repetition_penalty=1.15,
             no_repeat_ngram_size=4,
         )
 
     new_tokens = outputs[0][len(inputs.input_ids[0]):]
-    answer = tokenizer.decode(new_tokens, skip_special_tokens=True).strip()
+    answer = tokenizer.decode(new_tokens, skip_special_tokens=True)
+    answer = clean_answer(answer)
 
-    answer = answer.replace("<think>", "").replace("</think>", "").strip()
-
-    stop_markers = [
-        "\nuser", "\nassistant", "\nUser", "\nAssistant",
-        " user ", " assistant ", "User:", "Assistant:"
-    ]
-    for marker in stop_markers:
-        if marker in answer:
-            answer = answer.split(marker)[0].strip()
-
-    # extra cleanup for repeated bullet/list tails
-    lines = answer.splitlines()
-    cleaned_lines = []
-    seen = set()
-    for line in lines:
-        key = line.strip().lower()
-        if key and key in seen:
-            break
-        if key:
-            seen.add(key)
-        cleaned_lines.append(line)
-    answer = "\n".join(cleaned_lines).strip()
+    if not answer:
+        answer = "I'm not sure about that. Could you rephrase your question?"
 
     return answer
 
-
-USER_AVATAR = "👤"
-ASSISTANT_AVATAR = LOGO_PATH
-
-for msg in st.session_state.chat_history:
-    avatar = USER_AVATAR if msg["role"] == "user" else ASSISTANT_AVATAR
-    with st.chat_message(msg["role"], avatar=avatar):
-        st.markdown(msg["content"])
 
 user_input = st.chat_input("Ask a Swisscom question...")
 
@@ -346,7 +404,10 @@ if user_input:
 
     with st.chat_message("assistant", avatar=ASSISTANT_AVATAR):
         with st.spinner("Thinking..."):
-            answer = generate_reply(st.session_state.messages, max_tokens=max_new_tokens)
+            if is_greeting(user_input):
+                answer = "Hello! How can I help you with Swisscom services today?"
+            else:
+                answer = generate_reply(st.session_state.messages, max_tokens=max_new_tokens)
             st.markdown(answer)
 
     st.session_state.chat_history.append({"role": "assistant", "content": answer})

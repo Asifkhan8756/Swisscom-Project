@@ -130,10 +130,10 @@ The dataset was prepared as supervised question-answer examples in chat format.
 ### Split used
 The project used a **90/10 split**:
 
-- **614 training examples**
-- **69 test examples**
+- **2617 training examples**
+- **291 test examples**
 
-The split was created from a total of **683 examples**.
+The split was created from a total of **2908 examples**.
 
 ### Why this format was used
 Raw JSON with question and answer fields is useful for storage, but fine-tuning works better when each row is converted into a full chat-style example with:
@@ -348,14 +348,14 @@ The current full training configuration uses:
 ```python
 training_args = SFTConfig(
     output_dir="./qwen_swisscom_lora",
-    num_train_epochs=4,
+    num_train_epochs=2,
     per_device_train_batch_size=1,
     per_device_eval_batch_size=1,
     learning_rate=2e-4,
     logging_steps=10,
     eval_strategy="steps",
-    eval_steps=100,
-    save_steps=200,
+    eval_steps=200,
+    save_steps=400,
     max_length=256,
     report_to="none",
     bf16=False,
@@ -370,7 +370,7 @@ Where checkpoints and saved training artifacts are written.
 
 ---
 
-#### `num_train_epochs=4`
+#### `num_train_epochs=2`
 The model sees the full training dataset **4 times**.
 
 More epochs mean stronger learning, but too many can risk overfitting.
@@ -407,13 +407,13 @@ Evaluation is run during training based on step intervals.
 
 ---
 
-#### `eval_steps=100`
-The model is evaluated every 100 training steps.
+#### `eval_steps=200`
+The model is evaluated every 200 training steps.
 
 ---
 
-#### `save_steps=200`
-A checkpoint is saved every 200 steps.
+#### `save_steps=400`
+A checkpoint is saved every 400 steps.
 
 ---
 
