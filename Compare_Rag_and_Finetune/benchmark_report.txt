@@ -1,0 +1,44 @@
+
+============================================================
+BENCHMARK REPORT: Fine-tuned Apertus vs Graph RAG
+============================================================
+
+Test set: 291 questions from test.jsonl
+Scoring: cosine semantic similarity (0-1) against ground truth
+  0.8+ = high quality answer
+  0.5-0.8 = partial match
+  <0.5 = poor / wrong answer
+
+--- ACCURACY (semantic similarity to ground truth) ---
+
+                    Fine-tuned      Graph RAG
+Mean similarity:    0.8084          0.8258
+Median similarity:  0.8324          0.8369
+Std deviation:      0.1269          0.1297
+
+High (>=0.8):       186/291 (63.9%)    196/291 (67.4%)
+Medium (0.5-0.8):   96/291 (33.0%)    88/291 (30.2%)
+Low (<0.5):         9/291 (3.1%)    7/291 (2.4%)
+
+--- SPEED (seconds per answer) ---
+
+                    Fine-tuned      Graph RAG
+Mean latency:       2.775s          1.006s
+Median latency:     2.866s          0.985s
+Min latency:        0.431s          0.143s
+Max latency:        6.568s          2.155s
+Total time:         807.4s           292.8s
+
+--- ANSWER LENGTH (words) ---
+
+                    Fine-tuned      Graph RAG
+Mean length:        37.4           49.4
+Median length:      40.0           49.0
+
+--- HEAD-TO-HEAD ---
+
+Fine-tuned wins:    125/291 (43.0%)
+Graph RAG wins:     161/291 (55.3%)
+Ties:               5/291 (1.7%)
+
+============================================================
